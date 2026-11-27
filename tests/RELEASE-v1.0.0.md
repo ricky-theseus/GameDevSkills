@@ -21,3 +21,9 @@
 源代码按 LF 检出，历史测试证据保留原始字节；不同环境的来源哈希应以各自报告为准。
 
 历史行为与视觉证据见 [0.3 验收](RESULTS-v03.md)。本次不重新调用生成模型或执行 Aseprite 原生绘制，不据发布标签扩大引擎、语言、平台及美术质量的适用范围。
+
+## 首次云端运行发现的问题
+
+[首次运行 45944045250](https://github.com/ricky-theseus/GameDevSkills/actions/runs/45944045250)：静态与两个 Windows job 通过；两个 Linux job 在渲染步骤失败。4.5.1 的引擎日志显示 ALSA 无法找到声卡，随后回退 Dummy；虽然生成截图并退出 0，错误日志仍被正确判为失败。
+
+工作流为 Linux 图形步骤设置临时 ALSA 空设备，保留 Xvfb、截图断言和 ERROR 检查。配置仅作用于 CI 进程，不写用户音频设置；不据此声称音频硬件验证通过。修正后的结果以标签对应提交的 GitHub Actions 为准。原始诊断节选见 [Linux 渲染日志](results/v1.0.0/first-linux-render.log)。

@@ -65,8 +65,14 @@ jobs:
         run: python -m pip install --require-hashes -r requirements-dev.txt
       - name: Prepare verified engine and templates
         run: python scripts/setup_godot.py --version ${{ matrix.version }} --templates --output .work/toolchain.json
+      - name: Configure silent audio device for Linux visual tests
+        if: runner.os == 'Linux'
+        # 图形测试不验证音频硬件；runner 无声卡时使用隔离的 ALSA 空设备。
+        run: printf 'pcm.!default { type null }\n' > "$RUNNER_TEMP/gdev-asound.conf"
       - name: Test game and UI fixtures, render, export and start Linux build
         if: runner.os == 'Linux'
+        env:
+          ALSA_CONFIG_PATH: ${{ runner.temp }}/gdev-asound.conf
         run: xvfb-run -a python scripts/run_validation.py --profile release --toolchain .work/toolchain.json --capture
       - name: Test game and UI fixtures, export and start Windows build
         if: runner.os == 'Windows'

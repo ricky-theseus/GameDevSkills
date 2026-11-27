@@ -6,7 +6,7 @@
 
 1. Ubuntu 24.04 / Python 3.11：actionlint、Agent Skills/产品元数据/引用/JSON Schema 校验、工具反例、安装生命周期。
 2. Windows 2022 和 Ubuntu 24.04 × Godot 4.4.1、4.5.1：官方校验引擎/模板、干净副本导入、正常与故障回归、隔离运行探针、本平台 debug 导出与可执行包启动。
-3. Linux 使用 Xvfb 执行 Compatibility renderer 与截图；这是虚拟显示，不是目标设备 GPU 认证。Windows 云端默认不要求桌面渲染。本地 Windows 另跑 `--capture`。
+3. Linux 使用 Xvfb 执行 Compatibility renderer 与截图；这是虚拟显示，不是目标设备 GPU 认证。Linux 图形步骤使用 RUNNER_TEMP 下的 ALSA 空设备配置，避免无声卡产生启动错误；不验证真实音频输出，也不改变用户配置。Windows 云端默认不要求桌面渲染。本地 Windows 另跑 `--capture`。
 4. 十种工程变异另跑真实引擎，日志保存在 `.work/runtime-tests/`。失败也上传证据，保留 14 天。
 5. 0.3 静态单测增加真实 PNG 的色板/色数/alpha 正反例与不支持编码；两版引擎矩阵增加原创 `ui-kit` fixture 和错误变体，验证皮肤复用、独立译文、数据、焦点和状态。`--capture` 同时生成英/德文界面；截图生成后仍需视觉复核。
 
