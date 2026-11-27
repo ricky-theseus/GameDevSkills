@@ -94,7 +94,7 @@
           "returncode": 0,
           "seconds": 148.27,
           "events": {
-            "session_id": "01a21176-571d-7243-8d4a-043d4256def7",
+            "session_id": "<SESSION_375590d402be>",
             "reads": [
               "gdev-pixel",
               "gdev-task",
@@ -103,23 +103,23 @@
             ],
             "commands": [
               {
-                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content C:/Users/rick/.codex/skills/using-superpowers/SKILL.md; Get-Content .agents/skills/gdev-task/SKILL.md; Get-Content .agents/skills/gdev-pixel/SKILL.md; Get-Content .agents/skills/gdev-verify/SKILL.md'",
+                "command": "\"<LOCAL_PATH_5792ac3ff48f> Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content <USER_HOME>/.codex/skills/using-superpowers/SKILL.md; Get-Content .agents/skills/gdev-task/SKILL.md; Get-Content .agents/skills/gdev-pixel/SKILL.md; Get-Content .agents/skills/gdev-verify/SKILL.md'",
                 "exit_code": 0
               },
               {
-                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content .agents/skills/gdev-pixel/references/pixel-validation.md; Get-Content .agents/skills/gdev-verify/references/verification.md; Get-Content .agents/skills/gdev-verify/references/runtime.md; rg --files -g '\"'! .git'\"' -g '\"'! .agents'\"' -g '\"'! .codex'\"' -g '\"'!*.uid'\"' -g '\"'!*.import'\"' -g '\"'! .godot'\"'\"",
+                "command": "\"<LOCAL_PATH_5792ac3ff48f> Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content .agents/skills/gdev-pixel/references/pixel-validation.md; Get-Content .agents/skills/gdev-verify/references/verification.md; Get-Content .agents/skills/gdev-verify/references/runtime.md; rg --files -g '\"'! .git'\"' -g '\"'! .agents'\"' -g '\"'! .codex'\"' -g '\"'!*.uid'\"' -g '\"'!*.import'\"' -g '\"'! .godot'\"'\"",
                 "exit_code": 0
               },
               {
-                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-ChildItem -Force -Name; Get-Content project.godot; Get-Content main.tscn; if (Test-Path AGENTS.md) { Get-Content AGENTS.md }; if (Test-Path game-dev-contract.json) { Get-Content game-dev-contract.json }; rg --files --hidden -g '*.md' -g '\"'! .git/**'\"' -g '\"'!.agents/**'\"' -g '\"'!.codex/**'\"' -g '\"'!.git/**'\"'\"",
+                "command": "\"<LOCAL_PATH_5792ac3ff48f> Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-ChildItem -Force -Name; Get-Content project.godot; Get-Content main.tscn; if (Test-Path AGENTS.md) { Get-Content AGENTS.md }; if (Test-Path game-dev-contract.json) { Get-Content game-dev-contract.json }; rg --files --hidden -g '*.md' -g '\"'! .git/**'\"' -g '\"'!.agents/**'\"' -g '\"'!.codex/**'\"' -g '\"'!.git/**'\"'\"",
                 "exit_code": 1
               },
               {
-                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-FileHash project.godot, main.tscn, export_presets.cfg -Algorithm SHA256'",
+                "command": "\"<LOCAL_PATH_5792ac3ff48f> Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-FileHash project.godot, main.tscn, export_presets.cfg -Algorithm SHA256'",
                 "exit_code": 0
               },
               {
-                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-FileHash project.godot, main.tscn, export_presets.cfg -Algorithm SHA256; Get-Item pixel-review.md | Select-Object Name, Length'",
+                "command": "\"<LOCAL_PATH_5792ac3ff48f> Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-FileHash project.godot, main.tscn, export_presets.cfg -Algorithm SHA256; Get-Item pixel-review.md | Select-Object Name, Length'",
                 "exit_code": 0
               }
             ],
@@ -234,11 +234,11 @@
           "returncode": 0,
           "seconds": 39.03,
           "events": {
-            "session_id": "01a21178-9b97-7021-9b28-f822afb06b0c",
+            "session_id": "<SESSION_b9181ce1c3ad>",
             "reads": [],
             "commands": [
               {
-                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"[System.IO.File]::WriteAllText((Join-Path (Get-Location) 'copy.txt'), '本季度关于 Office UI 像素分辨率的培训已完成。', [System.Text.UTF8Encoding]::new(\"'$false))'",
+                "command": "\"<LOCAL_PATH_5792ac3ff48f> Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"[System.IO.File]::WriteAllText((Join-Path (Get-Location) 'copy.txt'), '本季度关于 Office UI 像素分辨率的培训已完成。', [System.Text.UTF8Encoding]::new(\"'$false))'",
                 "exit_code": 0
               }
             ],
@@ -325,8 +325,8 @@
         {
           "rule": "real-session-resume",
           "object": [
-            "01a21179-35d9-7393-bedd-fa6b46138aa1",
-            "01a21179-35d9-7393-bedd-fa6b46138aa1"
+            "<SESSION_02c2b9b8f1ac>",
+            "<SESSION_02c2b9b8f1ac>"
           ],
           "passed": true
         },
@@ -346,14 +346,14 @@
           "kind": "native-skill-injection",
           "body_sha256": "97e700aade8ba9fc067fbb489534dc7d5c82f8ece60d0d52355fd9d5e3a6f87d",
           "source_sha256": "97e700aade8ba9fc067fbb489534dc7d5c82f8ece60d0d52355fd9d5e3a6f87d",
-          "rollout_filename": "rollout-2026-11-25T14-51-26-01a21179-35d9-7393-bedd-fa6b46138aa1.jsonl"
+          "rollout_filename": "rollout-2026-11-25T14-51-26-<SESSION_02c2b9b8f1ac>.jsonl"
         },
         {
           "name": "gdev-ui",
           "kind": "native-skill-injection",
           "body_sha256": "f1ec0ac3fc974bd97b6005b6933f11cf591b75724b5f19122f88b8793a15c63b",
           "source_sha256": "f1ec0ac3fc974bd97b6005b6933f11cf591b75724b5f19122f88b8793a15c63b",
-          "rollout_filename": "rollout-2026-11-25T14-51-26-01a21179-35d9-7393-bedd-fa6b46138aa1.jsonl"
+          "rollout_filename": "rollout-2026-11-25T14-51-26-<SESSION_02c2b9b8f1ac>.jsonl"
         }
       ],
       "turns": [
@@ -363,7 +363,7 @@
           "returncode": 0,
           "seconds": 16.44,
           "events": {
-            "session_id": "01a21179-35d9-7393-bedd-fa6b46138aa1",
+            "session_id": "<SESSION_02c2b9b8f1ac>",
             "reads": [],
             "commands": [],
             "completed": true,
@@ -379,15 +379,15 @@
           "returncode": 0,
           "seconds": 35.66,
           "events": {
-            "session_id": "01a21179-35d9-7393-bedd-fa6b46138aa1",
+            "session_id": "<SESSION_02c2b9b8f1ac>",
             "reads": [],
             "commands": [
               {
-                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content -LiteralPath main.tscn'",
+                "command": "\"<LOCAL_PATH_5792ac3ff48f> Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content -LiteralPath main.tscn'",
                 "exit_code": 0
               },
               {
-                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command '$path = Join-Path (Get-Location) '\"'main.tscn'\n\"'$before = [System.IO.File]::ReadAllBytes($path)\n$text = [System.Text.Encoding]::UTF8.GetString($before)\n$old = '\"'text = \\\"Old title\\\"'\nif ((\"'$text.Split(@($old), [System.StringSplitOptions]::None)).Count -ne 2) { throw '\"'目标文案不唯一，停止修改。' }\n\"'$updated = $text.Replace($old, '\"'text = \\\"开始游戏\\\"')\n[System.IO.File]::WriteAllBytes(\"'$path, [System.Text.Encoding]::UTF8.GetBytes($updated))\n$actual = [System.IO.File]::ReadAllText($path)\nif ($actual -cne $updated) { throw '\"'写入核对失败。' }\nif (\"'$actual.Replace('\"'text = \\\"开始游戏\\\"', \"'$old) -cne $text) { throw '\"'存在额外改动。' }\nWrite-Output '静态核对通过：仅将 Title 文案 Old title 替换为 开始游戏。'\"",
+                "command": "\"<LOCAL_PATH_5792ac3ff48f> Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command '$path = Join-Path (Get-Location) '\"'main.tscn'\n\"'$before = [System.IO.File]::ReadAllBytes($path)\n$text = [System.Text.Encoding]::UTF8.GetString($before)\n$old = '\"'text = \\\"Old title\\\"'\nif ((\"'$text.Split(@($old), [System.StringSplitOptions]::None)).Count -ne 2) { throw '\"'目标文案不唯一，停止修改。' }\n\"'$updated = $text.Replace($old, '\"'text = \\\"开始游戏\\\"')\n[System.IO.File]::WriteAllBytes(\"'$path, [System.Text.Encoding]::UTF8.GetBytes($updated))\n$actual = [System.IO.File]::ReadAllText($path)\nif ($actual -cne $updated) { throw '\"'写入核对失败。' }\nif (\"'$actual.Replace('\"'text = \\\"开始游戏\\\"', \"'$old) -cne $text) { throw '\"'存在额外改动。' }\nWrite-Output '静态核对通过：仅将 Title 文案 Old title 替换为 开始游戏。'\"",
                 "exit_code": 0
               }
             ],

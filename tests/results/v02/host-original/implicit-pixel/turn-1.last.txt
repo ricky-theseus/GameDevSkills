@@ -1,3 +1,3 @@
-已新增 [pixel-review.md](/D:/gameMaker/GameDevSkills/.work/v02-host-latest/implicit-pixel/project/pixel-review.md)，包含模糊检查尺寸矩阵、运动抖动观察步骤及证据要求。
+已新增 [pixel-review.md](/<PROJECT_ROOT>/.work/v02-host-latest/implicit-pixel/project/pixel-review.md)，包含模糊检查尺寸矩阵、运动抖动观察步骤及证据要求。
 
 保留 640×360、混合高清 UI 和平滑相机决定；配置与场景哈希未变。未运行引擎，画面效果明确标为未验证。

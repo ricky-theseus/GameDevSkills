@@ -5,7 +5,7 @@
       "target": "res://",
       "applicability": "required",
       "status": "pass",
-      "evidence": "D:\\gameMaker\\GameDevSkills\\.work\\runtime-tests\\shared\\import.log"
+      "evidence": "<PROJECT_ROOT>\\.work\\runtime-tests\\shared\\import.log"
     },
     {
       "applicability": "required",
@@ -186,7 +186,7 @@
     },
     {
       "rule": "runtime-user-isolation",
-      "target": "D:\\gameMaker\\GameDevSkills\\.work\\runtime-tests\\shared\\user\\APPDATA\\Godot\\app_userdata\\EngineeringIsolationFixture",
+      "target": "<PROJECT_ROOT>\\.work\\runtime-tests\\shared\\user\\APPDATA\\Godot\\app_userdata\\EngineeringIsolationFixture",
       "applicability": "required",
       "status": "pass",
       "evidence": "引擎报告实际 user:// 路径"
@@ -196,11 +196,11 @@
       "target": "Godot",
       "applicability": "required",
       "status": "fail",
-      "evidence": "D:\\gameMaker\\GameDevSkills\\.work\\runtime-tests\\shared\\runtime.log"
+      "evidence": "<PROJECT_ROOT>\\.work\\runtime-tests\\shared\\runtime.log"
     },
     {
       "rule": "source-unchanged",
-      "target": "C:\\Users\\rick\\AppData\\Local\\Temp\\tmp6ah8atg_\\project",
+      "target": "<USER_HOME>\\AppData\\Local\\Temp\\tmp6ah8atg_\\project",
       "applicability": "required",
       "status": "pass",
       "evidence": "sha256 before/after"
@@ -217,30 +217,30 @@
   ],
   "commands": [
     [
-      "D:\\tools3\\Godot_v4.5.1-stable_mono_win64\\Godot_v4.5.1-stable_mono_win64_console.exe",
+      "<TOOLS_ROOT>\\Godot_v4.5.1-stable_mono_win64\\Godot_v4.5.1-stable_mono_win64_console.exe",
       "--version"
     ],
     [
-      "D:\\tools3\\Godot_v4.5.1-stable_mono_win64\\Godot_v4.5.1-stable_mono_win64_console.exe",
+      "<TOOLS_ROOT>\\Godot_v4.5.1-stable_mono_win64\\Godot_v4.5.1-stable_mono_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\runtime-tests\\shared\\project",
+      "<PROJECT_ROOT>\\.work\\runtime-tests\\shared\\project",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\runtime-tests\\shared\\import.engine.log",
+      "<PROJECT_ROOT>\\.work\\runtime-tests\\shared\\import.engine.log",
       "--editor",
       "--import"
     ],
     [
-      "D:\\tools3\\Godot_v4.5.1-stable_mono_win64\\Godot_v4.5.1-stable_mono_win64_console.exe",
+      "<TOOLS_ROOT>\\Godot_v4.5.1-stable_mono_win64\\Godot_v4.5.1-stable_mono_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\runtime-tests\\shared\\project",
+      "<PROJECT_ROOT>\\.work\\runtime-tests\\shared\\project",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\runtime-tests\\shared\\runtime.engine.log",
+      "<PROJECT_ROOT>\\.work\\runtime-tests\\shared\\runtime.engine.log",
       "--script",
       "res://_gdev_inspect_runtime.gd",
       "--",
-      "D:\\gameMaker\\GameDevSkills\\.work\\runtime-tests\\shared\\probe.json"
+      "<PROJECT_ROOT>\\.work\\runtime-tests\\shared\\probe.json"
     ]
   ],
   "tool": {
@@ -265,7 +265,7 @@
   "engine": {
     "version": "4.5.1.stable.mono.official.f62fdbde1",
     "sha256": "fd5c88fd05afc7c2d965777320deaec5a80c31363c0bb33d7b48025376f96c5f",
-    "path": "D:\\tools3\\Godot_v4.5.1-stable_mono_win64\\Godot_v4.5.1-stable_mono_win64_console.exe"
+    "path": "<TOOLS_ROOT>\\Godot_v4.5.1-stable_mono_win64\\Godot_v4.5.1-stable_mono_win64_console.exe"
   },
   "mode": "headless-logic-only",
   "exit_code": 1

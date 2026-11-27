@@ -69,7 +69,7 @@
 
 ```powershell
 python .agents/skills/gdev-verify/scripts/check_project.py check --project . --contract art/evidence/ember_staff/contract.json
-& 'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --version
+& '<TOOLS_ROOT>/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --version
 ```
 
 保存检查退出码、findings 和 coverage。不支持编码或无法解码应记“受阻/未完成”，不能记通过。引擎版本使用实际输出，本次仅知道可用程序路径，未运行版本验证。

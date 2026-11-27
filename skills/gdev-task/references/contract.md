@@ -13,6 +13,8 @@
 
 所有本地资源路径均使用正斜杠，必须在工程内，不能含空段、`.`、`..`、驱动器或链接；大小写必须匹配实际交付。Schema 负责字段结构，文件存在、路径安全、重复资产路径、模块归属等跨记录/工程语义由运行检查器检查。
 
+每个 `pixel_profiles` 还可声明 `palette_audit`（必填 `max_channel_delta`，可选带理由的 `protected_colors`）与 `approved_remaps`（`from`/`to`/`reason`）。均按组生效，格式与候选/退役门禁见 [近色审计](../../gdev-pixel/references/palette-audit.md)。不填时保留旧行为；保护色归属、退役来源与目标等跨字段语义由检查器验证。新增字段需要支持此扩展的工具，v1.0.0 原版会拒绝未知字段，不能混用新契约与旧检查器。
+
 ## 资源元数据
 
 `assets` 的可选字段：
@@ -57,3 +59,5 @@ scene 使用 `res://` 路径；properties 必填 scene/node/property/expected（
 保留 `status`、`findings`、`manual`；新增规则级 `coverage` 与工具/显式版本 `evidence`。每条覆盖包含 rule、target、applicability、status、evidence、tool。checked 表示执行过该范围的检查，结合 failed/exception 及 findings 判断结果；metadata-only、not-run、not-applicable 都不代表运行验证通过。
 
 退出码 0 表示声明的静态规则未发现错误或阻塞，1 表示规则失败，2 表示输入无效或有待引擎/人工确认的检查。即使静态退出 0，也必须阅读 manual 与 coverage；真实解码、动态资源、视觉、物理设备与平台认证未执行就不能写通过。
+
+近色候选使用 `warning` / `needs-review`，不改变退出码；它表示应复核的美术候选，不是已失败的确定性约束。`palette-audit` 的 checked 仅表示审计算法执行过，是否覆盖全组须另看 `coverage_complete`。

@@ -17,6 +17,7 @@ NUMBER = {"type": "number"}
 POSITIVE = {"type": "integer", "minimum": 1}
 NONNEGATIVE = {"type": "integer", "minimum": 0}
 BOOL = {"type": "boolean"}
+RGB = {"type": "string", "pattern": r"^#[0-9A-Fa-f]{6}$", "maxLength": 7}
 PAIR = array(POSITIVE, minItems=2, maxItems=2)
 RES = {"type": "string", "pattern": r"^res://(?:[^./\\:\s][^/\\:]*?/)*[^./\\:\s][^/\\:]*$"}
 SCALAR = {"type": ["string", "number", "boolean"]}
@@ -38,9 +39,14 @@ SCHEMA = {
         "pixel": obj({"native_unit_px": nullable(POSITIVE), "viewport": nullable(PAIR), **{k: nullable(TEXT) for k in ("scale_policy", "font_policy", "camera_policy")}}),
         "pixel_profiles": array(obj({
             "name": TEXT,
-            "palette": array({"type": "string", "pattern": r"^#[0-9A-Fa-f]{6}$", "maxLength": 7}, minItems=1, uniqueItems=True),
+            "palette": array(RGB, minItems=1, uniqueItems=True),
             "max_visible_colors": POSITIVE,
             "alpha_policy": {"enum": ["binary", "opaque", "any"]},
+            "palette_audit": obj({
+                "max_channel_delta": {"type": "integer", "minimum": 0, "maximum": 255},
+                "protected_colors": array(obj({"color": RGB, "reason": TEXT}, ("color", "reason")), maxItems=512),
+            }, ("max_channel_delta",)),
+            "approved_remaps": array(obj({"from": RGB, "to": RGB, "reason": TEXT}, ("from", "to", "reason")), maxItems=512),
         }, ("name", "palette", "max_visible_colors", "alpha_policy"))),
         "assets": array(obj({
             "path": TEXT, "source": TEXT, "license": TEXT, "size": PAIR, "frame_size": PAIR,
@@ -90,6 +96,8 @@ def validate(value, schema=SCHEMA, location="contract"):
     if type(value) in (int, float):
         if value < schema.get("minimum", -math.inf) or value <= schema.get("exclusiveMinimum", -math.inf):
             raise ValueError(location + " 小于允许下界")
+        if value > schema.get("maximum", math.inf):
+            raise ValueError(location + " 大于允许上界")
     if isinstance(value, dict):
         for key in schema.get("required", []):
             if key not in value:

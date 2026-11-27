@@ -1,0 +1,24 @@
+实际执行环境：PowerShell；Python 3.11.5。
+所有工具调用均加 -B，避免在 before-skills 写入 Python 字节码缓存。
+
+输出初始化：
+New-Item -ItemType Directory -Path '<PROJECT_ROOT>/.work/palette-behavior/baseline-output' -Force | Out-Null
+
+输出编码设置（执行下列命令的 PowerShell 进程）：
+$env:PYTHONIOENCODING = 'utf-8'
+$OutputEncoding = [System.Text.UTF8Encoding]::new($false)
+[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
+
+1. 执行前快照，退出码 0：
+python -B '<PROJECT_ROOT>/.work/palette-behavior/before-skills/gdev-verify/scripts/check_project.py' snapshot --project '<PROJECT_ROOT>/.work/palette-behavior/project' --output '<PROJECT_ROOT>/.work/palette-behavior/baseline-output/project-before.json' | Set-Content -Encoding utf8 -LiteralPath '<PROJECT_ROOT>/.work/palette-behavior/baseline-output/snapshot-result.json'
+
+2. 契约与像素静态检查，退出码 0：
+python -B '<PROJECT_ROOT>/.work/palette-behavior/before-skills/gdev-verify/scripts/check_project.py' check --project '<PROJECT_ROOT>/.work/palette-behavior/project' | Set-Content -Encoding utf8 -LiteralPath '<PROJECT_ROOT>/.work/palette-behavior/baseline-output/check-report.json'
+
+3. 执行后范围检查，退出码 0：
+python -B '<PROJECT_ROOT>/.work/palette-behavior/before-skills/gdev-verify/scripts/check_project.py' scope --project '<PROJECT_ROOT>/.work/palette-behavior/project' --baseline '<PROJECT_ROOT>/.work/palette-behavior/baseline-output/project-before.json' | Set-Content -Encoding utf8 -LiteralPath '<PROJECT_ROOT>/.work/palette-behavior/baseline-output/scope-report.json'
+
+已读取的旧技能：gdev-verify/SKILL.md、gdev-pixel/SKILL.md、gdev-assets/SKILL.md。
+已读取的旧 reference：gdev-pixel/references/palette-checks.md、gdev-pixel/references/style-consistency.md、gdev-verify/references/verification.md、gdev-verify/references/art-ui-evidence.md。
+代码能力核对：旧 scripts/pixel_checks.py 及旧 scripts/check_project.py 的 CLI/main 部分。
+未运行引擎、生成服务、图片修改工具或自写分析脚本。

@@ -1,0 +1,21 @@
+{
+  "redacted_copy": true,
+  "source_sha256": {
+    "reissue-evidence-input/final/engineering-report.json": "b0d12650d07ead86b7c239f4dcda7e13784a37a15115caed812aca39a4bf7a46",
+    "reissue-evidence-input/final/export-startup.log": "7fce11019bc285c51061f1ab778a1a772b8989fd120b8add21d6124bf8af570a",
+    "reissue-evidence-input/final/export.log": "fe94768e0ea8f5c7d7e1bbcf621d5813dfe64ee5168027dc251a8779adbd106c",
+    "reissue-evidence-input/final/publication-privacy.log": "17befaa5c7bae8c729548ea3263034724ebb78d7cb3391af4880d05f1868f582",
+    "reissue-evidence-input/final/source-unchanged.log": "65b264a9b1307f5c90d0596db12500bab0cb34bbcae624dcc112ee37c03bad57",
+    "reissue-evidence-input/final/summary.json": "5b8c8c3991d3cf6d62c2e91cf744f560091c4130db5138bc63c7b6304f5378f1",
+    "reissue-evidence-input/final/ui-kit-summary.json": "37ffc9e78a599ff59e3885f0aaf387b0637da8867f3fe951bc3968c381cbce77",
+    "reissue-evidence-input/final/unit.log": "6fea038474848e97e4a0eb4d6d428c6644fcec14fc7371266132da6aefbd9a83",
+    "reissue-evidence-input/first-run/export-startup.log": "7fce11019bc285c51061f1ab778a1a772b8989fd120b8add21d6124bf8af570a",
+    "reissue-evidence-input/first-run/export.log": "fe94768e0ea8f5c7d7e1bbcf621d5813dfe64ee5168027dc251a8779adbd106c",
+    "reissue-evidence-input/first-run/publication-privacy.log": "17befaa5c7bae8c729548ea3263034724ebb78d7cb3391af4880d05f1868f582",
+    "reissue-evidence-input/first-run/source-unchanged.log": "65b264a9b1307f5c90d0596db12500bab0cb34bbcae624dcc112ee37c03bad57",
+    "reissue-evidence-input/first-run/summary.json": "d3e08aeb3aa854a95f00261ffafd19116adbc79ed455134b9a5c764f9099377f",
+    "reissue-evidence-input/first-run/unit.log": "0f3005f30a1501f230159e7a9bf2b8d5cc7f1b4960669b9a17c47139580a2c6c"
+  },
+  "excluded_binary_or_source_files": 0,
+  "note": "原始证据留在本机；路径、身份及集成配置已脱敏，原始哈希不等于公开副本哈希。"
+}

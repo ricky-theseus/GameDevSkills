@@ -13,9 +13,9 @@ loading_editor_layout: begin: 正在加载编辑器 steps: 5
 loading_editor_layout: end
 ERROR: Cannot export project with preset "Windows Test" due to configuration errors:
 指定路径不存在导出模板：
-C:/Users/rick/AppData/Roaming/Godot/export_templates/4.4.1.stable.mono/windows_debug_x86_64.exe
+<USER_HOME>/AppData/Roaming/Godot/export_templates/4.4.1.stable.mono/windows_debug_x86_64.exe
 指定路径不存在导出模板：
-C:/Users/rick/AppData/Roaming/Godot/export_templates/4.4.1.stable.mono/windows_release_x86_64.exe
+<USER_HOME>/AppData/Roaming/Godot/export_templates/4.4.1.stable.mono/windows_release_x86_64.exe
 
    at: _fs_changed (editor/editor_node.cpp:1087)
 ERROR: Project export for preset "Windows Test" failed.

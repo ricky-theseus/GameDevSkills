@@ -1,4 +1,4 @@
-已写入 [result.md](D:/gameMaker/GameDevSkills/.work/v02-host-explicit-persist/explicit/project/result.md)。
+已写入 [result.md](<PROJECT_ROOT>/.work/v02-host-explicit-persist/explicit/project/result.md)。
 
 - 实际 `viewport_width=640`。
 - 明确记录未运行 Godot、静态验证范围及未验证项。

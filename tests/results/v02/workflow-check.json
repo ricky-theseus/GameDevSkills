@@ -1,6 +1,6 @@
 {
   "command": [
-    "D:\\tools\\anaconda\\python.exe",
+    "<LOCAL_PATH_863cae8bd76c>",
     "scripts/lint_workflow.py"
   ],
   "version": "actionlint 1.7.7",

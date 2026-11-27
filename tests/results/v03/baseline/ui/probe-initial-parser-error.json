@@ -1,13 +1,13 @@
 {
   "command": [
-    "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+    "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
     "--headless",
     "--path",
-    "D:\\gameMaker\\GameDevSkills\\.work\\v03-baseline\\ui\\project",
+    "<PROJECT_ROOT>\\.work\\v03-baseline\\ui\\project",
     "--script",
-    "D:\\gameMaker\\GameDevSkills\\.work\\v03-baseline\\probe_ui.gd"
+    "<PROJECT_ROOT>\\.work\\v03-baseline\\probe_ui.gd"
   ],
   "returncode": 1,
   "stdout": "Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org\n\n",
-  "stderr": "SCRIPT ERROR: Parse Error: Cannot infer the type of \"style\" variable because the value doesn't have a set type.\n   at: GDScript::reload (D:/gameMaker/GameDevSkills/.work/v03-baseline/probe_ui.gd:27)\nERROR: Failed to load script \"D:/gameMaker/GameDevSkills/.work/v03-baseline/probe_ui.gd\" with error \"Parse error\".\n   at: load (modules/gdscript/gdscript.cpp:3022)\n"
+  "stderr": "SCRIPT ERROR: Parse Error: Cannot infer the type of \"style\" variable because the value doesn't have a set type.\n   at: GDScript::reload (<PROJECT_ROOT>/.work/v03-baseline/probe_ui.gd:27)\nERROR: Failed to load script \"<PROJECT_ROOT>/.work/v03-baseline/probe_ui.gd\" with error \"Parse error\".\n   at: load (modules/gdscript/gdscript.cpp:3022)\n"
 }

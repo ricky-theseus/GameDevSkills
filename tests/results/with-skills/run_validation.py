@@ -1,10 +1,11 @@
+import argparse
 import json
 from pathlib import Path
 import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parent
-ENGINE = Path("D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe")
+ENGINE = None
 PROJECT = ROOT / "project"
 EVIDENCE = ROOT / "evidence"
 
@@ -24,6 +25,9 @@ def run(name, arguments):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="复跑历史原创案例；引擎由调用者明确提供。")
+    parser.add_argument("--godot", type=Path, required=True)
+    ENGINE = parser.parse_args().godot.resolve()
     run("engine-version", ["--headless", "--version"])
     run("import", ["--headless", "--path", str(PROJECT), "--editor", "--import"])
     run("smoke", ["--headless", "--path", str(PROJECT), "--script", "res://tests/smoke.gd"])

@@ -4,7 +4,7 @@
     {
       "name": "version",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--version"
       ],
       "exit_code": 0
@@ -12,15 +12,15 @@
     {
       "name": "behavior-import",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\v03-ui-fixture\\builtin-4.5.1-unit\\baseline",
+        "<PROJECT_ROOT>\\.work\\v03-ui-fixture\\builtin-4.5.1-unit\\baseline",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\v03-ui-fixture\\builtin-4.5.1-unit\\behavior-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\v03-ui-fixture\\builtin-4.5.1-unit\\behavior-import.engine.log"
       ],
       "exit_code": 3221225477
     }
@@ -60,7 +60,7 @@
     "target device"
   ],
   "engine": {
-    "path": "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+    "path": "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
     "sha256": "f0336c8b2ae039d39767a64c416f01b1b49d95d8dde87724012874dd4be1c1a8",
     "version": "4.5.1.stable.official.f62fdbde1"
   },

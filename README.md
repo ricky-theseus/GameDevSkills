@@ -23,6 +23,10 @@
 
 ## 使用与验证
 
+本次 v1.0.0 重发包含[近色审计](skills/gdev-pixel/references/palette-audit.md)：按素材组报告近色候选、保护色及用途，并检查已批准退役颜色是否回流；不自动改图或压缩色板。
+
+公开文档与测试记录使用脱敏副本，CI 检查公开文件和新提交身份，并只上传安全副本。原始证据保留本机，旧 Git 历史按作者要求保留。发布范围、ZIP 检查与同名标签刷新见[公开发布说明](docs/PUBLICATION.md)。
+
 已有项目先读取现有决定；不强制创建契约。需要自动守护时使用 [契约与 JSON Schema](skills/gdev-task/references/contract.md)，未确认参数保持 null。
 
 ```powershell
@@ -68,6 +72,8 @@ python -X utf8 scripts/manage.py uninstall --apply
 美术生产规则：[生成参考 → Aseprite 原生重绘 → Godot 验证](skills/gdev-assets/references/pixel-production.md)。默认路线沿用用户习惯，已确认的其他项目路线优先。提供可安装的[素材任务模板](skills/gdev-assets/assets/pixel-art-task.md)与[项目风格模板](skills/gdev-assets/assets/pixel-style-profile.md)，不重复维护项目已有规范。
 
 风格一致性：[基准、素材分组与同场景对照](skills/gdev-pixel/references/style-consistency.md)；机器检查使用 [命名像素策略](skills/gdev-pixel/references/palette-checks.md)。按单个 PNG 的可见 RGB 并集检查色板和预算，忽略全透明隐藏 RGB，独立检查 alpha。不是全项目统一 16 色，也不按 8-bit / 16-bit 标签推测数值。
+
+当前工作树的未发布扩展：[近色审计与退役检查](skills/gdev-pixel/references/palette-audit.md)，附[测试结果与行为证据](tests/RESULTS-palette-audit.md)。按组报告近色候选、颜色用途与保护色；已批准退役颜色再次出现时由 CI 报错。现有 v1.0.0 tag 不包含这项扩展，不自动改图或降低颜色预算。
 
 游戏 UI：[素材与游戏文案](skills/gdev-ui/references/assets-and-copy.md)、[界面简报](skills/gdev-ui/assets/game-ui-brief.md)。优先成套皮肤与现有组件，文字独立可翻译，按玩家决策安排信息；机制准确、风味合题材。不禁用代码 UI，也不以关键词/字数阈值裁定游戏文案。与 impeccable 共用项目依据，补充 Godot 的实际交互和验证约束。
 

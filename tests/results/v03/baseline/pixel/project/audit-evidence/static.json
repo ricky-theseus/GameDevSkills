@@ -24,7 +24,7 @@
   "coverage": [
     {
       "rule": "contract-schema",
-      "target": "D:\\gameMaker\\GameDevSkills\\.work\\v03-baseline\\pixel\\project\\game-dev-contract.json",
+      "target": "<PROJECT_ROOT>\\.work\\v03-baseline\\pixel\\project\\game-dev-contract.json",
       "applicability": "declared",
       "status": "checked",
       "evidence": "schema_version=1；严格字段结构",

@@ -91,7 +91,8 @@ class FormatTests(unittest.TestCase):
             root = Path(directory)
             (root / ".codex/skills/gdev-task").mkdir(parents=True)
             target = root / ".agents/skills/../skills"
-            with mock.patch.object(Path, "home", return_value=root), mock.patch.dict(os.environ, {}, clear=True):
+            # 只替换读取映射，避免 Windows 清空环境时丢失 Git 的空配置值。
+            with mock.patch.object(Path, "home", return_value=root), mock.patch.object(manager.os, "environ", {}):
                 with self.assertRaisesRegex(ValueError, "另一用户级目录"):
                     manager.plan("install", target, ROOT / "skills")
 

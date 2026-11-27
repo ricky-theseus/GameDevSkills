@@ -5,7 +5,7 @@
       "target": "res://",
       "applicability": "required",
       "status": "pass",
-      "evidence": "D:\\gameMaker\\GameDevSkills\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\import.log"
+      "evidence": "<PROJECT_ROOT>\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\import.log"
     },
     {
       "applicability": "required",
@@ -474,7 +474,7 @@
     },
     {
       "rule": "runtime-user-isolation",
-      "target": "D:\\gameMaker\\GameDevSkills\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\user\\APPDATA\\Godot\\app_userdata\\OriginalUiKitFixture",
+      "target": "<PROJECT_ROOT>\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\user\\APPDATA\\Godot\\app_userdata\\OriginalUiKitFixture",
       "applicability": "required",
       "status": "pass",
       "evidence": "引擎报告实际 user:// 路径"
@@ -484,11 +484,11 @@
       "target": "Godot",
       "applicability": "required",
       "status": "pass",
-      "evidence": "D:\\gameMaker\\GameDevSkills\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\runtime.log"
+      "evidence": "<PROJECT_ROOT>\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\runtime.log"
     },
     {
       "rule": "source-unchanged",
-      "target": "D:\\gameMaker\\GameDevSkills\\tests\\fixtures\\ui-kit",
+      "target": "<PROJECT_ROOT>\\tests\\fixtures\\ui-kit",
       "applicability": "required",
       "status": "pass",
       "evidence": "sha256 before/after"
@@ -508,30 +508,30 @@
   ],
   "commands": [
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
       "--version"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\project",
+      "<PROJECT_ROOT>\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\project",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\import.engine.log",
+      "<PROJECT_ROOT>\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\import.engine.log",
       "--editor",
       "--import"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\project",
+      "<PROJECT_ROOT>\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\project",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\runtime.engine.log",
+      "<PROJECT_ROOT>\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\runtime.engine.log",
       "--script",
       "res://_gdev_inspect_runtime.gd",
       "--",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\probe.json"
+      "<PROJECT_ROOT>\\.work\\v03-ui-fixture\\final-4.4.1\\runtime\\probe.json"
     ]
   ],
   "tool": {
@@ -566,7 +566,7 @@
   "engine": {
     "version": "4.4.1.stable.official.49a5bc7b6",
     "sha256": "239e9d89c02c8e20f3a599da4b3efab2760b240daa889dd754e2fc2bcd8d0c7d",
-    "path": "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe"
+    "path": "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe"
   },
   "mode": "headless-logic-only",
   "exit_code": 0

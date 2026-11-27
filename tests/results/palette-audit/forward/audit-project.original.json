@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "root": "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\audit-project",
+  "files": {
+    "actor.png": "b469248ca0e2db4509189b7d25f28b461155ed0768dc804e52d2c32d11e6d48e",
+    "game-dev-contract.json": "fe04e70de301edd5c0beb0811e3adf7e694a9ea485c379a2e403c78cef4dac76",
+    "next.png": "8ddfa84de8541233c15c7f956d7b84e071851740737bd9231ac00da35bf4a5f5",
+    "project.godot": "5f12a0d1b286f6494c4c2644df2d265b1691cc77a3619c02d8aeb92dfed05f3c",
+    "ui.png": "b2accfe8c31c02d26fa2fbfbfe8ddc78c9dd541817c66473165bdf3c66f251ca"
+  }
+}

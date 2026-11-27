@@ -14,7 +14,7 @@
 
 1. `python -m unittest discover -s tests -p test_pixel_checks.py -v`：24 项通过，耗时 13.422 秒。
 2. `python scripts/validate_collection.py`：`status=pass`、`errors=[]`；六技能入口、格式、技能内相对资料引用和契约 Schema 校验通过。
-3. 独立运行 UI runner，使用 Godot `4.4.1.stable.mono.official.49a5bc7b6`、新临时目录和 `--mutations`。基线报告完成 112 条行为断言且无失败；随后 runtime-import 失败，运行期间 fixture 源码也发生并行修改，runner 最终正确返回 fail，未进入五项变异。该样本不作为稳定版本 UI 通过证据，也不把并行修改或已知环境故障报告为新的产品缺陷。原始证据位于 `C:/Users/rick/AppData/Local/Temp/gdev-v03-review-7bb58eefeb7348aab9be4b9310031227/`。
+3. 独立运行 UI runner，使用 Godot `4.4.1.stable.mono.official.49a5bc7b6`、新临时目录和 `--mutations`。基线报告完成 112 条行为断言且无失败；随后 runtime-import 失败，运行期间 fixture 源码也发生并行修改，runner 最终正确返回 fail，未进入五项变异。该样本不作为稳定版本 UI 通过证据，也不把并行修改或已知环境故障报告为新的产品缺陷。原始证据位于 `<USER_HOME>/AppData/Local/Temp/gdev-v03-review-7bb58eefeb7348aab9be4b9310031227/`。
 4. 核对 `.work/v03-behavior-{ui,pixel,coexist,art-route}` 的实际报告：均为 `executed-needs-review`，保护原文件未变、未标记工具受阻；各报告 `source_hashes` 与对应案例 `before.json` 中实际复制的技能逐文件一致。这仅验证证据版本和保护范围，不代替产物质量复核。
 
 ## 收尾边界

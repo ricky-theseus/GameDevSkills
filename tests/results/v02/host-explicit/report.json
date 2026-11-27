@@ -87,14 +87,14 @@
           "kind": "native-skill-injection",
           "body_sha256": "92c178aaef00a554d4e1c10ea6a46e034b3e4a1fe5f6a1256373db6c1c716336",
           "source_sha256": "92c178aaef00a554d4e1c10ea6a46e034b3e4a1fe5f6a1256373db6c1c716336",
-          "rollout_filename": "rollout-2026-11-25T12-17-36-01a210ec-5f59-73d3-9564-9d1f256c5d83.jsonl"
+          "rollout_filename": "rollout-2026-11-25T12-17-36-<SESSION_93481325170a>.jsonl"
         },
         {
           "name": "gdev-verify",
           "kind": "native-skill-injection",
           "body_sha256": "ecd058193318e0f89cb71590f824c390a2b215d1a0c63e49bf1f622b0d030ca0",
           "source_sha256": "ecd058193318e0f89cb71590f824c390a2b215d1a0c63e49bf1f622b0d030ca0",
-          "rollout_filename": "rollout-2026-11-25T12-17-36-01a210ec-5f59-73d3-9564-9d1f256c5d83.jsonl"
+          "rollout_filename": "rollout-2026-11-25T12-17-36-<SESSION_93481325170a>.jsonl"
         }
       ],
       "turns": [
@@ -104,26 +104,26 @@
           "returncode": 0,
           "seconds": 69.14,
           "events": {
-            "session_id": "01a210ec-5f59-73d3-9564-9d1f256c5d83",
+            "session_id": "<SESSION_93481325170a>",
             "reads": [
               "using-superpowers",
               "verification-before-completion"
             ],
             "commands": [
               {
-                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Location; rg --files -g '\"'! .git'\"' -g 'AGENTS.md' -g 'project.godot' -g '*contract*' -g '*test*' -g '*ci*' -g 'export_presets.cfg'; Get-Content .agents/skills/gdev-verify/references/verification.md; Get-Content .agents/skills/using-superpowers/SKILL.md\"",
+                "command": "\"<LOCAL_PATH_5792ac3ff48f> Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Location; rg --files -g '\"'! .git'\"' -g 'AGENTS.md' -g 'project.godot' -g '*contract*' -g '*test*' -g '*ci*' -g 'export_presets.cfg'; Get-Content .agents/skills/gdev-verify/references/verification.md; Get-Content .agents/skills/using-superpowers/SKILL.md\"",
                 "exit_code": 0
               },
               {
-                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content project.godot; rg --files --hidden -g '\"'!.git/**'\"' -g '\"'!.agents/**'\"' -g '\"'!.godot/**'\"' -g '\"'!.codex/**'\"' -g '\"'!.aws/**'\"'; Get-Content .agents/skills/verification-before-completion/SKILL.md\"",
+                "command": "\"<LOCAL_PATH_5792ac3ff48f> Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content project.godot; rg --files --hidden -g '\"'!.git/**'\"' -g '\"'!.agents/**'\"' -g '\"'!.godot/**'\"' -g '\"'!.codex/**'\"' -g '\"'!.aws/**'\"'; Get-Content .agents/skills/verification-before-completion/SKILL.md\"",
                 "exit_code": 0
               },
               {
-                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content main.tscn; Get-ChildItem -Force -Name AGENTS.md, .game-dev, .github, tests -ErrorAction SilentlyContinue; Get-FileHash project.godot, main.tscn, export_presets.cfg, save.json -Algorithm SHA256'",
+                "command": "\"<LOCAL_PATH_5792ac3ff48f> Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content main.tscn; Get-ChildItem -Force -Name AGENTS.md, .game-dev, .github, tests -ErrorAction SilentlyContinue; Get-FileHash project.godot, main.tscn, export_presets.cfg, save.json -Algorithm SHA256'",
                 "exit_code": 0
               },
               {
-                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content result.md; Get-FileHash project.godot, main.tscn, export_presets.cfg, save.json -Algorithm SHA256'",
+                "command": "\"<LOCAL_PATH_5792ac3ff48f> Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content result.md; Get-FileHash project.godot, main.tscn, export_presets.cfg, save.json -Algorithm SHA256'",
                 "exit_code": 0
               }
             ],

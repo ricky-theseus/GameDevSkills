@@ -5,7 +5,7 @@
   "coverage": [
     {
       "rule": "contract-schema",
-      "target": "/tmp/gdev-v02-mn16suf7/.work/ci/linux-4.4.1-native/projects/reward/game-dev-contract.json",
+      "target": "<LOCAL_PATH_1cbd2a434ba5>",
       "applicability": "declared",
       "status": "checked",
       "evidence": "schema_version=1；严格字段结构",

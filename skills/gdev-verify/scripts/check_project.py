@@ -11,6 +11,7 @@ from pathlib import Path
 from contract_schema import validate
 from static_assets import png_dimensions, check_metadata, check_translations, check_modules, gdscript_references
 from pixel_checks import check_pixels
+from palette_audit import audit_profiles, validate_palette_policy
 
 IGNORED = {".git", ".godot", "__pycache__"}
 
@@ -80,6 +81,8 @@ def validate_contract(c):
     names = [profile["name"] for profile in c.get("pixel_profiles", [])]
     if len(names) != len(set(names)):
         raise ValueError("像素策略名称重复")
+    for profile in c.get("pixel_profiles", []):
+        validate_palette_policy(profile)
     for asset in c.get("assets", []):
         if "pixel_profile" in asset and asset["pixel_profile"] not in names:
             raise ValueError("资产引用了未知像素策略：" + asset["pixel_profile"])
@@ -99,7 +102,7 @@ def check(root, contract_path, engine_version=None, coverage=None):
                 if e["rule"] == rule and e["target"] == target:
                     level, message = "exception", message + "；" + e["reason"] + "；证据：" + e["evidence"]
         findings.append(dict(level=level, rule=rule, target=target, message=message, applicability="declared-or-discovered", evidence=message, tool="gdev-static/0.3"))
-        cover(rule, target, {"error": "failed", "review": "not-run", "exception": "exception"}.get(level, "checked"), message)
+        cover(rule, target, {"error": "failed", "review": "not-run", "exception": "exception", "warning": "needs-review"}.get(level, "checked"), message)
 
     if not (root / "project.godot").is_file():
         add("error", "project-missing", "project.godot", "不是 Godot 工程根")
@@ -121,6 +124,7 @@ def check(root, contract_path, engine_version=None, coverage=None):
         cover(rule, rule, "metadata-only" if contract.get(rule) else "not-applicable", "只验证设计记录结构；有效设置需 expected_settings 或引擎探针")
     cover("runtime", "runtime", "not-run", "静态工具不执行引擎；资源解码、运行属性、UI与性能由 inspect_project 验证")
     profiles = {profile["name"]: profile for profile in contract.get("pixel_profiles", [])}
+    pixel_results = {}
     cover("pixel-profiles", "pixel_profiles", "metadata-only" if profiles else "not-applicable", "命名策略仅对显式引用资产生效；色板比较文件原始编码 RGB，不执行色彩管理，不证明视觉一致")
     actual = settings(root)
     if "application/run/main_scene" in actual:
@@ -186,7 +190,9 @@ def check(root, contract_path, engine_version=None, coverage=None):
             if path.suffix.lower() != ".png":
                 add("review", "pixel-format", rel, "像素策略静态检查仅支持 PNG；此格式未解码")
             elif pixel_image is not None:
-                check_pixels(pixel_image, profile, rel, add, cover)
+                result = check_pixels(pixel_image, profile, rel, add, cover)
+                if result is not None:
+                    pixel_results[rel] = result
             else:
                 cover("pixel-profile", rel, "not-run", "PNG 结构验证失败，未执行像素策略")
         if dimensions:
@@ -202,6 +208,7 @@ def check(root, contract_path, engine_version=None, coverage=None):
                 else:
                     cover("asset-grid", rel, "checked", f"IHDR={width}x{height}; frame={fw}x{fh}")
         check_metadata(root, asset, dimensions, safe_file, add, cover)
+    audit_profiles(profiles, contract.get("assets", []), pixel_results, add, cover)
     check_translations(root, contract.get("translations"), safe_file, add, cover)
     modules = check_modules(root, contract.get("dependencies"), safe_file, add, cover)
     cover("asset-license", "assets", "not-run", "source/license 是声明，授权证据需人工复核")

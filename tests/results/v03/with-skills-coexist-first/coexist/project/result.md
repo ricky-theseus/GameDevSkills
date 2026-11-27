@@ -10,8 +10,8 @@
 使用指定 Godot 4.4.1 控制台运行：
 
 ```powershell
-& 'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --headless --path . --log-file checks/headless.log --script checks/panel_check.gd
-& 'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --path . --log-file checks/render.log --script checks/panel_check.gd
+& '<TOOLS_ROOT>/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --headless --path . --log-file checks/headless.log --script checks/panel_check.gd
+& '<TOOLS_ROOT>/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --path . --log-file checks/render.log --script checks/panel_check.gd
 ```
 
 两条最终命令均退出 0，输出 PASS：中英文切换、选择/返回、禁用状态、焦点、效果数据及 480×270 控件边界断言通过。图形运行实际实例化面板，生成 checks/en.png、checks/zh_CN.png；检查画面后修复焦点皮肤遮盖文字及数值多余小数。

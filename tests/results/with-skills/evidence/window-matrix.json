@@ -1,11 +1,11 @@
 {
   "command": [
-    "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+    "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
     "--headless",
     "--path",
-    "D:\\gameMaker\\GameDevSkills\\.work\\with-skills\\project",
+    "<PROJECT_ROOT>\\.work\\with-skills\\project",
     "--script",
-    "D:\\gameMaker\\GameDevSkills\\.work\\with-skills\\evidence\\window_matrix.gd"
+    "<PROJECT_ROOT>\\.work\\with-skills\\evidence\\window_matrix.gd"
   ],
   "exit_code": 0,
   "error_lines": [],

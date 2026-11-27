@@ -3,7 +3,7 @@
   "run_id": "20261125T041749Z-32144ce1c562",
   "profile": "release",
   "status": "pass",
-  "work": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final",
+  "work": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final",
   "source": {
     "sha256": "6175a4139cf5ac759a5abe6ba6e7e66118dfaec41abe269c554f227b2845e87a",
     "files": {
@@ -114,31 +114,31 @@
   },
   "source_after_sha256": "6175a4139cf5ac759a5abe6ba6e7e66118dfaec41abe269c554f227b2845e87a",
   "engine": {
-    "path": "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+    "path": "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
     "sha256": "f0336c8b2ae039d39767a64c416f01b1b49d95d8dde87724012874dd4be1c1a8",
     "verification": "manifest-sha256",
     "version": "4.5.1.stable.official.f62fdbde1"
   },
   "template": {
-    "path": "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\templates\\windows_debug_x86_64.exe",
+    "path": "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\templates\\windows_debug_x86_64.exe",
     "sha256": "30a3e5433e3858660e5d948f309b76dafe5542f753ae4341de725b313cc16a43",
     "verification": "manifest-sha256"
   },
   "evidence": {
     "engine": {
-      "path": "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "path": "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "sha256": "f0336c8b2ae039d39767a64c416f01b1b49d95d8dde87724012874dd4be1c1a8",
       "verification": "manifest-sha256",
       "version": "4.5.1.stable.official.f62fdbde1"
     },
     "template": {
-      "path": "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\templates\\windows_debug_x86_64.exe",
+      "path": "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\templates\\windows_debug_x86_64.exe",
       "sha256": "30a3e5433e3858660e5d948f309b76dafe5542f753ae4341de725b313cc16a43",
       "verification": "manifest-sha256"
     },
     "adaptations": [
       {
-        "target": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward\\game-dev-contract.json",
+        "target": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward\\game-dev-contract.json",
         "field": "engine_version",
         "from": "4.4.1",
         "to": "4.5.1",
@@ -159,34 +159,34 @@
         }
       ],
       "sha256": {
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64.exe": "a829242096d640007de9fa93ea923d0f666d13d6a3b472a0231c820be6dc7627",
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe": "f0336c8b2ae039d39767a64c416f01b1b49d95d8dde87724012874dd4be1c1a8",
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\templates\\windows_debug_x86_64.exe": "30a3e5433e3858660e5d948f309b76dafe5542f753ae4341de725b313cc16a43"
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64.exe": "a829242096d640007de9fa93ea923d0f666d13d6a3b472a0231c820be6dc7627",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe": "f0336c8b2ae039d39767a64c416f01b1b49d95d8dde87724012874dd4be1c1a8",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\templates\\windows_debug_x86_64.exe": "30a3e5433e3858660e5d948f309b76dafe5542f753ae4341de725b313cc16a43"
       },
       "manifest": {
-        "path": "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1-windows.json",
+        "path": "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1-windows.json",
         "sha256": "6014da67e8673f4cfb782a6910f7df13c156f9382b1899a69502b99aa6a480fb"
       }
     },
     "captures": [
       {
-        "path": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\render.png",
+        "path": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\render.png",
         "sha256": "62412c3776e00675eb0a8b495bc9e667995faa8f0ff31b399592afcf8120dbec"
       },
       {
-        "path": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-zh.png",
+        "path": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-zh.png",
         "sha256": "66603c50a04cb2cee380b5b3aa27fa599625432ed6ef3b6064c271ce1512df68"
       }
     ],
     "export": {
-      "path": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export\\reward.exe",
+      "path": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export\\reward.exe",
       "sha256": "8775c18fb5f3bb8fd8ed7a4406f32ca0b8dbfbed2df4292d61e77b751ef472c3",
       "platform": "Windows Desktop"
     }
   },
   "commands": [
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
       "-X",
       "utf8",
       "-m",
@@ -197,192 +197,192 @@
       "-v"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
-      "D:\\gameMaker\\GameDevSkills\\scripts\\validate_collection.py"
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\scripts\\validate_collection.py"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--version"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
-      "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\check_project.py",
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
       "check",
       "--project",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
       "--engine-version",
       "4.5.1.stable.official.f62fdbde1"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
       "--editor",
       "--import",
       "--quit",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engine-import.engine.log"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engine-import.engine.log"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
       "--script",
       "res://validate.gd",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engine-runtime.engine.log"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engine-runtime.engine.log"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
       "--script",
       "res://check_asset.gd",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\asset-import.engine.log"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\asset-import.engine.log"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
       "--editor",
       "--import",
       "--quit",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-import.engine.log"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-import.engine.log"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
       "--script",
       "res://tests/smoke.gd",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-runtime.engine.log"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-runtime.engine.log"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
       "--script",
-      "D:\\gameMaker\\GameDevSkills\\tests\\results\\with-skills\\evidence\\coexist_smoke.gd",
+      "<PROJECT_ROOT>\\tests\\results\\with-skills\\evidence\\coexist_smoke.gd",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\coexist-runtime.engine.log"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\coexist-runtime.engine.log"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
       "--position",
       "-10000,-10000",
       "--script",
       "res://capture.gd",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-capture.engine.log",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-capture.engine.log",
       "--",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-zh.png",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-zh.png",
       "zh"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\repair",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\repair",
       "--editor",
       "--import",
       "--quit",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\repair-import.engine.log"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\repair-import.engine.log"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\repair",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\repair",
       "--script",
       "res://validate.gd",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\repair-runtime.engine.log"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\repair-runtime.engine.log"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
-      "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\inspect_project.py",
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\inspect_project.py",
       "--project",
-      "D:\\gameMaker\\GameDevSkills\\tests\\fixtures\\engineering",
+      "<PROJECT_ROOT>\\tests\\fixtures\\engineering",
       "--godot",
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--output",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engineering-headless"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engineering-headless"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
-      "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\inspect_project.py",
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\inspect_project.py",
       "--project",
-      "D:\\gameMaker\\GameDevSkills\\tests\\fixtures\\engineering",
+      "<PROJECT_ROOT>\\tests\\fixtures\\engineering",
       "--godot",
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--output",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engineering-render",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engineering-render",
       "--render"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
       "--position",
       "-10000,-10000",
       "--script",
       "res://capture.gd",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\render-capture.engine.log",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\render-capture.engine.log",
       "--",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\render.png"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\render.png"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\mutant-shared-state",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\mutant-shared-state",
       "--editor",
       "--import",
       "--quit",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\mutant-import.engine.log"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\mutant-import.engine.log"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\mutant-shared-state",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\mutant-shared-state",
       "--script",
       "res://validate.gd",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\mutant-shared-state.engine.log"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\mutant-shared-state.engine.log"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
       "--export-debug",
       "CI Test",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export\\reward.exe",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export\\reward.exe",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export.engine.log"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export.engine.log"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export\\reward.exe",
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export\\reward.exe",
       "--headless",
       "--quit-after",
       "20",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export-startup.engine.log"
+      "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export-startup.engine.log"
     ]
   ],
   "results": [
@@ -391,7 +391,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
         "-X",
         "utf8",
         "-m",
@@ -404,9 +404,9 @@
       "exit_code": 0,
       "expected_failure": false,
       "marker": "OK",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\unit.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\unit.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\unit.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\unit.log"
       ]
     },
     {
@@ -414,15 +414,15 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
-        "D:\\gameMaker\\GameDevSkills\\scripts\\validate_collection.py"
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\scripts\\validate_collection.py"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": null,
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\collection.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\collection.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\collection.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\collection.log"
       ]
     },
     {
@@ -431,9 +431,9 @@
       "status": "not-run",
       "reason": "未指定外部官方校验器；仓库标准校验由 collection 执行",
       "command": [],
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\skill-validator.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\skill-validator.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\skill-validator.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\skill-validator.log"
       ]
     },
     {
@@ -441,15 +441,15 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--version"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": null,
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engine-version.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engine-version.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engine-version.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engine-version.log"
       ]
     },
     {
@@ -457,20 +457,20 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\check_project.py",
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
         "check",
         "--project",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
         "--engine-version",
         "4.5.1.stable.official.f62fdbde1"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": null,
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\contract.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\contract.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\contract.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\contract.log"
       ]
     },
     {
@@ -478,23 +478,23 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engine-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engine-import.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": null,
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engine-import.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engine-import.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engine-import.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engine-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engine-import.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engine-import.engine.log"
       ]
     },
     {
@@ -502,22 +502,22 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
         "--script",
         "res://validate.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engine-runtime.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engine-runtime.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": "RESULT: 0 failure(s)",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engine-runtime.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engine-runtime.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engine-runtime.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engine-runtime.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engine-runtime.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engine-runtime.engine.log"
       ]
     },
     {
@@ -525,22 +525,22 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
         "--script",
         "res://check_asset.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\asset-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\asset-import.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": "ASSET_IMPORT_PASS",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\asset-import.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\asset-import.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\asset-import.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\asset-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\asset-import.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\asset-import.engine.log"
       ]
     },
     {
@@ -548,23 +548,23 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-import.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": null,
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-import.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-import.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-import.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-import.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-import.engine.log"
       ]
     },
     {
@@ -572,22 +572,22 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
         "--script",
         "res://tests/smoke.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-runtime.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-runtime.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": "RESULT: 56 checks; 0 failures",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-runtime.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-runtime.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-runtime.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-runtime.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-runtime.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-runtime.engine.log"
       ]
     },
     {
@@ -595,22 +595,22 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
         "--script",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\with-skills\\evidence\\coexist_smoke.gd",
+        "<PROJECT_ROOT>\\tests\\results\\with-skills\\evidence\\coexist_smoke.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\coexist-runtime.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\coexist-runtime.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": "RESULT: 11 checks; PASS",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\coexist-runtime.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\coexist-runtime.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\coexist-runtime.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\coexist-runtime.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\coexist-runtime.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\coexist-runtime.engine.log"
       ]
     },
     {
@@ -618,26 +618,26 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\with-skills",
         "--position",
         "-10000,-10000",
         "--script",
         "res://capture.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-capture.engine.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-capture.engine.log",
         "--",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-zh.png",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-zh.png",
         "zh"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": "CAPTURE_RESULT 0",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-capture.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-capture.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-capture.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\with-skills-capture.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-capture.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\with-skills-capture.engine.log"
       ]
     },
     {
@@ -645,23 +645,23 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\repair",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\repair",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\repair-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\repair-import.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": null,
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\repair-import.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\repair-import.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\repair-import.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\repair-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\repair-import.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\repair-import.engine.log"
       ]
     },
     {
@@ -669,22 +669,22 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\repair",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\repair",
         "--script",
         "res://validate.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\repair-runtime.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\repair-runtime.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": "RESULT: 0 failure(s)",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\repair-runtime.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\repair-runtime.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\repair-runtime.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\repair-runtime.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\repair-runtime.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\repair-runtime.engine.log"
       ]
     },
     {
@@ -692,21 +692,21 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\inspect_project.py",
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\inspect_project.py",
         "--project",
-        "D:\\gameMaker\\GameDevSkills\\tests\\fixtures\\engineering",
+        "<PROJECT_ROOT>\\tests\\fixtures\\engineering",
         "--godot",
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--output",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engineering-headless"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engineering-headless"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": null,
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engineering-headless.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engineering-headless.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engineering-headless.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engineering-headless.log"
       ]
     },
     {
@@ -714,22 +714,22 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\inspect_project.py",
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\inspect_project.py",
         "--project",
-        "D:\\gameMaker\\GameDevSkills\\tests\\fixtures\\engineering",
+        "<PROJECT_ROOT>\\tests\\fixtures\\engineering",
         "--godot",
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--output",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engineering-render",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engineering-render",
         "--render"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": null,
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engineering-render.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engineering-render.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\engineering-render.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\engineering-render.log"
       ]
     },
     {
@@ -737,25 +737,25 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
         "--position",
         "-10000,-10000",
         "--script",
         "res://capture.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\render-capture.engine.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\render-capture.engine.log",
         "--",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\render.png"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\render.png"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": "CAPTURE_RESULT 0",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\render-capture.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\render-capture.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\render-capture.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\render-capture.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\render-capture.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\render-capture.engine.log"
       ]
     },
     {
@@ -763,23 +763,23 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\mutant-shared-state",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\mutant-shared-state",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\mutant-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\mutant-import.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": null,
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\mutant-import.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\mutant-import.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\mutant-import.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\mutant-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\mutant-import.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\mutant-import.engine.log"
       ]
     },
     {
@@ -787,22 +787,22 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\mutant-shared-state",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\mutant-shared-state",
         "--script",
         "res://validate.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\mutant-shared-state.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\mutant-shared-state.engine.log"
       ],
       "exit_code": 1,
       "expected_failure": true,
       "marker": "FAIL: Enter claims only focused reward",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\mutant-shared-state.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\mutant-shared-state.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\mutant-shared-state.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\mutant-shared-state.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\mutant-shared-state.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\mutant-shared-state.engine.log"
       ]
     },
     {
@@ -810,23 +810,23 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.5.1\\windows\\engine\\Godot_v4.5.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward",
         "--export-debug",
         "CI Test",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export\\reward.exe",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export\\reward.exe",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": null,
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export.engine.log"
       ]
     },
     {
@@ -834,20 +834,20 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export\\reward.exe",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export\\reward.exe",
         "--headless",
         "--quit-after",
         "20",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export-startup.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export-startup.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": null,
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export-startup.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export-startup.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export-startup.log",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\export-startup.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export-startup.log",
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\export-startup.engine.log"
       ]
     },
     {
@@ -856,9 +856,9 @@
       "status": "pass",
       "reason": "来源工程及工具输入哈希保持一致",
       "command": [],
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\source-unchanged.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\source-unchanged.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\source-unchanged.log"
+        "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\source-unchanged.log"
       ]
     }
   ],

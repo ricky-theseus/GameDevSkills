@@ -10,9 +10,9 @@ first_scan_filesystem: begin: 项目初始化 steps: 5
 first_scan_filesystem: end
 ERROR: Cannot export project with preset "Windows Test" due to configuration errors:
 指定路径不存在导出模板：
-D:/gameMaker/GameDevSkills/.work/validation-02lytyz7/runtime/appdata/Godot/export_templates/4.4.1.stable.mono/windows_debug_x86_64.exe
+<PROJECT_ROOT>/.work/validation-02lytyz7/runtime/appdata/Godot/export_templates/4.4.1.stable.mono/windows_debug_x86_64.exe
 指定路径不存在导出模板：
-D:/gameMaker/GameDevSkills/.work/validation-02lytyz7/runtime/appdata/Godot/export_templates/4.4.1.stable.mono/windows_release_x86_64.exe
+<PROJECT_ROOT>/.work/validation-02lytyz7/runtime/appdata/Godot/export_templates/4.4.1.stable.mono/windows_release_x86_64.exe
 
    at: _fs_changed (editor/editor_node.cpp:1087)
 ERROR: Project export for preset "Windows Test" failed.

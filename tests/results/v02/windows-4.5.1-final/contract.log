@@ -5,7 +5,7 @@
   "coverage": [
     {
       "rule": "contract-schema",
-      "target": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.5.1-final\\projects\\reward\\game-dev-contract.json",
+      "target": "<PROJECT_ROOT>\\.work\\ci\\windows-4.5.1-final\\projects\\reward\\game-dev-contract.json",
       "applicability": "declared",
       "status": "checked",
       "evidence": "schema_version=1；严格字段结构",

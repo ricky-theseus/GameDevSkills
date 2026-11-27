@@ -5,7 +5,7 @@
       "target": "res://",
       "applicability": "required",
       "status": "pass",
-      "evidence": "C:\\Users\\rick\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\import.log"
+      "evidence": "<USER_HOME>\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\import.log"
     },
     {
       "applicability": "required",
@@ -37,7 +37,7 @@
     },
     {
       "rule": "runtime-user-isolation",
-      "target": "C:\\Users\\rick\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\user\\APPDATA\\Godot\\app_userdata\\StyleBaseline",
+      "target": "<USER_HOME>\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\user\\APPDATA\\Godot\\app_userdata\\StyleBaseline",
       "applicability": "required",
       "status": "pass",
       "evidence": "引擎报告实际 user:// 路径"
@@ -47,11 +47,11 @@
       "target": "Godot",
       "applicability": "required",
       "status": "pass",
-      "evidence": "C:\\Users\\rick\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\runtime.log"
+      "evidence": "<USER_HOME>\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\runtime.log"
     },
     {
       "rule": "source-unchanged",
-      "target": "D:\\gameMaker\\GameDevSkills\\.work\\v03-baseline\\pixel\\project",
+      "target": "<PROJECT_ROOT>\\.work\\v03-baseline\\pixel\\project",
       "applicability": "required",
       "status": "pass",
       "evidence": "sha256 before/after"
@@ -74,30 +74,30 @@
   ],
   "commands": [
     [
-      "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+      "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
       "--version"
     ],
     [
-      "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+      "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
       "--headless",
       "--path",
-      "C:\\Users\\rick\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\project",
+      "<USER_HOME>\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\project",
       "--log-file",
-      "C:\\Users\\rick\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\import.engine.log",
+      "<USER_HOME>\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\import.engine.log",
       "--editor",
       "--import"
     ],
     [
-      "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+      "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
       "--headless",
       "--path",
-      "C:\\Users\\rick\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\project",
+      "<USER_HOME>\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\project",
       "--log-file",
-      "C:\\Users\\rick\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\runtime.engine.log",
+      "<USER_HOME>\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\runtime.engine.log",
       "--script",
       "res://_gdev_inspect_runtime.gd",
       "--",
-      "C:\\Users\\rick\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\probe.json"
+      "<USER_HOME>\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\probe.json"
     ]
   ],
   "tool": {
@@ -155,7 +155,7 @@
   "engine": {
     "version": "4.4.1.stable.mono.official.49a5bc7b6",
     "sha256": "559deb6130e1af67493f154a6e0fdc4a6dcba7ceada4487397e88514aa926c4c",
-    "path": "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe"
+    "path": "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe"
   },
   "mode": "headless-logic-only",
   "exit_code": 0

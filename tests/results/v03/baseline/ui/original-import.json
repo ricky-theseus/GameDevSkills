@@ -1,9 +1,9 @@
 {
   "command": [
-    "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+    "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
     "--headless",
     "--path",
-    "D:\\gameMaker\\GameDevSkills\\.work\\v03-baseline\\ui\\original",
+    "<PROJECT_ROOT>\\.work\\v03-baseline\\ui\\original",
     "--editor",
     "--import",
     "--quit"

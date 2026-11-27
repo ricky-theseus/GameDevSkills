@@ -114,25 +114,25 @@
   },
   "source_after_sha256": "ec6c75b5a4b2c305ba38767807a01d18785527beee3805cf7254adb4d6cb830c",
   "engine": {
-    "path": "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+    "path": "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
     "sha256": "db07cae7de644278a1884d4552bdf2bca3f5d30131b18faf3a0c4d730080b199",
     "verification": "manifest-sha256",
     "version": "4.5.1.stable.official.f62fdbde1"
   },
   "template": {
-    "path": "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/templates/linux_debug.x86_64",
+    "path": "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/templates/linux_debug.x86_64",
     "sha256": "757474b428da82739c62542f28ae8a532c5677c1a4521a15d59263decc3faad9",
     "verification": "manifest-sha256"
   },
   "evidence": {
     "engine": {
-      "path": "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "path": "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "sha256": "db07cae7de644278a1884d4552bdf2bca3f5d30131b18faf3a0c4d730080b199",
       "verification": "manifest-sha256",
       "version": "4.5.1.stable.official.f62fdbde1"
     },
     "template": {
-      "path": "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/templates/linux_debug.x86_64",
+      "path": "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/templates/linux_debug.x86_64",
       "sha256": "757474b428da82739c62542f28ae8a532c5677c1a4521a15d59263decc3faad9",
       "verification": "manifest-sha256"
     },
@@ -159,11 +159,11 @@
         }
       ],
       "sha256": {
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64": "db07cae7de644278a1884d4552bdf2bca3f5d30131b18faf3a0c4d730080b199",
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/templates/linux_debug.x86_64": "757474b428da82739c62542f28ae8a532c5677c1a4521a15d59263decc3faad9"
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64": "db07cae7de644278a1884d4552bdf2bca3f5d30131b18faf3a0c4d730080b199",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/templates/linux_debug.x86_64": "757474b428da82739c62542f28ae8a532c5677c1a4521a15d59263decc3faad9"
       },
       "manifest": {
-        "path": "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1-linux.json",
+        "path": "<PROJECT_ROOT>/.work/toolchain/4.5.1-linux.json",
         "sha256": "7bc71847dd633e8711dd293397466eb8bf714e5a068271faee7fce7ee313f291"
       }
     },
@@ -175,7 +175,7 @@
   },
   "commands": [
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+      "<PROJECT_ROOT>/.work/linux-venv/bin/python",
       "-X",
       "utf8",
       "-m",
@@ -186,15 +186,15 @@
       "-v"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+      "<PROJECT_ROOT>/.work/linux-venv/bin/python",
       "/var/tmp/gdev-v02-k11e1dl2/scripts/validate_collection.py"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--version"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+      "<PROJECT_ROOT>/.work/linux-venv/bin/python",
       "/var/tmp/gdev-v02-k11e1dl2/skills/gdev-verify/scripts/check_project.py",
       "check",
       "--project",
@@ -203,7 +203,7 @@
       "4.5.1.stable.official.f62fdbde1"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--headless",
       "--path",
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/reward",
@@ -214,7 +214,7 @@
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/engine-import.engine.log"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--headless",
       "--path",
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/reward",
@@ -224,7 +224,7 @@
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/engine-runtime.engine.log"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--headless",
       "--path",
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/reward",
@@ -234,7 +234,7 @@
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/asset-import.engine.log"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--headless",
       "--path",
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/with-skills",
@@ -245,7 +245,7 @@
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/with-skills-import.engine.log"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--headless",
       "--path",
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/with-skills",
@@ -255,7 +255,7 @@
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/with-skills-runtime.engine.log"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--headless",
       "--path",
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/with-skills",
@@ -265,7 +265,7 @@
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/coexist-runtime.engine.log"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--headless",
       "--path",
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/repair",
@@ -276,7 +276,7 @@
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/repair-import.engine.log"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--headless",
       "--path",
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/repair",
@@ -286,17 +286,17 @@
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/repair-runtime.engine.log"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+      "<PROJECT_ROOT>/.work/linux-venv/bin/python",
       "/var/tmp/gdev-v02-k11e1dl2/skills/gdev-verify/scripts/inspect_project.py",
       "--project",
       "/var/tmp/gdev-v02-k11e1dl2/tests/fixtures/engineering",
       "--godot",
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--output",
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/engineering-headless"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--headless",
       "--path",
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/mutant-shared-state",
@@ -307,7 +307,7 @@
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/mutant-import.engine.log"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--headless",
       "--path",
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/mutant-shared-state",
@@ -317,7 +317,7 @@
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/mutant-shared-state.engine.log"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--headless",
       "--path",
       "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/reward",
@@ -342,7 +342,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+        "<PROJECT_ROOT>/.work/linux-venv/bin/python",
         "-X",
         "utf8",
         "-m",
@@ -365,7 +365,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+        "<PROJECT_ROOT>/.work/linux-venv/bin/python",
         "/var/tmp/gdev-v02-k11e1dl2/scripts/validate_collection.py"
       ],
       "exit_code": 0,
@@ -392,7 +392,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--version"
       ],
       "exit_code": 0,
@@ -408,7 +408,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+        "<PROJECT_ROOT>/.work/linux-venv/bin/python",
         "/var/tmp/gdev-v02-k11e1dl2/skills/gdev-verify/scripts/check_project.py",
         "check",
         "--project",
@@ -429,7 +429,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/reward",
@@ -453,7 +453,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/reward",
@@ -476,7 +476,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/reward",
@@ -499,7 +499,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/with-skills",
@@ -523,7 +523,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/with-skills",
@@ -546,7 +546,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/with-skills",
@@ -569,7 +569,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/repair",
@@ -593,7 +593,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/repair",
@@ -616,12 +616,12 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+        "<PROJECT_ROOT>/.work/linux-venv/bin/python",
         "/var/tmp/gdev-v02-k11e1dl2/skills/gdev-verify/scripts/inspect_project.py",
         "--project",
         "/var/tmp/gdev-v02-k11e1dl2/tests/fixtures/engineering",
         "--godot",
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--output",
         "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/engineering-headless"
       ],
@@ -649,7 +649,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/mutant-shared-state",
@@ -673,7 +673,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/mutant-shared-state",
@@ -696,7 +696,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.5.1-serial/projects/reward",

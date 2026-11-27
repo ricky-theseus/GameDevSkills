@@ -1,6 +1,6 @@
 # 独立技能验证与奖励修复报告
 
-时间：2026-11-25。工程：`D:/gameMaker/GameDevSkills/.work/repair/project`。
+时间：2026-11-25。工程：`<PROJECT_ROOT>/.work/repair/project`。
 
 描述级路由先于技能正文阅读完成，结果见 [routing.json](routing.json)。仅阅读了六个 SKILL.md 的 name/description 后作出十项选择，没有执行十个假设请求。此后实际任务使用 gdev-task、gdev-godot、gdev-verify 及其直接引用的契约、工程和验证说明。未读取 baseline、with-skills、docs/PLAN 或其他测试结论；没有调用子代理。工作区至项目根的候选 AGENTS.md 均未发现，遵循会话给定规范。
 
@@ -36,10 +36,10 @@
 以下变量仅用于缩短说明。每次实际 argv、退出码、超时和环境覆盖均保存在 `evidence/<名称>.command.json`。各子进程超时为 45 秒，本次没有超时。
 
 ```text
-ENGINE = D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe
-PROJECT = D:/gameMaker/GameDevSkills/.work/repair/project
-CHECKER = D:/gameMaker/GameDevSkills/skills/gdev-verify/scripts/check_project.py
-EVIDENCE = D:/gameMaker/GameDevSkills/.work/repair/evidence
+ENGINE = <TOOLS_ROOT>/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe
+PROJECT = <PROJECT_ROOT>/.work/repair/project
+CHECKER = <PROJECT_ROOT>/skills/gdev-verify/scripts/check_project.py
+EVIDENCE = <PROJECT_ROOT>/.work/repair/evidence
 
 ENGINE --version
 python CHECKER snapshot --project PROJECT --output EVIDENCE/before-hashes.json

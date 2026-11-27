@@ -5,7 +5,7 @@
       "target": "res://",
       "applicability": "required",
       "status": "pass",
-      "evidence": "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\glyph\\import.log"
+      "evidence": "<PROJECT_ROOT>\\.work\\v02-runtime\\4.4.1-final\\glyph\\import.log"
     },
     {
       "applicability": "required",
@@ -190,7 +190,7 @@
     },
     {
       "rule": "runtime-user-isolation",
-      "target": "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\glyph\\user\\APPDATA\\Godot\\app_userdata\\EngineeringIsolationFixture",
+      "target": "<PROJECT_ROOT>\\.work\\v02-runtime\\4.4.1-final\\glyph\\user\\APPDATA\\Godot\\app_userdata\\EngineeringIsolationFixture",
       "applicability": "required",
       "status": "pass",
       "evidence": "引擎报告实际 user:// 路径"
@@ -200,11 +200,11 @@
       "target": "Godot",
       "applicability": "required",
       "status": "fail",
-      "evidence": "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\glyph\\runtime.log"
+      "evidence": "<PROJECT_ROOT>\\.work\\v02-runtime\\4.4.1-final\\glyph\\runtime.log"
     },
     {
       "rule": "source-unchanged",
-      "target": "C:\\Users\\rick\\AppData\\Local\\Temp\\tmpi6f0819o\\project",
+      "target": "<USER_HOME>\\AppData\\Local\\Temp\\tmpi6f0819o\\project",
       "applicability": "required",
       "status": "pass",
       "evidence": "sha256 before/after"
@@ -221,30 +221,30 @@
   ],
   "commands": [
     [
-      "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+      "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
       "--version"
     ],
     [
-      "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+      "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\glyph\\project",
+      "<PROJECT_ROOT>\\.work\\v02-runtime\\4.4.1-final\\glyph\\project",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\glyph\\import.engine.log",
+      "<PROJECT_ROOT>\\.work\\v02-runtime\\4.4.1-final\\glyph\\import.engine.log",
       "--editor",
       "--import"
     ],
     [
-      "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+      "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\glyph\\project",
+      "<PROJECT_ROOT>\\.work\\v02-runtime\\4.4.1-final\\glyph\\project",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\glyph\\runtime.engine.log",
+      "<PROJECT_ROOT>\\.work\\v02-runtime\\4.4.1-final\\glyph\\runtime.engine.log",
       "--script",
       "res://_gdev_inspect_runtime.gd",
       "--",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\glyph\\probe.json"
+      "<PROJECT_ROOT>\\.work\\v02-runtime\\4.4.1-final\\glyph\\probe.json"
     ]
   ],
   "tool": {
@@ -269,7 +269,7 @@
   "engine": {
     "version": "4.4.1.stable.mono.official.49a5bc7b6",
     "sha256": "559deb6130e1af67493f154a6e0fdc4a6dcba7ceada4487397e88514aa926c4c",
-    "path": "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe"
+    "path": "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe"
   },
   "mode": "headless-logic-only",
   "exit_code": 1

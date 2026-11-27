@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "files_checked": 2143,
+  "findings": [],
+  "scope": "selected-public-files-not-git-history",
+  "limitations": [
+    "规则扫描不能证明所有形式的秘密均不存在；图片观感需人工复核"
+  ]
+}

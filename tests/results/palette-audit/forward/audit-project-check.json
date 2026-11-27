@@ -1,0 +1,494 @@
+{
+  "status": "pass",
+  "scope": "explicit-contract-and-limited-static-references",
+  "findings": [
+    {
+      "level": "warning",
+      "rule": "palette-near-colors",
+      "target": "world",
+      "message": "声明色板有 2 对近色候选、0 种重复 RGB 声明；仅供人工复核，不代表可删除数量，不自动合并；用途范围见 palette-audit",
+      "applicability": "declared-or-discovered",
+      "evidence": "声明色板有 2 对近色候选、0 种重复 RGB 声明；仅供人工复核，不代表可删除数量，不自动合并；用途范围见 palette-audit",
+      "tool": "gdev-static/0.3"
+    }
+  ],
+  "coverage": [
+    {
+      "rule": "contract-schema",
+      "target": "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\audit-project\\game-dev-contract.json",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "schema_version=1；严格字段结构",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "engine-version",
+      "target": "engine_version",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "contract=None; supplied=None；显式版本声明，不代表引擎执行",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel",
+      "target": "pixel",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "只验证设计记录结构；有效设置需 expected_settings 或引擎探针",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "decisions",
+      "target": "decisions",
+      "applicability": "declared",
+      "status": "metadata-only",
+      "evidence": "只验证设计记录结构；有效设置需 expected_settings 或引擎探针",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "runtime",
+      "target": "runtime",
+      "applicability": "declared",
+      "status": "not-run",
+      "evidence": "静态工具不执行引擎；资源解码、运行属性、UI与性能由 inspect_project 验证",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel-profiles",
+      "target": "pixel_profiles",
+      "applicability": "declared",
+      "status": "metadata-only",
+      "evidence": "命名策略仅对显式引用资产生效；色板比较文件原始编码 RGB，不执行色彩管理，不证明视觉一致",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "asset-path",
+      "target": "actor.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "文件存在、大小写匹配、路径在工程内且不经过链接",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "asset-png",
+      "target": "actor.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "完整块序列、CRC、受限解压和扫描行结构；像素策略需 pixel_profile，引擎导入另行验证",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel-statistics",
+      "target": "actor.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": {
+        "profile": "world",
+        "width": 5,
+        "height": 1,
+        "rgb_encoding": "file-encoded-rgb-no-color-management",
+        "budget_scope": "single-png-visible-rgb-union",
+        "visible_colors": 4,
+        "visible_pixels": 4,
+        "transparent_pixels": 1,
+        "semi_transparent_pixels": 0,
+        "opaque_pixels": 4,
+        "palette_violation_colors": 0,
+        "palette_violation_pixels": 0,
+        "palette_violation_samples": [],
+        "alpha_violation_pixels": 0,
+        "alpha_violation_samples": [],
+        "sample_limit": 8,
+        "tracked_color_usage": [
+          {
+            "rgb": "#0A0A0A",
+            "pixels": 1,
+            "semi_transparent_pixels": 0
+          },
+          {
+            "rgb": "#0C0A0A",
+            "pixels": 1,
+            "semi_transparent_pixels": 0
+          },
+          {
+            "rgb": "#FCECD3",
+            "pixels": 1,
+            "semi_transparent_pixels": 0
+          },
+          {
+            "rgb": "#FCECD4",
+            "pixels": 1,
+            "semi_transparent_pixels": 0
+          }
+        ]
+      },
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel-palette",
+      "target": "actor.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "策略 world：可见色板外颜色 0，像素 0；有限样本 []",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel-color-budget",
+      "target": "actor.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "单 PNG 全部可见 RGB 并集 4 色，预算 8；不按帧或跨文件合并",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel-alpha",
+      "target": "actor.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "alpha_policy=binary；透明 1，半透明 0，不透明 4，违规 0；有限样本 []",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "asset-path",
+      "target": "next.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "文件存在、大小写匹配、路径在工程内且不经过链接",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "asset-png",
+      "target": "next.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "完整块序列、CRC、受限解压和扫描行结构；像素策略需 pixel_profile，引擎导入另行验证",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel-statistics",
+      "target": "next.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": {
+        "profile": "world",
+        "width": 2,
+        "height": 1,
+        "rgb_encoding": "file-encoded-rgb-no-color-management",
+        "budget_scope": "single-png-visible-rgb-union",
+        "visible_colors": 2,
+        "visible_pixels": 2,
+        "transparent_pixels": 0,
+        "semi_transparent_pixels": 0,
+        "opaque_pixels": 2,
+        "palette_violation_colors": 0,
+        "palette_violation_pixels": 0,
+        "palette_violation_samples": [],
+        "alpha_violation_pixels": 0,
+        "alpha_violation_samples": [],
+        "sample_limit": 8,
+        "tracked_color_usage": [
+          {
+            "rgb": "#FCECD3",
+            "pixels": 1,
+            "semi_transparent_pixels": 0
+          },
+          {
+            "rgb": "#FCECD4",
+            "pixels": 1,
+            "semi_transparent_pixels": 0
+          }
+        ]
+      },
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel-palette",
+      "target": "next.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "策略 world：可见色板外颜色 0，像素 0；有限样本 []",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel-color-budget",
+      "target": "next.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "单 PNG 全部可见 RGB 并集 2 色，预算 8；不按帧或跨文件合并",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel-alpha",
+      "target": "next.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "alpha_policy=binary；透明 0，半透明 0，不透明 2，违规 0；有限样本 []",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "asset-path",
+      "target": "ui.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "文件存在、大小写匹配、路径在工程内且不经过链接",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "asset-png",
+      "target": "ui.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "完整块序列、CRC、受限解压和扫描行结构；像素策略需 pixel_profile，引擎导入另行验证",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel-statistics",
+      "target": "ui.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": {
+        "profile": "ui",
+        "width": 1,
+        "height": 1,
+        "rgb_encoding": "file-encoded-rgb-no-color-management",
+        "budget_scope": "single-png-visible-rgb-union",
+        "visible_colors": 1,
+        "visible_pixels": 1,
+        "transparent_pixels": 0,
+        "semi_transparent_pixels": 0,
+        "opaque_pixels": 1,
+        "palette_violation_colors": 0,
+        "palette_violation_pixels": 0,
+        "palette_violation_samples": [],
+        "alpha_violation_pixels": 0,
+        "alpha_violation_samples": [],
+        "sample_limit": 8,
+        "tracked_color_usage": [
+          {
+            "rgb": "#FCECD4",
+            "pixels": 1,
+            "semi_transparent_pixels": 0
+          }
+        ]
+      },
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel-palette",
+      "target": "ui.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "策略 ui：可见色板外颜色 0，像素 0；有限样本 []",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel-color-budget",
+      "target": "ui.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "单 PNG 全部可见 RGB 并集 1 色，预算 8；不按帧或跨文件合并",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "pixel-alpha",
+      "target": "ui.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "alpha_policy=binary；透明 0，半透明 0，不透明 1，违规 0；有限样本 []",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "palette-audit",
+      "target": "world",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": {
+        "scope": "declared-assets-in-profile",
+        "metric": "max-absolute-file-encoded-rgb-channel-delta",
+        "max_channel_delta": 3,
+        "decision": "manual-review",
+        "coverage_complete": true,
+        "declared_assets": 2,
+        "checked_assets": 2,
+        "unverified_assets": [],
+        "colors": [
+          {
+            "rgb": "#0A0A0A",
+            "pixels": 1,
+            "semi_transparent_pixels": 0,
+            "asset_count": 1,
+            "asset_samples": [
+              "actor.png"
+            ],
+            "role": "allowed",
+            "protected_reason": null
+          },
+          {
+            "rgb": "#0C0A0A",
+            "pixels": 1,
+            "semi_transparent_pixels": 0,
+            "asset_count": 1,
+            "asset_samples": [
+              "actor.png"
+            ],
+            "role": "allowed",
+            "protected_reason": "项目已确认的眼睛识别色，必须保留"
+          },
+          {
+            "rgb": "#FCECD3",
+            "pixels": 2,
+            "semi_transparent_pixels": 0,
+            "asset_count": 2,
+            "asset_samples": [
+              "actor.png",
+              "next.png"
+            ],
+            "role": "allowed",
+            "protected_reason": null
+          },
+          {
+            "rgb": "#FCECD4",
+            "pixels": 2,
+            "semi_transparent_pixels": 0,
+            "asset_count": 2,
+            "asset_samples": [
+              "actor.png",
+              "next.png"
+            ],
+            "role": "allowed",
+            "protected_reason": null
+          }
+        ],
+        "duplicate_rgb_entries": [],
+        "near_pair_count": 2,
+        "near_pair_samples": [
+          {
+            "a": "#0A0A0A",
+            "b": "#0C0A0A",
+            "max_channel_delta": 2,
+            "protected": true,
+            "decision": "manual-review"
+          },
+          {
+            "a": "#FCECD3",
+            "b": "#FCECD4",
+            "max_channel_delta": 1,
+            "protected": false,
+            "decision": "manual-review"
+          }
+        ],
+        "pairs_truncated": false,
+        "pair_sample_limit": 64,
+        "file_sample_limit": 8,
+        "not_observed_palette_colors": [],
+        "unused_palette_colors": []
+      },
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "palette-near-colors",
+      "target": "world",
+      "applicability": "declared",
+      "status": "needs-review",
+      "evidence": "声明色板有 2 对近色候选、0 种重复 RGB 声明；仅供人工复核，不代表可删除数量，不自动合并；用途范围见 palette-audit",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "palette-audit",
+      "target": "ui",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": {
+        "scope": "declared-assets-in-profile",
+        "metric": "max-absolute-file-encoded-rgb-channel-delta",
+        "max_channel_delta": 3,
+        "decision": "manual-review",
+        "coverage_complete": true,
+        "declared_assets": 1,
+        "checked_assets": 1,
+        "unverified_assets": [],
+        "colors": [
+          {
+            "rgb": "#FCECD4",
+            "pixels": 1,
+            "semi_transparent_pixels": 0,
+            "asset_count": 1,
+            "asset_samples": [
+              "ui.png"
+            ],
+            "role": "allowed",
+            "protected_reason": null
+          }
+        ],
+        "duplicate_rgb_entries": [],
+        "near_pair_count": 0,
+        "near_pair_samples": [],
+        "pairs_truncated": false,
+        "pair_sample_limit": 64,
+        "file_sample_limit": 8,
+        "not_observed_palette_colors": [],
+        "unused_palette_colors": []
+      },
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "translations",
+      "target": "translations",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "未声明 PO 检查",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "module-dependency",
+      "target": "dependencies",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "未声明模块边界",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "asset-license",
+      "target": "assets",
+      "applicability": "declared",
+      "status": "not-run",
+      "evidence": "source/license 是声明，授权证据需人工复核",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "static-references",
+      "target": "project",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "仅扫描文本 ext_resource 和字面量 load/preload；自动发现排除 .agents/.codex 工具目录，显式路径仍检查；动态/UID/二进制不在静态覆盖内",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "expected_settings",
+      "target": "expected_settings",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "仅验证显式契约；不会推测默认值",
+      "tool": "gdev-static/0.3"
+    },
+    {
+      "rule": "assets",
+      "target": "assets",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "仅验证显式契约；不会推测默认值",
+      "tool": "gdev-static/0.3"
+    }
+  ],
+  "evidence": {
+    "tool": "gdev-static/0.3",
+    "python": "3.11.5",
+    "engine_version_supplied": null
+  },
+  "manual": [
+    "引擎解析/运行",
+    "视觉、运动与交互复核",
+    "来源授权证据",
+    "按风险选择目标设备与导出"
+  ]
+}

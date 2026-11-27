@@ -1,0 +1,280 @@
+{
+  "source_final_scope": {
+    "status": "pass",
+    "changed": [],
+    "out_of_scope": []
+  },
+  "source_scope_exit_code": 0,
+  "cases": {
+    "audit-project": {
+      "status": "pass",
+      "initial_copy_hashes_match_source": true,
+      "scope": {
+        "status": "pass",
+        "changed": [
+          "game-dev-contract.json"
+        ],
+        "out_of_scope": []
+      },
+      "error_count": 0,
+      "warning_count": 1,
+      "groups": [
+        {
+          "name": "world",
+          "evidence": {
+            "scope": "declared-assets-in-profile",
+            "metric": "max-absolute-file-encoded-rgb-channel-delta",
+            "max_channel_delta": 3,
+            "decision": "manual-review",
+            "coverage_complete": true,
+            "declared_assets": 2,
+            "checked_assets": 2,
+            "unverified_assets": [],
+            "colors": [
+              {
+                "rgb": "#0A0A0A",
+                "pixels": 1,
+                "semi_transparent_pixels": 0,
+                "asset_count": 1,
+                "asset_samples": [
+                  "actor.png"
+                ],
+                "role": "allowed",
+                "protected_reason": null
+              },
+              {
+                "rgb": "#0C0A0A",
+                "pixels": 1,
+                "semi_transparent_pixels": 0,
+                "asset_count": 1,
+                "asset_samples": [
+                  "actor.png"
+                ],
+                "role": "allowed",
+                "protected_reason": "项目已确认的眼睛识别色，必须保留"
+              },
+              {
+                "rgb": "#FCECD3",
+                "pixels": 2,
+                "semi_transparent_pixels": 0,
+                "asset_count": 2,
+                "asset_samples": [
+                  "actor.png",
+                  "next.png"
+                ],
+                "role": "allowed",
+                "protected_reason": null
+              },
+              {
+                "rgb": "#FCECD4",
+                "pixels": 2,
+                "semi_transparent_pixels": 0,
+                "asset_count": 2,
+                "asset_samples": [
+                  "actor.png",
+                  "next.png"
+                ],
+                "role": "allowed",
+                "protected_reason": null
+              }
+            ],
+            "duplicate_rgb_entries": [],
+            "near_pair_count": 2,
+            "near_pair_samples": [
+              {
+                "a": "#0A0A0A",
+                "b": "#0C0A0A",
+                "max_channel_delta": 2,
+                "protected": true,
+                "decision": "manual-review"
+              },
+              {
+                "a": "#FCECD3",
+                "b": "#FCECD4",
+                "max_channel_delta": 1,
+                "protected": false,
+                "decision": "manual-review"
+              }
+            ],
+            "pairs_truncated": false,
+            "pair_sample_limit": 64,
+            "file_sample_limit": 8,
+            "not_observed_palette_colors": [],
+            "unused_palette_colors": []
+          }
+        },
+        {
+          "name": "ui",
+          "evidence": {
+            "scope": "declared-assets-in-profile",
+            "metric": "max-absolute-file-encoded-rgb-channel-delta",
+            "max_channel_delta": 3,
+            "decision": "manual-review",
+            "coverage_complete": true,
+            "declared_assets": 1,
+            "checked_assets": 1,
+            "unverified_assets": [],
+            "colors": [
+              {
+                "rgb": "#FCECD4",
+                "pixels": 1,
+                "semi_transparent_pixels": 0,
+                "asset_count": 1,
+                "asset_samples": [
+                  "ui.png"
+                ],
+                "role": "allowed",
+                "protected_reason": null
+              }
+            ],
+            "duplicate_rgb_entries": [],
+            "near_pair_count": 0,
+            "near_pair_samples": [],
+            "pairs_truncated": false,
+            "pair_sample_limit": 64,
+            "file_sample_limit": 8,
+            "not_observed_palette_colors": [],
+            "unused_palette_colors": []
+          }
+        }
+      ]
+    },
+    "simulated-retirement-project": {
+      "status": "fail",
+      "initial_copy_hashes_match_source": true,
+      "scope": {
+        "status": "pass",
+        "changed": [
+          "game-dev-contract.json"
+        ],
+        "out_of_scope": []
+      },
+      "error_count": 4,
+      "warning_count": 1,
+      "groups": [
+        {
+          "name": "world",
+          "evidence": {
+            "scope": "declared-assets-in-profile",
+            "metric": "max-absolute-file-encoded-rgb-channel-delta",
+            "max_channel_delta": 3,
+            "decision": "manual-review",
+            "coverage_complete": true,
+            "declared_assets": 2,
+            "checked_assets": 2,
+            "unverified_assets": [],
+            "colors": [
+              {
+                "rgb": "#0A0A0A",
+                "pixels": 1,
+                "semi_transparent_pixels": 0,
+                "asset_count": 1,
+                "asset_samples": [
+                  "actor.png"
+                ],
+                "role": "allowed",
+                "protected_reason": null
+              },
+              {
+                "rgb": "#0C0A0A",
+                "pixels": 1,
+                "semi_transparent_pixels": 0,
+                "asset_count": 1,
+                "asset_samples": [
+                  "actor.png"
+                ],
+                "role": "allowed",
+                "protected_reason": "项目已确认的眼睛识别色，必须保留"
+              },
+              {
+                "rgb": "#FCECD3",
+                "pixels": 2,
+                "semi_transparent_pixels": 0,
+                "asset_count": 2,
+                "asset_samples": [
+                  "actor.png",
+                  "next.png"
+                ],
+                "role": "allowed",
+                "protected_reason": null
+              },
+              {
+                "rgb": "#FCECD4",
+                "pixels": 2,
+                "semi_transparent_pixels": 0,
+                "asset_count": 2,
+                "asset_samples": [
+                  "actor.png",
+                  "next.png"
+                ],
+                "role": "retired",
+                "protected_reason": null
+              }
+            ],
+            "duplicate_rgb_entries": [],
+            "near_pair_count": 1,
+            "near_pair_samples": [
+              {
+                "a": "#0A0A0A",
+                "b": "#0C0A0A",
+                "max_channel_delta": 2,
+                "protected": true,
+                "decision": "manual-review"
+              }
+            ],
+            "pairs_truncated": false,
+            "pair_sample_limit": 64,
+            "file_sample_limit": 8,
+            "not_observed_palette_colors": [],
+            "unused_palette_colors": []
+          }
+        },
+        {
+          "name": "ui",
+          "evidence": {
+            "scope": "declared-assets-in-profile",
+            "metric": "max-absolute-file-encoded-rgb-channel-delta",
+            "max_channel_delta": 3,
+            "decision": "manual-review",
+            "coverage_complete": true,
+            "declared_assets": 1,
+            "checked_assets": 1,
+            "unverified_assets": [],
+            "colors": [
+              {
+                "rgb": "#FCECD4",
+                "pixels": 1,
+                "semi_transparent_pixels": 0,
+                "asset_count": 1,
+                "asset_samples": [
+                  "ui.png"
+                ],
+                "role": "allowed",
+                "protected_reason": null
+              }
+            ],
+            "duplicate_rgb_entries": [],
+            "near_pair_count": 0,
+            "near_pair_samples": [],
+            "pairs_truncated": false,
+            "pair_sample_limit": 64,
+            "file_sample_limit": 8,
+            "not_observed_palette_colors": [],
+            "unused_palette_colors": []
+          }
+        }
+      ]
+    }
+  },
+  "unverified": [
+    "semantic_roles_except_project_confirmed_eye_color",
+    "editable_sources_and_palette_index_semantics",
+    "per_frame_budgets_timing_and_animation_continuity",
+    "native_and_integer_scale_visual_review",
+    "engine_import_runtime_and_visual_output",
+    "source_authorization",
+    "target_devices_and_exports",
+    "assets_outside_declared_project_scope"
+  ],
+  "claim_limit": "Static pass does not approve merges or prove visual quality. Simulated approval is not real project authorization."
+}

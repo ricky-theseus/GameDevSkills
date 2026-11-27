@@ -1,40 +1,40 @@
 {
   "owner": "game-dev-skills",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "action": "install",
-  "root": "C:\\Users\\rick\\.agents\\skills",
+  "root": "<SKILLS_ROOT>",
   "skills": [
     {
       "name": "gdev-task",
-      "target": "C:\\Users\\rick\\.agents\\skills\\gdev-task",
-      "files": 3
+      "target": "<SKILLS_ROOT>/gdev-task",
+      "files": 5
     },
     {
       "name": "gdev-godot",
-      "target": "C:\\Users\\rick\\.agents\\skills\\gdev-godot",
-      "files": 2
+      "target": "<SKILLS_ROOT>/gdev-godot",
+      "files": 5
     },
     {
       "name": "gdev-assets",
-      "target": "C:\\Users\\rick\\.agents\\skills\\gdev-assets",
-      "files": 2
+      "target": "<SKILLS_ROOT>/gdev-assets",
+      "files": 6
     },
     {
       "name": "gdev-pixel",
-      "target": "C:\\Users\\rick\\.agents\\skills\\gdev-pixel",
-      "files": 2
+      "target": "<SKILLS_ROOT>/gdev-pixel",
+      "files": 6
     },
     {
       "name": "gdev-ui",
-      "target": "C:\\Users\\rick\\.agents\\skills\\gdev-ui",
-      "files": 2
+      "target": "<SKILLS_ROOT>/gdev-ui",
+      "files": 5
     },
     {
       "name": "gdev-verify",
-      "target": "C:\\Users\\rick\\.agents\\skills\\gdev-verify",
-      "files": 3
+      "target": "<SKILLS_ROOT>/gdev-verify",
+      "files": 13
     }
   ],
-  "manifest": "C:\\Users\\rick\\.agents\\skills\\.gdev-install.json",
+  "manifest": "<SKILLS_ROOT>/.gdev-install.json",
   "mode": "preview"
 }

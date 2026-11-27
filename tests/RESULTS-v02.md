@@ -42,4 +42,4 @@ WSL 挂载盘首轮单测因I/O超过180秒，切到Linux文件系统后通过�
 
 ## 用户级安装预览
 
-[预览清单](results/v02/install-preview.json) 的模式为 preview，目标 `C:\Users\rick\.agents\skills`：gdev-task、gdev-godot、gdev-assets、gdev-pixel、gdev-ui、gdev-verify，以及合集自己的管理清单。**尚未安装**。临时目录安装/更新/卸载、冲突保护、异常回滚和其他技能保留已自动测试；普通Python缓存不会被打包或误认为用户源码修改。没有覆盖或删除任何已有用户技能。
+[预览清单](results/v02/install-preview.json) 的模式为 preview，目标 `<USER_HOME>\.agents\skills`：gdev-task、gdev-godot、gdev-assets、gdev-pixel、gdev-ui、gdev-verify，以及合集自己的管理清单。**尚未安装**。临时目录安装/更新/卸载、冲突保护、异常回滚和其他技能保留已自动测试；普通Python缓存不会被打包或误认为用户源码修改。没有覆盖或删除任何已有用户技能。

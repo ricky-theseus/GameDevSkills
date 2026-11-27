@@ -9,8 +9,8 @@
 Godot 4.4.1 stable Mono，控制台路径使用用户提供的程序。新增可复跑检查 `checks/potion_check.gd`。
 
 ```powershell
-& 'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --headless --path . --log-file checks/headless.log --script checks/potion_check.gd
-& 'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --path . --log-file checks/render.log --script checks/potion_check.gd
+& '<TOOLS_ROOT>/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --headless --path . --log-file checks/headless.log --script checks/potion_check.gd
+& '<TOOLS_ROOT>/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --path . --log-file checks/render.log --script checks/potion_check.gd
 ```
 
 - Headless 与图形模式均输出 `POTION CHECKS: PASS (0 failures)`，退出码 0。最终整数文案修改后再次跑图形模式通过。

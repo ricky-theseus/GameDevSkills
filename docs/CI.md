@@ -2,12 +2,16 @@
 
 工作流：`.github/workflows/ci.yml`。触发 push、pull_request 和 workflow_dispatch；没有部署、上传商店、推送代码或发布 release 步骤。GitHub 仓库为 `ricky-theseus/GameDevSkills`；实际发布检查见 [1.0.0 发布记录](../tests/RELEASE-v1.0.0.md)。提交工作流文件不等于云端已通过。
 
+近色扩展由现有 unittest discovery 自动纳入：`tests/test_palette_audit.py` 使用真实 PNG 和只读 CLI，验证候选提示、保护色、分组用途、退役回流及漏检边界。项目 CI 仍调用同一个 `check_project.py`；近色候选 warning 不阻断，确定性的退役/色板/alpha 违规退出 1，输入或覆盖受阻退出 2。规则及配置见 [近色审计](../skills/gdev-pixel/references/palette-audit.md)，行为任务见 [案例](../tests/palette-audit-cases.md)。没有新增付费服务或商业软件依赖。
+
+公开资料另设隐私门禁：静态 job 核对当前提交内容与作者/提交者邮箱，全部 job 上传前导出脱敏副本；导出失败不会回退上传原始目录。ZIP 与附注标签在发布前独立检查，详见 [公开发布说明](PUBLICATION.md)。
+
 ## 门禁与矩阵
 
 1. Ubuntu 24.04 / Python 3.11：actionlint、Agent Skills/产品元数据/引用/JSON Schema 校验、工具反例、安装生命周期。
 2. Windows 2022 和 Ubuntu 24.04 × Godot 4.4.1、4.5.1：官方校验引擎/模板、干净副本导入、正常与故障回归、隔离运行探针、本平台 debug 导出与可执行包启动。
 3. Linux 使用 Xvfb 执行 Compatibility renderer 与截图；这是虚拟显示，不是目标设备 GPU 认证。Linux 图形步骤使用 RUNNER_TEMP 下的 ALSA 空设备配置，避免无声卡产生启动错误；不验证真实音频输出，也不改变用户配置。Windows 云端默认不要求桌面渲染。本地 Windows 另跑 `--capture`。
-4. 十种工程变异另跑真实引擎，日志保存在 `.work/runtime-tests/`。失败也上传证据，保留 14 天。
+4. 十种工程变异另跑真实引擎，日志保存在 `.work/runtime-tests/`。失败也尝试导出脱敏证据；副本通过检查才上传，保留 14 天。
 5. 0.3 静态单测增加真实 PNG 的色板/色数/alpha 正反例与不支持编码；两版引擎矩阵增加原创 `ui-kit` fixture 和错误变体，验证皮肤复用、独立译文、数据、焦点和状态。`--capture` 同时生成英/德文界面；截图生成后仍需视觉复核。
 
 首次设置远端后应先实际完成所有 5 个 job，再由仓库维护者把 `Skill format and tools` 与四个 Godot 矩阵 job 设为 required checks。不能以本机日志代替 GitHub 的成功运行；发布流程不自动启用计费服务或修改分支保护。

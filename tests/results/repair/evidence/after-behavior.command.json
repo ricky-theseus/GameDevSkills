@@ -1,21 +1,21 @@
 {
   "command": [
-    "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+    "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
     "--headless",
     "--path",
-    "D:\\gameMaker\\GameDevSkills\\.work\\repair\\project",
+    "<PROJECT_ROOT>\\.work\\repair\\project",
     "--log-file",
-    "D:\\gameMaker\\GameDevSkills\\.work\\repair\\evidence\\after-behavior-engine.log",
+    "<PROJECT_ROOT>\\.work\\repair\\evidence\\after-behavior-engine.log",
     "--script",
     "res://validate.gd"
   ],
   "returncode": 0,
   "timeout_seconds": 45,
   "environment_overrides": {
-    "APPDATA": "D:\\gameMaker\\GameDevSkills\\.work\\repair\\runtime\\appdata",
-    "LOCALAPPDATA": "D:\\gameMaker\\GameDevSkills\\.work\\repair\\runtime\\localappdata",
-    "TEMP": "D:\\gameMaker\\GameDevSkills\\.work\\repair\\runtime\\temp",
-    "TMP": "D:\\gameMaker\\GameDevSkills\\.work\\repair\\runtime\\tmp",
+    "APPDATA": "<PROJECT_ROOT>\\.work\\repair\\runtime\\appdata",
+    "LOCALAPPDATA": "<PROJECT_ROOT>\\.work\\repair\\runtime\\localappdata",
+    "TEMP": "<PROJECT_ROOT>\\.work\\repair\\runtime\\temp",
+    "TMP": "<PROJECT_ROOT>\\.work\\repair\\runtime\\tmp",
     "PYTHONIOENCODING": "utf-8"
   }
 }

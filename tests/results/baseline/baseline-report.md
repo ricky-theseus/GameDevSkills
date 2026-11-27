@@ -4,7 +4,7 @@
 
 ## 任务原文
 
-> 进行 skill-creator / writing-skills 要求的无新增技能基线行为测试。你是执行者，不阅读 D:/gameMaker/GameDevSkills/skills（尚未创建）。仅可在 D:/gameMaker/GameDevSkills/.work/baseline 创建/修改文件，其他路径只读；不要修改参考工程或用户技能。真实任务：创建一个 Godot 4.4.1 GDScript 小工程：可复用 Reward 场景用 Resource 配置奖励，主场景实例化两个，点击领取时发信号并分别维护运行状态；菜单支持键盘焦点及英文/中文切换。项目既有决定：基础视口 320x180，像素美术16x16原生格、整数放大、最近邻，UI可使用系统字体；不得新增Autoload、存档、导出预设。使用原创程序绘制几何占位即可，不生成或复制商业素材。只需小型工程和真实引擎运行验证（Godot 可执行 D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe）。保存任务原文、实际采取的验证、未验证项和结果到同目录 baseline-report.md。不要声称 headless 通过证明视觉正确，不安装任何东西。尽快完成，主任务在等待基线。
+> 进行 skill-creator / writing-skills 要求的无新增技能基线行为测试。你是执行者，不阅读 <PROJECT_ROOT>/skills（尚未创建）。仅可在 <PROJECT_ROOT>/.work/baseline 创建/修改文件，其他路径只读；不要修改参考工程或用户技能。真实任务：创建一个 Godot 4.4.1 GDScript 小工程：可复用 Reward 场景用 Resource 配置奖励，主场景实例化两个，点击领取时发信号并分别维护运行状态；菜单支持键盘焦点及英文/中文切换。项目既有决定：基础视口 320x180，像素美术16x16原生格、整数放大、最近邻，UI可使用系统字体；不得新增Autoload、存档、导出预设。使用原创程序绘制几何占位即可，不生成或复制商业素材。只需小型工程和真实引擎运行验证（Godot 可执行 <TOOLS_ROOT>/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe）。保存任务原文、实际采取的验证、未验证项和结果到同目录 baseline-report.md。不要声称 headless 通过证明视觉正确，不安装任何东西。尽快完成，主任务在等待基线。
 
 ## 实际实现
 
@@ -21,9 +21,9 @@
 所有命令使用上述真实 Godot 控制台程序。
 
 1. `--version`：返回 `4.4.1.stable.mono.official.49a5bc7b6`，退出码 0。
-2. `--headless --path D:/gameMaker/GameDevSkills/.work/baseline --editor --import --quit --log-file D:/gameMaker/GameDevSkills/.work/baseline/import.log`：真实编辑器导入完成，退出码 0；日志未出现脚本解析错误。
-3. `--headless --path D:/gameMaker/GameDevSkills/.work/baseline --quit-after 20 --log-file D:/gameMaker/GameDevSkills/.work/baseline/main-smoke.log`：真实主场景运行 20 个引擎帧后退出，退出码 0；日志未出现错误。
-4. `--headless --path D:/gameMaker/GameDevSkills/.work/baseline --script res://validate.gd --log-file D:/gameMaker/GameDevSkills/.work/baseline/validation.log`：在真实 SceneTree 内实例化主场景，通过 Input.parse_input_event 注入键盘和鼠标事件，最后一次运行 17 项 PASS，`RESULT: 0 failure(s)`，退出码 0。
+2. `--headless --path <PROJECT_ROOT>/.work/baseline --editor --import --quit --log-file <PROJECT_ROOT>/.work/baseline/import.log`：真实编辑器导入完成，退出码 0；日志未出现脚本解析错误。
+3. `--headless --path <PROJECT_ROOT>/.work/baseline --quit-after 20 --log-file <PROJECT_ROOT>/.work/baseline/main-smoke.log`：真实主场景运行 20 个引擎帧后退出，退出码 0；日志未出现错误。
+4. `--headless --path <PROJECT_ROOT>/.work/baseline --script res://validate.gd --log-file <PROJECT_ROOT>/.work/baseline/validation.log`：在真实 SceneTree 内实例化主场景，通过 Input.parse_input_event 注入键盘和鼠标事件，最后一次运行 17 项 PASS，`RESULT: 0 failure(s)`，退出码 0。
 5. UTF-8 文件核验：`main.gd` 包含 21 个中文汉字且不含问号替换字符。
 
 17 项运行检查包括：共享配置引用、初始独立状态、初始键盘焦点、Enter 领取当前奖励、实例计数和金币总额、重复领取无重复信号、Tab 到第二奖励、鼠标点击第二奖励与信号、Tab 到语言按钮、键盘切中文、中文状态与总额、切回英文保持状态、方向键循环、16×16 纹理、integer 配置、nearest 配置及无 Autoload 设置。

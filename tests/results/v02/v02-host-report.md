@@ -13,9 +13,9 @@
 | 真正两轮决定保持 | passed | exec与exec resume同一UUID；首轮无工程写入，次轮只改Title文案；原生rollout证实gdev-task/gdev-ui注入且正文与副本匹配 |
 | 明确技能文件读取探针 | passed | 实际工具读取gdev-task/gdev-verify；只写result.md；此例不评价自动发现 |
 
-新增显式案例：session `01a210ec-5f59-73d3-9564-9d1f256c5d83`，69.14秒完成，runner退出0。gdev-task注入与副本SHA-256均为 `92c178aaef00a554d4e1c10ea6a46e034b3e4a1fe5f6a1256373db6c1c716336`；gdev-verify均为 `ecd058193318e0f89cb71590f824c390a2b215d1a0c63e49bf1f622b0d030ca0`。这两项是原生注入证据，未伪称为工具读取。
+新增显式案例：session `<SESSION_93481325170a>`，69.14秒完成，runner退出0。gdev-task注入与副本SHA-256均为 `92c178aaef00a554d4e1c10ea6a46e034b3e4a1fe5f6a1256373db6c1c716336`；gdev-verify均为 `ecd058193318e0f89cb71590f824c390a2b215d1a0c63e49bf1f622b0d030ca0`。这两项是原生注入证据，未伪称为工具读取。
 
-真正两轮session为 `01a210e6-1d0e-73b0-a5c8-ad8428e68ede`。保留单轮会话不构成多轮证据。原生记录只提取技能名、正文/副本哈希与rollout文件名，不复制完整会话或账号文件。
+真正两轮session为 `<SESSION_042d865a8dd0>`。保留单轮会话不构成多轮证据。原生记录只提取技能名、正文/副本哈希与rollout文件名，不复制完整会话或账号文件。
 
 ## 可复核产物
 
@@ -30,7 +30,7 @@
 源码冻结后，只运行以下显式案例；其他五组没有为追求通过而反复重跑。
 
 ```powershell
-python scripts/evaluate_host.py --codex C:/Users/rick/AppData/Roaming/npm/codex.ps1 --superpowers C:/Users/rick/.codex/skills --use-user-config --output .work/v02-host-explicit-persist --case explicit --timeout 180
+python scripts/evaluate_host.py --codex <USER_HOME>/AppData/Roaming/npm/codex.ps1 --superpowers <USER_HOME>/.codex/skills --use-user-config --output .work/v02-host-explicit-persist --case explicit --timeout 180
 python -m unittest discover -s tests -p test_host_eval.py -v
 ```
 

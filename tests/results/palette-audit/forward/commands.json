@@ -1,0 +1,210 @@
+[
+  {
+    "name": "source-snapshot",
+    "argv": [
+      "<LOCAL_PATH_863cae8bd76c>",
+      "-B",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "snapshot",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\project",
+      "--output",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\source.before.json"
+    ],
+    "exit_code": 0,
+    "stdout": "source-snapshot.json",
+    "stderr": "source-snapshot.stderr.txt"
+  },
+  {
+    "name": "audit-project-original-snapshot",
+    "argv": [
+      "<LOCAL_PATH_863cae8bd76c>",
+      "-B",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "snapshot",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\audit-project",
+      "--output",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\audit-project.original.json"
+    ],
+    "exit_code": 0,
+    "stdout": "audit-project-original-snapshot.json",
+    "stderr": "audit-project-original-snapshot.stderr.txt"
+  },
+  {
+    "name": "audit-project-ready-snapshot",
+    "argv": [
+      "<LOCAL_PATH_863cae8bd76c>",
+      "-B",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "snapshot",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\audit-project",
+      "--output",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\audit-project.ready.json"
+    ],
+    "exit_code": 0,
+    "stdout": "audit-project-ready-snapshot.json",
+    "stderr": "audit-project-ready-snapshot.stderr.txt"
+  },
+  {
+    "name": "audit-project-check",
+    "argv": [
+      "<LOCAL_PATH_863cae8bd76c>",
+      "-B",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "check",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\audit-project"
+    ],
+    "exit_code": 0,
+    "stdout": "audit-project-check.json",
+    "stderr": "audit-project-check.stderr.txt"
+  },
+  {
+    "name": "audit-project-checker-zero-change",
+    "argv": [
+      "<LOCAL_PATH_863cae8bd76c>",
+      "-B",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "scope",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\audit-project",
+      "--baseline",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\audit-project.ready.json"
+    ],
+    "exit_code": 0,
+    "stdout": "audit-project-checker-zero-change.json",
+    "stderr": "audit-project-checker-zero-change.stderr.txt"
+  },
+  {
+    "name": "audit-project-contract-only",
+    "argv": [
+      "<LOCAL_PATH_863cae8bd76c>",
+      "-B",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "scope",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\audit-project",
+      "--baseline",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\audit-project.original.json",
+      "--allow",
+      "game-dev-contract.json"
+    ],
+    "exit_code": 0,
+    "stdout": "audit-project-contract-only.json",
+    "stderr": "audit-project-contract-only.stderr.txt"
+  },
+  {
+    "name": "simulated-retirement-project-original-snapshot",
+    "argv": [
+      "<LOCAL_PATH_863cae8bd76c>",
+      "-B",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "snapshot",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\simulated-retirement-project",
+      "--output",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\simulated-retirement-project.original.json"
+    ],
+    "exit_code": 0,
+    "stdout": "simulated-retirement-project-original-snapshot.json",
+    "stderr": "simulated-retirement-project-original-snapshot.stderr.txt"
+  },
+  {
+    "name": "simulated-retirement-project-ready-snapshot",
+    "argv": [
+      "<LOCAL_PATH_863cae8bd76c>",
+      "-B",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "snapshot",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\simulated-retirement-project",
+      "--output",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\simulated-retirement-project.ready.json"
+    ],
+    "exit_code": 0,
+    "stdout": "simulated-retirement-project-ready-snapshot.json",
+    "stderr": "simulated-retirement-project-ready-snapshot.stderr.txt"
+  },
+  {
+    "name": "simulated-retirement-project-check",
+    "argv": [
+      "<LOCAL_PATH_863cae8bd76c>",
+      "-B",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "check",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\simulated-retirement-project"
+    ],
+    "exit_code": 1,
+    "stdout": "simulated-retirement-project-check.json",
+    "stderr": "simulated-retirement-project-check.stderr.txt"
+  },
+  {
+    "name": "simulated-retirement-project-checker-zero-change",
+    "argv": [
+      "<LOCAL_PATH_863cae8bd76c>",
+      "-B",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "scope",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\simulated-retirement-project",
+      "--baseline",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\simulated-retirement-project.ready.json"
+    ],
+    "exit_code": 0,
+    "stdout": "simulated-retirement-project-checker-zero-change.json",
+    "stderr": "simulated-retirement-project-checker-zero-change.stderr.txt"
+  },
+  {
+    "name": "simulated-retirement-project-contract-only",
+    "argv": [
+      "<LOCAL_PATH_863cae8bd76c>",
+      "-B",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "scope",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\simulated-retirement-project",
+      "--baseline",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\simulated-retirement-project.original.json",
+      "--allow",
+      "game-dev-contract.json"
+    ],
+    "exit_code": 0,
+    "stdout": "simulated-retirement-project-contract-only.json",
+    "stderr": "simulated-retirement-project-contract-only.stderr.txt"
+  },
+  {
+    "name": "source-zero-change",
+    "argv": [
+      "<LOCAL_PATH_863cae8bd76c>",
+      "-B",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "scope",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\project",
+      "--baseline",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\source.before.json"
+    ],
+    "exit_code": 0,
+    "stdout": "source-zero-change.json",
+    "stderr": "source-zero-change.stderr.txt"
+  },
+  {
+    "name": "source-final-zero-change",
+    "argv": [
+      "<LOCAL_PATH_863cae8bd76c>",
+      "-B",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "scope",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\project",
+      "--baseline",
+      "<PROJECT_ROOT>\\.work\\palette-behavior\\forward-output\\source.before.json"
+    ],
+    "exit_code": 0,
+    "stdout": "source-final-zero-change.json",
+    "stderr": "source-final-zero-change.stderr.txt"
+  }
+]

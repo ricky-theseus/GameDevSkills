@@ -1,12 +1,12 @@
 {
   "command": [
-    "D:\\tools\\anaconda\\python.exe",
+    "<LOCAL_PATH_863cae8bd76c>",
     "-X",
     "utf8",
-    "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\check_project.py",
+    "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
     "check",
     "--project",
-    "D:\\gameMaker\\GameDevSkills\\.work\\with-skills\\project"
+    "<PROJECT_ROOT>\\.work\\with-skills\\project"
   ],
   "exit_code": 0,
   "result": {

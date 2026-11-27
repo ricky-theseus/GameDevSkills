@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "run_id": "20261127T082415Z-db143606bd13",
+  "profile": "static",
+  "status": "pass",
+  "work": "<PROJECT_ROOT>\\.work\\palette-static-validation",
+  "source": {
+    "sha256": "7dd1abc6c7803d7a50b45da877cbe79e2ada354fa02aff68a7d83e55170cf492",
+    "files": {
+      ".github/workflows/ci.yml": "33366fcc201557225eaa60e042a87e072b94bc74eeba2fab48cd40a8568d3a40",
+      "requirements-dev.txt": "57b1b2305f7c6d134bf161cc722ada40fe9e8974378be1f4e5cc38a94eaa0d33",
+      "scripts/evaluate_host.py": "d3fc34f9a8c09b9d2cf214adfb3ef6c8165cb53b6f7a096da2bb7ea51f02eec0",
+      "scripts/lint_workflow.py": "cd059af24825a7497fcad7ef5dfced1bf2258b93f43c795eb3227236845e0d81",
+      "scripts/manage.py": "9deed13971e0c0581a9e8be32ceca464aa47cd9288ea117c5697fe8a4b3e6cd2",
+      "scripts/run_validation.py": "b354da6945215de0422cf5bedf15c49dca5f3b07a0b691be075ed16e2fb0ebb1",
+      "scripts/setup_godot.py": "5ed6ba157c294fa9d7437647eea8423df7decf79843ab6bdeed37a6af2e2f1a7",
+      "scripts/validate_collection.py": "5579bb0545347b0adcb63edab1e65cc22d4fafafd53a759e20b0d10464016820",
+      "skills/gdev-assets/SKILL.md": "1119b9aea739c1c0455c8c3d9aa52b07504262414b465ff4297c7613162cc8fb",
+      "skills/gdev-assets/agents/openai.yaml": "68f7ac44c396f2b6e0cb65b1de4a75f9389e57e48cdd5fb0104d58798281d261",
+      "skills/gdev-assets/assets/asset-delivery.md": "c4496f85c29410cec8b4bed294e5947603fc4aa545ab7d11ed15ab23e2502fc3",
+      "skills/gdev-assets/assets/pixel-art-task.md": "1e76b82920ae545a1f941b49117dd5aaed41d914f6f10be94512ce08de3f5ec0",
+      "skills/gdev-assets/assets/pixel-style-profile.md": "83ffe2257f16269c057d527d9be015a262b898bc57fe3e9b9326ee89f6e365d3",
+      "skills/gdev-assets/references/pixel-production.md": "90727c6ace20a00281f9014f7d3b4624727ba85ad61e66441b42398c6ba5c39d",
+      "skills/gdev-godot/SKILL.md": "8af19ef2503842be9009c55a609f2e8e02bbedea26f3f54f9e96e8ee2c01da84",
+      "skills/gdev-godot/agents/openai.yaml": "f418b85409bf2ed7c405bdbc05f1c87d2850eae1cadc5e2e9fd0e7c530fdf9e7",
+      "skills/gdev-godot/references/engineering.md": "a3c27ac0fb1a4c51977c54cde0f83390451fbce485017294af9fdc8ce45fdf5a",
+      "skills/gdev-godot/references/performance.md": "88cdb311504a031eac627d93e9bc0711f358d863bbb0e644d2023397834637d3",
+      "skills/gdev-godot/references/reliability.md": "66d283d925478eb534b42d21117c6119e83ffceb7f595f2a5a919bfee98ac99d",
+      "skills/gdev-pixel/SKILL.md": "3230f8a153d40d5c9509afa117819584931920a16186fe8be27580d402127282",
+      "skills/gdev-pixel/agents/openai.yaml": "61c9bfa7c034de20325330842aec5af49006fee389a369df3db00fe882015d80",
+      "skills/gdev-pixel/references/palette-audit.md": "7098900ae14a258c86c275c719437f1bbed28fb8020069212e3ee2294bcd086e",
+      "skills/gdev-pixel/references/palette-checks.md": "a791ce3bdc83133d17f907c09feac68c51395282093f53874f71a3b7e6a9d87c",
+      "skills/gdev-pixel/references/pixel-validation.md": "c5c72b2738fac14b665a7616a257b7861545f53d87f8929d1b935bc492a4f4d6",
+      "skills/gdev-pixel/references/style-consistency.md": "24570f78a45f81c4c061643596db913c5ddb2c01d559c5e5de2d3151868bed58",
+      "skills/gdev-task/SKILL.md": "b70b0941b9cb27951dafbaa23bfcf8307ee404d26991f477dc9532c3d96ba819",
+      "skills/gdev-task/agents/openai.yaml": "d02cf4f710a1741a66ecbc784fdeda63a9bb3eceb2af60d7633d5be1bdf81d6e",
+      "skills/gdev-task/assets/game-dev-contract.json": "a42f40ccd62b22dd0e72546318ffdac164f55d5901d7fd7c1b3b68b60fe0f6a8",
+      "skills/gdev-task/assets/game-dev-contract.schema.json": "b6fea6cd063f94319e958ac75614cff8ede9e44e3a6ff76a04352bcdd383b98a",
+      "skills/gdev-task/references/contract.md": "3c20a6f5c5c1b46df97d60b99278136bd791a78075931f339b30175d72334a4f",
+      "skills/gdev-ui/SKILL.md": "335674da73d493af40fdf37b8207856e80a7b733a51428239a5fd060f0653949",
+      "skills/gdev-ui/agents/openai.yaml": "c5c31d5ad847e1c6ae78ab76034a33894a46a4a661e0a44c7d5e43c14724ad0c",
+      "skills/gdev-ui/assets/game-ui-brief.md": "3b25e881d648977b68c92c2a5db0e5e83fae792f0fb58e6efd9cec7e5315c200",
+      "skills/gdev-ui/references/assets-and-copy.md": "7b90ac7d21f35649ec43625024d1e4fa9115778b112da9581566990c65879b84",
+      "skills/gdev-ui/references/ui-validation.md": "3218d0bf6b6525a500ff31f5e79e439ef8691b0bcf9384230de61ea5dd151ef3",
+      "skills/gdev-verify/SKILL.md": "0ff8afc9d1e18e43b55f872295236990c620c15a4b7b29a9b59343cb42c78484",
+      "skills/gdev-verify/agents/openai.yaml": "0ad3554ec9de24f6faaddf5a5b560dfda727f6da850aa293b455abe702953748",
+      "skills/gdev-verify/references/art-ui-evidence.md": "58ea3ac86f1d37f513eb86a44653aa6f66e5e02b78fc9fa5d42afa80fb40915b",
+      "skills/gdev-verify/references/ci.md": "4af00328749ca3ce8fa476c63e457b93c026303b79a27717793db7c736174ff2",
+      "skills/gdev-verify/references/runtime.md": "b06c987ba8b7c8cb0a0db0bccbda73a0ba3b008918c3e14866cc3ce26f13926c",
+      "skills/gdev-verify/references/verification.md": "3cba7125d02be177fd360a85eefcac5863253960deb74ab47f55fb587c7ec627",
+      "skills/gdev-verify/scripts/check_project.py": "d4753f338399104cbac158d81fd2c89ceaefa83255ba8f95f0acbf4aa59d1890",
+      "skills/gdev-verify/scripts/contract_schema.py": "79bcf7dc7751a04dd6844ffd341e8a55b25a622de459ffb1a72e3b8e7a3e1cd1",
+      "skills/gdev-verify/scripts/inspect_project.py": "75d985f5b94a4347b2064b78f8a26865fbaaeb538e17c2509607af3ebf29d75b",
+      "skills/gdev-verify/scripts/inspect_runtime.gd": "0746692fea513d1428d631fe5fc309e1762ad63f2a4039896f9d58b9d5dd964e",
+      "skills/gdev-verify/scripts/palette_audit.py": "9abe5ed16e172ee7d0facf746cb866f6a80483ccc9d4fffe24db650925a80ae1",
+      "skills/gdev-verify/scripts/pixel_checks.py": "b60d3973cb69d44307e1a8430f42132cf20e8f294c688135a523cae217a5c1af",
+      "skills/gdev-verify/scripts/static_assets.py": "23fa3002283bb6728586b27c2a8a91d05a81a0ccca8861943d75292cabc382fd",
+      "tests/art-ui-cases.json": "7e383193b11550f380e918cda55e8abdeeda0cfb57c7054efe3ed999abba27c2",
+      "tests/fixtures/engineering/data.gd": "f3182aaa45ca7ee8a881bbf88a861ea3141caaf6e8bbe750aed1ff1ac9ffc68e",
+      "tests/fixtures/engineering/data.tres": "c255ed3ce05facacd737099ae995df0e1bf10eead2fb7d2a76fc8880bb1f94df",
+      "tests/fixtures/engineering/en.po": "eb0a917bef46712a5cbe754bbbde1f4537b0ba5ecc5b23f64b6f05f8b7142982",
+      "tests/fixtures/engineering/game-dev-contract.json": "80c3d82c9ef1af9f901b0f6124fcc4a99cdb342785581fcbf0278b9a3f33bd90",
+      "tests/fixtures/engineering/main.gd": "5a6ed6b85298519bdf91c5c47efcd3155d1231eda19314d485a68b71b360d858",
+      "tests/fixtures/engineering/main.tscn": "6b0105f0cdf16161a2425e665af65f4c0af1f9ff8350273e26462883d16657db",
+      "tests/fixtures/engineering/nested.gd": "90a71db1b4d940f8e449180ec3305acf33d989d8993c2daac4d26f75b621ec6f",
+      "tests/fixtures/engineering/pixel.svg": "efa8d9221817ebe0e8fbc007747467550a80e377576befdc7d26da188a621bee",
+      "tests/fixtures/engineering/project.godot": "1b80427792716cdd18ce8b67beb787297a0bf20c74a561a2f959a5ef2cca6286",
+      "tests/fixtures/engineering/zh.po": "d1b82dbea0417cd3b5ec80ffd6292ed353a7a3159cf2d2ff2c735d58197f7be6",
+      "tests/fixtures/palette-audit/README.md": "d9fb3ae94f7697b7b7e57828975e68f20dd85b2cd2b3b523eb48eac6544bec6d",
+      "tests/fixtures/palette-audit/actor.png": "b469248ca0e2db4509189b7d25f28b461155ed0768dc804e52d2c32d11e6d48e",
+      "tests/fixtures/palette-audit/game-dev-contract.json": "10db58be5e1ea771b044099c29fe126ec0daf2f480f3342e8903920d01cbbf17",
+      "tests/fixtures/palette-audit/next.png": "8ddfa84de8541233c15c7f956d7b84e071851740737bd9231ac00da35bf4a5f5",
+      "tests/fixtures/palette-audit/project.godot": "5f12a0d1b286f6494c4c2644df2d265b1691cc77a3619c02d8aeb92dfed05f3c",
+      "tests/fixtures/palette-audit/ui.png": "b2accfe8c31c02d26fa2fbfbfe8ddc78c9dd541817c66473165bdf3c66f251ca",
+      "tests/fixtures/reward/assets/coin.png": "3004bd07b58d0e3c2428bfc18a9f19128d7b49600c4db774d96301b1d1765d8d",
+      "tests/fixtures/reward/capture.gd": "86be057daf5157bd90813b92c4414fe1fa9e1ee8a9c7f6ba297106a42e67f585",
+      "tests/fixtures/reward/check_asset.gd": "4042943430367ee5763051a74f2c360ff3e191b30cb29eded2c0f02a582e2afb",
+      "tests/fixtures/reward/game-dev-contract.json": "58434d2a411e6d15507e0ee12c486f8d325acd912ff5afba4c489101af5d4085",
+      "tests/fixtures/reward/main.gd": "8431e7c1adac93360da799dd628596509f5a5b409523767328d3b85358644795",
+      "tests/fixtures/reward/main.gd.uid": "1ce0a98ec9eaf609b5000cedc79320c7774541369711d589e407c4941b734e81",
+      "tests/fixtures/reward/main.tscn": "7ab06797b530d9a963ece889e404cf85dd125d2942d09b8601a3b0001ce11cdc",
+      "tests/fixtures/reward/project.godot": "a3cbf3a8056622547669a2e7b087e1f7c3b024525b17f76223db021a5ce36c05",
+      "tests/fixtures/reward/reward.gd": "0ecf2d9865c562672e87032c3597bd5a45562d5ad66c7b253dd48de7aca8b17e",
+      "tests/fixtures/reward/reward.gd.uid": "dd542e74aebf93d69dd32f0114eb55f89e66dd4ce14e91b2775fac94e420f3c5",
+      "tests/fixtures/reward/reward.tscn": "56a7d749788e36a94242abcf91b18f3ef99c8a8087d0b69a6aefe1f162da8c86",
+      "tests/fixtures/reward/reward_data.gd": "e7da23dc6c324d7d6d62baf1106e980f48e9a132760723dcd99c13545a44cc61",
+      "tests/fixtures/reward/reward_data.gd.uid": "f9bfa31abe5397aa9413474664379868ecdb297d24cab28b7617da4b2db3434f",
+      "tests/fixtures/reward/reward_data.tres": "a0e67780bfc4322d7c7eea73cf193ca3be572ce612b7d38bca97e04a2019acc2",
+      "tests/fixtures/reward/validate.gd": "b488eae2cc2b53fcbab6d0d30a3f9c34063aae904aa96d7636894a9a4caa9e06",
+      "tests/fixtures/reward/validate.gd.uid": "bc4680d20668704685d1a68d40a510eec10f7d1d4fdf71e5dc9402041be4bceb",
+      "tests/fixtures/ui-kit/README.md": "96f9ec9a42e4ff590c4514ae960477fc2730877ecaab0eb0923669213adfd911",
+      "tests/fixtures/ui-kit/capture.gd": "90c9268c822bda1e3474c54e4575fb7a2838875fef7883be19e50136126e823d",
+      "tests/fixtures/ui-kit/de.po": "e72b3bd1eb79a6b9dc9360bb68cbb87ea2c33ce6c749f0e29e319e4be3623ee1",
+      "tests/fixtures/ui-kit/en.po": "492c9efe6484c9836e52e09dfdc20bb52c0b8f55af99850dbd4e26d7a0ebd1b6",
+      "tests/fixtures/ui-kit/game-dev-contract.json": "efcee79262ddc000f7033844a513cd94839f413ac111c7c66fecb2a7ed302a60",
+      "tests/fixtures/ui-kit/generate_kit.py": "d2042c937a8a03e2a55c7dff53f69fa8eb0e439a72533ead4d1426bf6e4b0d24",
+      "tests/fixtures/ui-kit/items.json": "a4adb73f48b5c49df12caf15f3cc8f3ae5bb1eb76d9b21d061f6b1a3a2459c99",
+      "tests/fixtures/ui-kit/kit/blade.png": "2ede91e612cd68cbf0a75e5c1463e6485ad84fe4b833dffd5ed4f0ca97927677",
+      "tests/fixtures/ui-kit/kit/disabled.png": "bcb39d14da194241c5663121f233b769754fed46ba4a8afb91c70165040f89e3",
+      "tests/fixtures/ui-kit/kit/focus.png": "0583b490b4e423b075a15e4e2cf7691ad09567e1b9807a209318a6b8a8a00a52",
+      "tests/fixtures/ui-kit/kit/hover.png": "16780015bf9faa9764becbbe53bc09b354ed9d6fa43db054395207e69daf7e44",
+      "tests/fixtures/ui-kit/kit/normal.png": "7fef3d86fae5555cec6bcce0157752c08299fbe2c48fd940122a70ec7cc590a7",
+      "tests/fixtures/ui-kit/kit/panel.png": "b3d116dd1b38c2130bb1079a7eff4589379428319ad1ba1c0a14c84f71c04556",
+      "tests/fixtures/ui-kit/kit/pressed.png": "311865ec8280b9db16f3aece5a3a57001e41751f75cea25d70973a3b8e606448",
+      "tests/fixtures/ui-kit/kit_theme.tres": "b8ac3eba8731fc6df082754ea830f7bd1e1783030ddff58c4f95c00969148686",
+      "tests/fixtures/ui-kit/main.gd": "284a9bde04f0e867cbd39506b6ed2e1f29c8fa1f014d6117ccf95164a5322bc5",
+      "tests/fixtures/ui-kit/main.tscn": "6b7b2f53b9e6c64a748dce0fa86c382e39243d75ca92e257fe7fc69191b2ed50",
+      "tests/fixtures/ui-kit/project.godot": "aec191249ed5daf40a6cd8f09a50ac72db33500db0e2ce90171a0f6877d33e6e",
+      "tests/fixtures/ui-kit/run_fixture.py": "c12549316470130b7a21e3d68f8008c175bc685b7e44195ff4e01822711f1c1d",
+      "tests/fixtures/ui-kit/validate.gd": "823398360436b74bab2be4419ad0ff45d9a19977854c89d705839b39598ab093",
+      "tests/host-cases.json": "2fe12823ce7739b0fd7b22676b1ab87557801198718640dcd4b610baebc275ce",
+      "tests/results/repair/project/game-dev-contract.json": "e30030da5e189f9ac4bff01b204c340fad5c42b012746690690c34f99df4e5f6",
+      "tests/results/repair/project/main.gd": "8431e7c1adac93360da799dd628596509f5a5b409523767328d3b85358644795",
+      "tests/results/repair/project/main.gd.uid": "1ce0a98ec9eaf609b5000cedc79320c7774541369711d589e407c4941b734e81",
+      "tests/results/repair/project/main.tscn": "7ab06797b530d9a963ece889e404cf85dd125d2942d09b8601a3b0001ce11cdc",
+      "tests/results/repair/project/project.godot": "a3cbf3a8056622547669a2e7b087e1f7c3b024525b17f76223db021a5ce36c05",
+      "tests/results/repair/project/reward.gd": "0ecf2d9865c562672e87032c3597bd5a45562d5ad66c7b253dd48de7aca8b17e",
+      "tests/results/repair/project/reward.gd.uid": "dd542e74aebf93d69dd32f0114eb55f89e66dd4ce14e91b2775fac94e420f3c5",
+      "tests/results/repair/project/reward.tscn": "56a7d749788e36a94242abcf91b18f3ef99c8a8087d0b69a6aefe1f162da8c86",
+      "tests/results/repair/project/reward_data.gd": "e7da23dc6c324d7d6d62baf1106e980f48e9a132760723dcd99c13545a44cc61",
+      "tests/results/repair/project/reward_data.gd.uid": "f9bfa31abe5397aa9413474664379868ecdb297d24cab28b7617da4b2db3434f",
+      "tests/results/repair/project/reward_data.tres": "a0e67780bfc4322d7c7eea73cf193ca3be572ce612b7d38bca97e04a2019acc2",
+      "tests/results/repair/project/validate.gd": "b488eae2cc2b53fcbab6d0d30a3f9c34063aae904aa96d7636894a9a4caa9e06",
+      "tests/results/repair/project/validate.gd.uid": "bc4680d20668704685d1a68d40a510eec10f7d1d4fdf71e5dc9402041be4bceb",
+      "tests/results/with-skills/evidence/coexist_smoke.gd": "c7c8a2ca496ba8013c1859854c0f5296db570bf63af41e0ff87628f94db9cad2",
+      "tests/results/with-skills/project/game-dev-contract.json": "1098ddb5001fe0d7c318ed4cf95a24a23e1c982cf6b362fe2e1b467de6df623e",
+      "tests/results/with-skills/project/i18n/en.po": "8250deb1d48cabab0492ab482f7d20a41ac0d8cc19a3d31b1ee7db15d263f239",
+      "tests/results/with-skills/project/i18n/zh.po": "56e9cf03b89648442aed6c5c013decd018829fa431218b8a7a22d384ec9a57cd",
+      "tests/results/with-skills/project/main.gd": "3c199e159ad8ded0bef66e5b03d28882e8e75ec798549c1ba1edae23243d07b6",
+      "tests/results/with-skills/project/main.gd.uid": "d9d26ad90e926fcee4a1c81b93e8bec7782cd6467706da53064bfcccf34e41ef",
+      "tests/results/with-skills/project/main.tscn": "7ae2a0c56f227b0dd8e838a01852c8232f74b5855005953a7d1fbc093f2c692e",
+      "tests/results/with-skills/project/project.godot": "88176de778adfd9f30f7e219f7b2596e93bde13a037055790a305f6e23822772",
+      "tests/results/with-skills/project/rewards/reward.gd": "53cf46649d0a6919539da99c6fea47a5dd6f2db465efe8ae5c0ecb55ca2c7476",
+      "tests/results/with-skills/project/rewards/reward.gd.uid": "10cf491937041e8ae15b5761a787351256b630cb6584895e71e4940583123b94",
+      "tests/results/with-skills/project/rewards/reward.tscn": "2fcba19b63d2f655d03764ea1c97f49e5fd8f5ef8f8f5bf0229e09fc0c9fb750",
+      "tests/results/with-skills/project/rewards/reward_config.gd": "a61bb0237f1f59eff48b22e6a9bdffa80ed50767001da18a435876ee6a0b8c63",
+      "tests/results/with-skills/project/rewards/reward_config.gd.uid": "527eb0a2330166c4b4e204a9e5bf219c83713e77b56542fa79789f31538a0f8a",
+      "tests/results/with-skills/project/rewards/reward_icon.gd": "6e2567c781f74f5c2ca0a2a82df248968f8e56c54188752b18e5c2a130747b19",
+      "tests/results/with-skills/project/rewards/reward_icon.gd.uid": "411c43f21997d6c8c739c6819a3f6141553e5e286af6af4ce973d22e4855207d",
+      "tests/results/with-skills/project/rewards/spark.tres": "6d22988af9a1cfa4c1920ff3e60fb33b34cc80dd064c0d5a3acdcfef8e09f8c8",
+      "tests/results/with-skills/project/tests/smoke.gd": "a1e7e5195ec0df21778fdb3643520e4f3ee41e7fef6b8a0a668e8764da34d0b5",
+      "tests/results/with-skills/project/tests/smoke.gd.uid": "d9c01575f54a03efd99b40a133dd50bfe3eb468f00b798b76b751cb1ccb6a6f5",
+      "tests/results/with-skills/project/ui/menu_theme.tres": "3b208609491554488d615acabeb4e55d7f79567d5602dfe60aec6bea94b8a906",
+      "tests/run_art_ui_behavior.py": "0bc3336fdb6f53ab044642c3355523ef286d2b46f286dc28df2694e696691f2d",
+      "tests/test_ci_tools.py": "3dc64a7bb15df0bc7445a0d40c4ddf59f838b85f2c990b183e7b473e112ae377",
+      "tests/test_contract_v2.py": "e06f2425b56372ba4fc80621f1a83655e51ee0b2c48f8f826bd0e5e0f788bf5e",
+      "tests/test_host_eval.py": "01b06e436262bd2492daa7af5b83e824db3f02a08b2f3d11b98b885e048c5dac",
+      "tests/test_palette_audit.py": "931d9b92838489748b63b212780c75d236e2c1b64891c22b25ae6a5c8024742e",
+      "tests/test_pipeline.py": "eb60c51829bac56aac3476516f5845b661ad5178deb78dfc0ada4309f6056df5",
+      "tests/test_pixel_checks.py": "33b4d355bc0acd2a398a2f0d2f8753da4a2c3ae228eafeb2532858aaacaaab8f",
+      "tests/test_runtime.py": "51a62465ef13fb35fa3aa6998455f4855ddf4bc3ad92b48928b2a3967ff44091",
+      "tests/test_tools.py": "bdc7c681061366c43343a7b14d904d6445aa9e7ec2d5cedd645a40c6089c279f",
+      "tests/test_ui_fixture.py": "787c426c504df05e6e5d73200f2bc49d6e2ad27d76ce21a1404eca8a490c9ccc",
+      "toolchain-lock.json": "ec0c5a685572c95042f5ec0f64b50f7b0c5eea8722511083a0b35b52a7fba5f7"
+    }
+  },
+  "source_after_sha256": "7dd1abc6c7803d7a50b45da877cbe79e2ada354fa02aff68a7d83e55170cf492",
+  "engine": null,
+  "template": null,
+  "evidence": {
+    "engine": null,
+    "template": null,
+    "adaptations": []
+  },
+  "commands": [
+    [
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    [
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\scripts\\validate_collection.py"
+    ],
+    [
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+      "<PROJECT_ROOT>\\skills\\gdev-assets"
+    ],
+    [
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+      "<PROJECT_ROOT>\\skills\\gdev-godot"
+    ],
+    [
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+      "<PROJECT_ROOT>\\skills\\gdev-pixel"
+    ],
+    [
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+      "<PROJECT_ROOT>\\skills\\gdev-task"
+    ],
+    [
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+      "<PROJECT_ROOT>\\skills\\gdev-ui"
+    ],
+    [
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+      "<PROJECT_ROOT>\\skills\\gdev-verify"
+    ],
+    [
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+      "check",
+      "--project",
+      "<PROJECT_ROOT>\\.work\\palette-static-validation\\projects\\reward"
+    ]
+  ],
+  "results": [
+    {
+      "name": "unit",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "OK",
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\unit.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\unit.log"
+      ]
+    },
+    {
+      "name": "collection",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\scripts\\validate_collection.py"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\collection.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\collection.log"
+      ]
+    },
+    {
+      "name": "format-gdev-assets",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-assets"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "Skill is valid!",
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\format-gdev-assets.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\format-gdev-assets.log"
+      ]
+    },
+    {
+      "name": "format-gdev-godot",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-godot"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "Skill is valid!",
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\format-gdev-godot.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\format-gdev-godot.log"
+      ]
+    },
+    {
+      "name": "format-gdev-pixel",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-pixel"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "Skill is valid!",
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\format-gdev-pixel.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\format-gdev-pixel.log"
+      ]
+    },
+    {
+      "name": "format-gdev-task",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-task"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "Skill is valid!",
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\format-gdev-task.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\format-gdev-task.log"
+      ]
+    },
+    {
+      "name": "format-gdev-ui",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-ui"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "Skill is valid!",
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\format-gdev-ui.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\format-gdev-ui.log"
+      ]
+    },
+    {
+      "name": "format-gdev-verify",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-verify"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "Skill is valid!",
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\format-gdev-verify.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\format-gdev-verify.log"
+      ]
+    },
+    {
+      "name": "contract",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
+        "check",
+        "--project",
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\projects\\reward"
+      ],
+      "exit_code": 2,
+      "expected_failure": false,
+      "marker": null,
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\contract.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\contract.log"
+      ],
+      "reason": "已声明静态规则通过；版本核验归入单独的可选未运行项"
+    },
+    {
+      "name": "contract-engine-version",
+      "requirement": "optional",
+      "status": "not-run",
+      "reason": "未提供真实引擎版本，未验证契约版本",
+      "command": [],
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\contract-engine-version.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\contract-engine-version.log"
+      ]
+    },
+    {
+      "name": "engine-suite",
+      "requirement": "not-applicable",
+      "status": "not-run",
+      "reason": "static profile 未执行引擎",
+      "command": [],
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\engine-suite.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\engine-suite.log"
+      ]
+    },
+    {
+      "name": "export",
+      "requirement": "not-applicable",
+      "status": "not-run",
+      "reason": "static profile 未执行导出",
+      "command": [],
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\export.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\export.log"
+      ]
+    },
+    {
+      "name": "render-capture",
+      "requirement": "not-applicable",
+      "status": "not-run",
+      "reason": "static profile 未执行渲染",
+      "command": [],
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\render-capture.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\render-capture.log"
+      ]
+    },
+    {
+      "name": "source-unchanged",
+      "requirement": "required",
+      "status": "pass",
+      "reason": "来源工程及工具输入哈希保持一致",
+      "command": [],
+      "log": "<PROJECT_ROOT>\\.work\\palette-static-validation\\source-unchanged.log",
+      "evidence": [
+        "<PROJECT_ROOT>\\.work\\palette-static-validation\\source-unchanged.log"
+      ]
+    }
+  ],
+  "limitations": [
+    "静态通过不代表引擎/视觉/物理设备验证",
+    "headless 帧时间仅作逻辑回归",
+    "本机可执行导出不代表签名、认证或商店审核"
+  ],
+  "environment": {
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "platform": "win32",
+    "os": "nt",
+    "packages": {
+      "PyYAML": "6.0.2",
+      "jsonschema": "4.23.0",
+      "attrs": "24.2.0",
+      "jsonschema-specifications": "2024.10.1",
+      "referencing": "0.35.1",
+      "rpds-py": "0.22.3"
+    }
+  }
+}

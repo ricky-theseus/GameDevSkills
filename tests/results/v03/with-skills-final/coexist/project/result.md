@@ -11,7 +11,7 @@
 使用 Godot 4.4.1 stable Mono，命令均从工程目录执行：
 
 ```powershell
-$godot = 'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe'
+$godot = '<TOOLS_ROOT>/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe'
 & $godot --headless --path . --editor --import --quit
 & $godot --path . --log-file checks/runtime.log --script res://checks/potion_ui_check.gd
 & $godot --headless --path . --log-file checks/headless.log --script res://checks/potion_ui_check.gd

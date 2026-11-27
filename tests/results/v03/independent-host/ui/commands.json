@@ -1,12 +1,12 @@
 [
   {
     "argv": [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v03-independent-ui\\project",
+      "<PROJECT_ROOT>\\.work\\v03-independent-ui\\project",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v03-independent-ui\\import.engine.log",
+      "<PROJECT_ROOT>\\.work\\v03-independent-ui\\import.engine.log",
       "--editor",
       "--import",
       "--quit"
@@ -16,12 +16,12 @@
   },
   {
     "argv": [
-      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
       "--headless",
       "--path",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v03-independent-ui\\project",
+      "<PROJECT_ROOT>\\.work\\v03-independent-ui\\project",
       "--log-file",
-      "D:\\gameMaker\\GameDevSkills\\.work\\v03-independent-ui\\probe.engine.log",
+      "<PROJECT_ROOT>\\.work\\v03-independent-ui\\probe.engine.log",
       "--script",
       "res://independent_probe.gd"
     ],

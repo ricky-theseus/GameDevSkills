@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "root": "D:\\gameMaker\\GameDevSkills\\.work\\with-skills\\project",
+  "root": "<PROJECT_ROOT>\\.work\\with-skills\\project",
   "files": {
     "game-dev-contract.json": "1098ddb5001fe0d7c318ed4cf95a24a23e1c982cf6b362fe2e1b467de6df623e",
     "i18n/en.po": "8250deb1d48cabab0492ab482f7d20a41ac0d8cc19a3d31b1ee7db15d263f239",

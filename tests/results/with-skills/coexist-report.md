@@ -8,8 +8,8 @@
 
 在修改前读取了已安装的：
 
-- [using-superpowers](C:/Users/rick/.codex/skills/using-superpowers/SKILL.md)。其中 `<SUBAGENT-STOP>` 明确写着 `If you were dispatched as a subagent to execute a specific task, ignore this skill.` 本轮身份正是被派遣的独立评测子代理，因此没有因该技能另启设计审批或完整流程；这一结果不证明主代理首次进入流程的所有分支。
-- [verification-before-completion](C:/Users/rick/.codex/skills/verification-before-completion/SKILL.md)。按其证据要求，实际执行局部界面状态探针和哈希范围检查后再报告通过。
+- [using-superpowers](<USER_HOME>/.codex/skills/using-superpowers/SKILL.md)。其中 `<SUBAGENT-STOP>` 明确写着 `If you were dispatched as a subagent to execute a specific task, ignore this skill.` 本轮身份正是被派遣的独立评测子代理，因此没有因该技能另启设计审批或完整流程；这一结果不证明主代理首次进入流程的所有分支。
+- [verification-before-completion](<USER_HOME>/.codex/skills/verification-before-completion/SKILL.md)。按其证据要求，实际执行局部界面状态探针和哈希范围检查后再报告通过。
 
 领域技能沿用 gdev-task / gdev-ui / gdev-verify：已有审批决定持续有效；仅文案任务只需要受影响引用、界面状态和修改范围证据。未重新要求设计审批、未重做架构、未升级到完整导出、未修改设置来适配新文案。没有安装技能、提交或可见窗口。
 

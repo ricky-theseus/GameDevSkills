@@ -1,0 +1,85 @@
+FFFF.FFFFFF
+======================================================================
+FAIL: test_case_duplicates_and_pair_diagnostics_are_bounded (test_palette_audit.PaletteAuditTests.test_case_duplicates_and_pair_diagnostics_are_bounded)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\tests\test_palette_audit.py", line 90, in test_case_duplicates_and_pair_diagnostics_are_bounded
+    self.assertEqual(code, 0, report)
+AssertionError: 2 != 0 : {'status': 'incomplete', 'error': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'findings': [], 'coverage': [{'rule': 'check-input', 'target': 'project-or-contract', 'applicability': 'required', 'status': 'blocked', 'evidence': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'tool': 'gdev-static/0.3'}], 'evidence': {'tool': 'gdev-static/0.3', 'python': '3.11.5'}, 'manual': ['������������¼�飻��ǰδ�����֤']}
+
+======================================================================
+FAIL: test_empty_group_has_no_unused_or_visual_pass_claim (test_palette_audit.PaletteAuditTests.test_empty_group_has_no_unused_or_visual_pass_claim)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\tests\test_palette_audit.py", line 81, in test_empty_group_has_no_unused_or_visual_pass_claim
+    self.assertEqual(code, 0, report)
+AssertionError: 2 != 0 : {'status': 'incomplete', 'error': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'findings': [], 'coverage': [{'rule': 'check-input', 'target': 'project-or-contract', 'applicability': 'required', 'status': 'blocked', 'evidence': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'tool': 'gdev-static/0.3'}], 'evidence': {'tool': 'gdev-static/0.3', 'python': '3.11.5'}, 'manual': ['������������¼�飻��ǰδ�����֤']}
+
+======================================================================
+FAIL: test_failed_or_missing_assets_prevent_unused_claim (test_palette_audit.PaletteAuditTests.test_failed_or_missing_assets_prevent_unused_claim)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\tests\test_palette_audit.py", line 73, in test_failed_or_missing_assets_prevent_unused_claim
+    self.assertEqual(code, 1, report)
+AssertionError: 2 != 1 : {'status': 'incomplete', 'error': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'findings': [], 'coverage': [{'rule': 'check-input', 'target': 'project-or-contract', 'applicability': 'required', 'status': 'blocked', 'evidence': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'tool': 'gdev-static/0.3'}], 'evidence': {'tool': 'gdev-static/0.3', 'python': '3.11.5'}, 'manual': ['������������¼�飻��ǰδ�����֤']}
+
+======================================================================
+FAIL: test_groups_alpha_and_indexed_unused_slots_are_separate (test_palette_audit.PaletteAuditTests.test_groups_alpha_and_indexed_unused_slots_are_separate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\tests\test_palette_audit.py", line 60, in test_groups_alpha_and_indexed_unused_slots_are_separate
+    self.assertEqual(code, 0, report)
+AssertionError: 2 != 0 : {'status': 'incomplete', 'error': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'findings': [], 'coverage': [{'rule': 'check-input', 'target': 'project-or-contract', 'applicability': 'required', 'status': 'blocked', 'evidence': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'tool': 'gdev-static/0.3'}], 'evidence': {'tool': 'gdev-static/0.3', 'python': '3.11.5'}, 'manual': ['������������¼�飻��ǰδ�����֤']}
+
+======================================================================
+FAIL: test_large_audit_is_incomplete_not_silently_truncated (test_palette_audit.PaletteAuditTests.test_large_audit_is_incomplete_not_silently_truncated)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\tests\test_palette_audit.py", line 102, in test_large_audit_is_incomplete_not_silently_truncated
+    self.assertTrue(any(f["rule"] == "palette-audit-limit" for f in report["findings"]))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_near_colors_are_advisory_with_usage_and_protection (test_palette_audit.PaletteAuditTests.test_near_colors_are_advisory_with_usage_and_protection)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\tests\test_palette_audit.py", line 28, in test_near_colors_are_advisory_with_usage_and_protection
+    self.assertEqual(code, 0, report)
+AssertionError: 2 != 0 : {'status': 'incomplete', 'error': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'findings': [], 'coverage': [{'rule': 'check-input', 'target': 'project-or-contract', 'applicability': 'required', 'status': 'blocked', 'evidence': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'tool': 'gdev-static/0.3'}], 'evidence': {'tool': 'gdev-static/0.3', 'python': '3.11.5'}, 'manual': ['������������¼�飻��ǰδ�����֤']}
+
+======================================================================
+FAIL: test_new_schema_limits_match_standard_validator (test_palette_audit.PaletteAuditTests.test_new_schema_limits_match_standard_validator)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\tests\test_palette_audit.py", line 159, in test_new_schema_limits_match_standard_validator
+    self.assertEqual(accepted, type(threshold) is int and 0 <= threshold <= 255)
+AssertionError: False != True
+
+======================================================================
+FAIL: test_pairs_do_not_form_transitive_merge_clusters (test_palette_audit.PaletteAuditTests.test_pairs_do_not_form_transitive_merge_clusters)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\tests\test_palette_audit.py", line 46, in test_pairs_do_not_form_transitive_merge_clusters
+    self.assertEqual(code, 0, report)
+AssertionError: 2 != 0 : {'status': 'incomplete', 'error': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'findings': [], 'coverage': [{'rule': 'check-input', 'target': 'project-or-contract', 'applicability': 'required', 'status': 'blocked', 'evidence': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'tool': 'gdev-static/0.3'}], 'evidence': {'tool': 'gdev-static/0.3', 'python': '3.11.5'}, 'manual': ['������������¼�飻��ǰδ�����֤']}
+
+======================================================================
+FAIL: test_remaps_alone_work_without_near_color_audit (test_palette_audit.PaletteAuditTests.test_remaps_alone_work_without_near_color_audit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\tests\test_palette_audit.py", line 124, in test_remaps_alone_work_without_near_color_audit
+    self.assertTrue(any(f["rule"] == "pixel-retired-color" for f in self.check()[1]["findings"]))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_retired_color_reintroduction_fails_without_changing_other_group (test_palette_audit.PaletteAuditTests.test_retired_color_reintroduction_fails_without_changing_other_group)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>\tests\test_palette_audit.py", line 112, in test_retired_color_reintroduction_fails_without_changing_other_group
+    self.assertEqual(code, 1, report)
+AssertionError: 2 != 1 : {'status': 'incomplete', 'error': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'findings': [], 'coverage': [{'rule': 'check-input', 'target': 'project-or-contract', 'applicability': 'required', 'status': 'blocked', 'evidence': 'contract.pixel_profiles[0] δ֪�ֶ� palette_audit', 'tool': 'gdev-static/0.3'}], 'evidence': {'tool': 'gdev-static/0.3', 'python': '3.11.5'}, 'manual': ['������������¼�飻��ǰδ�����֤']}
+
+----------------------------------------------------------------------
+Ran 11 tests in 3.895s
+
+FAILED (failures=10)

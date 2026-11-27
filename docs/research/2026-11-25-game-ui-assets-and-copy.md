@@ -96,7 +96,7 @@ Godot 中优先由原生 Control 承担按钮语义与焦点，Theme/StyleBoxTex
 
 ## 与 impeccable 如何互补
 
-本机读取的版本为 impeccable 4.0.4。其 [SKILL.md](C:/Users/rick/.agents/skills/impeccable/SKILL.md)要求尊重明确的视觉简报和既有视觉依据；[distill](C:/Users/rick/.agents/skills/impeccable/reference/distill.md)强调删除冗余、渐进呈现并保留必要功能；[clarify](C:/Users/rick/.agents/skills/impeccable/reference/clarify.md)要求同一意思说一次、操作标签描述结果、保留事实和语言风格。这些原则可以继续使用。
+本机读取的版本为 impeccable 4.0.4。其 `impeccable/SKILL.md` 要求尊重明确的视觉简报和既有视觉依据；`reference/distill.md` 强调删除冗余、渐进呈现并保留必要功能；`reference/clarify.md` 要求同一意思说一次、操作标签描述结果、保留事实和语言风格。这些原则可以继续使用。
 
 该版本入口和工具主要围绕前端界面。它的网页布局建议、HTML/CSS 检测和浏览器验证不能自动验证 Godot Control、素材套件、动画输入或真实游戏观感。诸如线性布局、减少网格或特定字体数量的建议，也不能覆盖已确认的物品栏网格、像素主题和游戏构图。借鉴原则时以游戏界面任务为准。
 

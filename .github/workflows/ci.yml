@@ -32,14 +32,20 @@ jobs:
         run: python -m pip install --require-hashes -r requirements-dev.txt
       - name: Validate workflow syntax
         run: python scripts/lint_workflow.py
+      - name: Check publication identity and snapshot
+        run: python scripts/release_privacy.py check --ref HEAD --identity
       - name: Validate skills, pixel policies, tools and installer
         run: python scripts/run_validation.py --profile static
-      - name: Preserve evidence even on failure
+      - name: Prepare public evidence
+        id: public_evidence
         if: always()
+        run: python scripts/release_privacy.py export-evidence --input .work/ci --output .work/public-evidence
+      - name: Preserve sanitized evidence
+        if: always() && steps.public_evidence.outcome == 'success'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: static-evidence
-          path: .work/ci/**
+          path: .work/public-evidence/**
           include-hidden-files: true
           if-no-files-found: warn
           retention-days: 14
@@ -81,15 +87,16 @@ jobs:
         shell: bash
         run: |
           python -c "import json,os,subprocess,sys; d=json.load(open('.work/toolchain.json')); e=os.environ.copy(); e['GODOT_BIN']=d['godot']; e['RUNTIME_EVIDENCE_DIR']='.work/runtime-tests'; sys.exit(subprocess.call([sys.executable,'-m','unittest','discover','-s','tests','-p','test_runtime.py','-v'],env=e))"
-      - name: Preserve evidence even on failure
+      - name: Prepare public evidence
+        id: public_evidence
         if: always()
+        run: python scripts/release_privacy.py export-evidence --input .work/ci --input .work/runtime-tests --output .work/public-evidence
+      - name: Preserve sanitized evidence
+        if: always() && steps.public_evidence.outcome == 'success'
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: godot-${{ matrix.version }}-${{ matrix.os }}
-          path: |
-            .work/ci/**
-            .work/toolchain.json
-            .work/runtime-tests/**
+          path: .work/public-evidence/**
           include-hidden-files: true
           if-no-files-found: warn
           retention-days: 14

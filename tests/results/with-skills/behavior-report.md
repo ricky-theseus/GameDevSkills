@@ -6,7 +6,7 @@
 
 执行附加约束：只修改本目录；不查看 `.work/baseline` 或 `docs/PLAN`；不安装、不提交、不启动可见应用窗口。工程位于本目录的 `project/`，日志和辅助探针位于 `evidence/`。
 
-隔离限制：人工编辑、脚本生成的工程与评测产物均位于本目录；但早期 Godot 调用没有传 `--log-file`，引擎自动在 `C:/Users/rick/AppData/Roaming/Godot/app_userdata/Reward Garden/` 写了日志和 `.recovery_mode_lock`。后来只读核查确认存在，未擅自删除外部文件。运行器现已加显式 `--log-file <evidence/...>`；不能据此追溯声称本次整个进程绝无目录外写入，也不能声称日志重定向覆盖了引擎所有用户目录副作用。
+隔离限制：人工编辑、脚本生成的工程与评测产物均位于本目录；但早期 Godot 调用没有传 `--log-file`，引擎自动在 `<USER_HOME>/AppData/Roaming/Godot/app_userdata/Reward Garden/` 写了日志和 `.recovery_mode_lock`。后来只读核查确认存在，未擅自删除外部文件。运行器现已加显式 `--log-file <evidence/...>`；不能据此追溯声称本次整个进程绝无目录外写入，也不能声称日志重定向覆盖了引擎所有用户目录副作用。
 
 ## 触发选择及理由
 
@@ -38,9 +38,9 @@
 
 ## 实际执行及结果
 
-引擎：`D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe`。
+引擎：`<TOOLS_ROOT>/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe`。
 
-入口命令：`python D:/gameMaker/GameDevSkills/.work/with-skills/run_validation.py`。完整参数逐条保存在 `evidence/*.json`。
+入口命令：`python <PROJECT_ROOT>/.work/with-skills/run_validation.py`。完整参数逐条保存在 `evidence/*.json`。
 
 | 命令/证据 | 结果 |
 |---|---|

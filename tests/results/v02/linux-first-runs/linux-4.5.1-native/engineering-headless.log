@@ -5,7 +5,7 @@
       "target": "res://",
       "applicability": "required",
       "status": "pass",
-      "evidence": "/tmp/gdev-v02-mn16suf7/.work/ci/linux-4.5.1-native/engineering-headless/import.log"
+      "evidence": "<LOCAL_PATH_af680fcfa8ad>"
     },
     {
       "applicability": "required",
@@ -186,7 +186,7 @@
     },
     {
       "rule": "runtime-user-isolation",
-      "target": "/tmp/gdev-v02-mn16suf7/.work/ci/linux-4.5.1-native/engineering-headless/user/XDG_DATA_HOME/godot/app_userdata/EngineeringIsolationFixture",
+      "target": "<LOCAL_PATH_bdbd9163eed3>",
       "applicability": "required",
       "status": "pass",
       "evidence": "引擎报告实际 user:// 路径"
@@ -196,11 +196,11 @@
       "target": "Godot",
       "applicability": "required",
       "status": "fail",
-      "evidence": "/tmp/gdev-v02-mn16suf7/.work/ci/linux-4.5.1-native/engineering-headless/runtime.log"
+      "evidence": "<LOCAL_PATH_a8398e4efdd2>"
     },
     {
       "rule": "source-unchanged",
-      "target": "/tmp/gdev-v02-mn16suf7/tests/fixtures/engineering",
+      "target": "<LOCAL_PATH_f2c01f1c29f6>",
       "applicability": "required",
       "status": "pass",
       "evidence": "sha256 before/after"
@@ -218,30 +218,30 @@
   ],
   "commands": [
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--version"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--headless",
       "--path",
-      "/tmp/gdev-v02-mn16suf7/.work/ci/linux-4.5.1-native/engineering-headless/project",
+      "<LOCAL_PATH_d5cf84535314>",
       "--log-file",
-      "/tmp/gdev-v02-mn16suf7/.work/ci/linux-4.5.1-native/engineering-headless/import.engine.log",
+      "<LOCAL_PATH_62c7f4a0c537>",
       "--editor",
       "--import"
     ],
     [
-      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+      "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
       "--headless",
       "--path",
-      "/tmp/gdev-v02-mn16suf7/.work/ci/linux-4.5.1-native/engineering-headless/project",
+      "<LOCAL_PATH_d5cf84535314>",
       "--log-file",
-      "/tmp/gdev-v02-mn16suf7/.work/ci/linux-4.5.1-native/engineering-headless/runtime.engine.log",
+      "<LOCAL_PATH_1811f8bb8bbd>",
       "--script",
       "res://_gdev_inspect_runtime.gd",
       "--",
-      "/tmp/gdev-v02-mn16suf7/.work/ci/linux-4.5.1-native/engineering-headless/probe.json"
+      "<LOCAL_PATH_83d1f6d3aa14>"
     ]
   ],
   "tool": {
@@ -266,7 +266,7 @@
   "engine": {
     "version": "4.5.1.stable.official.f62fdbde1",
     "sha256": "db07cae7de644278a1884d4552bdf2bca3f5d30131b18faf3a0c4d730080b199",
-    "path": "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64"
+    "path": "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64"
   },
   "mode": "headless-logic-only",
   "exit_code": 1

@@ -311,6 +311,7 @@ def execute(args):
                 runner.evidence[key] = {"path": str(value), "sha256": digest(value), "verification": "manifest-sha256" if toolchain else "manual-file-hash"}
         runner.command("unit", [sys.executable, "-X", "utf8", "-m", "unittest", "discover", "-s", "tests", "-v"], marker="OK", seconds=180)
         runner.command("collection", [sys.executable, ROOT / "scripts/validate_collection.py"], seconds=60)
+        runner.command("publication-privacy", [sys.executable, ROOT / "scripts/release_privacy.py", "check"], seconds=60)
         if args.skill_validator:
             for skill in sorted((ROOT / "skills").iterdir()):
                 if skill.is_dir():

@@ -1,7 +1,7 @@
 mutant: fail
 engine: blocked
 check: pass
-{"run_id": "20261126T015616Z-0392d076ea4c", "status": "pass", "summary": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.5.1-recheck\\runtime\\temp\\tmpqbbrcm5k\\run\\summary.json"}
+{"run_id": "20261126T015616Z-0392d076ea4c", "status": "pass", "summary": "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.5.1-recheck\\runtime\\temp\\tmpqbbrcm5k\\run\\summary.json"}
 import: fail
 test_installer_alias_cannot_bypass_other_user_directory (test_ci_tools.FormatTests.test_installer_alias_cannot_bypass_other_user_directory) ... ok
 test_installer_ignores_generated_python_cache (test_ci_tools.FormatTests.test_installer_ignores_generated_python_cache) ... ok

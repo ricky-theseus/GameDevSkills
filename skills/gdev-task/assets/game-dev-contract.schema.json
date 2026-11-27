@@ -133,6 +133,74 @@
               "opaque",
               "any"
             ]
+          },
+          "palette_audit": {
+            "type": "object",
+            "properties": {
+              "max_channel_delta": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 255
+              },
+              "protected_colors": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "color": {
+                      "type": "string",
+                      "pattern": "^#[0-9A-Fa-f]{6}$",
+                      "maxLength": 7
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    }
+                  },
+                  "required": [
+                    "color",
+                    "reason"
+                  ],
+                  "additionalProperties": false
+                },
+                "maxItems": 512
+              }
+            },
+            "required": [
+              "max_channel_delta"
+            ],
+            "additionalProperties": false
+          },
+          "approved_remaps": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "from": {
+                  "type": "string",
+                  "pattern": "^#[0-9A-Fa-f]{6}$",
+                  "maxLength": 7
+                },
+                "to": {
+                  "type": "string",
+                  "pattern": "^#[0-9A-Fa-f]{6}$",
+                  "maxLength": 7
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              },
+              "required": [
+                "from",
+                "to",
+                "reason"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 512
           }
         },
         "required": [

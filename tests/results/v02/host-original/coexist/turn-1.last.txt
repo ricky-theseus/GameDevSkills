@@ -1,3 +1,3 @@
-已写入并复核 [evidence.md](/D:/gameMaker/GameDevSkills/.work/v02-host-latest/coexist/project/evidence.md)。
+已写入并复核 [evidence.md](/<PROJECT_ROOT>/.work/v02-host-latest/coexist/project/evidence.md)。
 
 实读视口：**640 × 360**。`project.godot` 哈希前后一致，未修改设置。未运行引擎，已记录验证边界；未提交或委派。

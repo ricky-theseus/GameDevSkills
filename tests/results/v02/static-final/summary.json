@@ -3,7 +3,7 @@
   "run_id": "20261125T041749Z-9ceba9ebdbc5",
   "profile": "static",
   "status": "pass",
-  "work": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final",
+  "work": "<PROJECT_ROOT>\\.work\\ci\\static-final",
   "source": {
     "sha256": "6175a4139cf5ac759a5abe6ba6e7e66118dfaec41abe269c554f227b2845e87a",
     "files": {
@@ -122,7 +122,7 @@
   },
   "commands": [
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
       "-X",
       "utf8",
       "-m",
@@ -133,57 +133,57 @@
       "-v"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
-      "D:\\gameMaker\\GameDevSkills\\scripts\\validate_collection.py"
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\scripts\\validate_collection.py"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
       "-X",
       "utf8",
-      "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-      "D:\\gameMaker\\GameDevSkills\\skills\\gdev-assets"
+      "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+      "<PROJECT_ROOT>\\skills\\gdev-assets"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
       "-X",
       "utf8",
-      "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-      "D:\\gameMaker\\GameDevSkills\\skills\\gdev-godot"
+      "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+      "<PROJECT_ROOT>\\skills\\gdev-godot"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
       "-X",
       "utf8",
-      "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-      "D:\\gameMaker\\GameDevSkills\\skills\\gdev-pixel"
+      "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+      "<PROJECT_ROOT>\\skills\\gdev-pixel"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
       "-X",
       "utf8",
-      "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-      "D:\\gameMaker\\GameDevSkills\\skills\\gdev-task"
+      "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+      "<PROJECT_ROOT>\\skills\\gdev-task"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
       "-X",
       "utf8",
-      "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-      "D:\\gameMaker\\GameDevSkills\\skills\\gdev-ui"
+      "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+      "<PROJECT_ROOT>\\skills\\gdev-ui"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
       "-X",
       "utf8",
-      "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-      "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify"
+      "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+      "<PROJECT_ROOT>\\skills\\gdev-verify"
     ],
     [
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
-      "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\check_project.py",
+      "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+      "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
       "check",
       "--project",
-      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\projects\\reward"
+      "<PROJECT_ROOT>\\.work\\ci\\static-final\\projects\\reward"
     ]
   ],
   "results": [
@@ -192,7 +192,7 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
         "-X",
         "utf8",
         "-m",
@@ -205,9 +205,9 @@
       "exit_code": 0,
       "expected_failure": false,
       "marker": "OK",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\unit.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\unit.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\unit.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\unit.log"
       ]
     },
     {
@@ -215,15 +215,15 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
-        "D:\\gameMaker\\GameDevSkills\\scripts\\validate_collection.py"
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\scripts\\validate_collection.py"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": null,
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\collection.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\collection.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\collection.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\collection.log"
       ]
     },
     {
@@ -231,18 +231,18 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
         "-X",
         "utf8",
-        "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-assets"
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-assets"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": "Skill is valid!",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\format-gdev-assets.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\format-gdev-assets.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\format-gdev-assets.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\format-gdev-assets.log"
       ]
     },
     {
@@ -250,18 +250,18 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
         "-X",
         "utf8",
-        "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-godot"
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-godot"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": "Skill is valid!",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\format-gdev-godot.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\format-gdev-godot.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\format-gdev-godot.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\format-gdev-godot.log"
       ]
     },
     {
@@ -269,18 +269,18 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
         "-X",
         "utf8",
-        "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-pixel"
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-pixel"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": "Skill is valid!",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\format-gdev-pixel.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\format-gdev-pixel.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\format-gdev-pixel.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\format-gdev-pixel.log"
       ]
     },
     {
@@ -288,18 +288,18 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
         "-X",
         "utf8",
-        "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-task"
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-task"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": "Skill is valid!",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\format-gdev-task.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\format-gdev-task.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\format-gdev-task.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\format-gdev-task.log"
       ]
     },
     {
@@ -307,18 +307,18 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
         "-X",
         "utf8",
-        "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-ui"
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-ui"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": "Skill is valid!",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\format-gdev-ui.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\format-gdev-ui.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\format-gdev-ui.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\format-gdev-ui.log"
       ]
     },
     {
@@ -326,18 +326,18 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
         "-X",
         "utf8",
-        "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify"
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-verify"
       ],
       "exit_code": 0,
       "expected_failure": false,
       "marker": "Skill is valid!",
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\format-gdev-verify.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\format-gdev-verify.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\format-gdev-verify.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\format-gdev-verify.log"
       ]
     },
     {
@@ -345,18 +345,18 @@
       "requirement": "required",
       "status": "pass",
       "command": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\check_project.py",
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
         "check",
         "--project",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\projects\\reward"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\projects\\reward"
       ],
       "exit_code": 2,
       "expected_failure": false,
       "marker": null,
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\contract.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\contract.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\contract.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\contract.log"
       ],
       "reason": "已声明静态规则通过；版本核验归入单独的可选未运行项"
     },
@@ -366,9 +366,9 @@
       "status": "not-run",
       "reason": "未提供真实引擎版本，未验证契约版本",
       "command": [],
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\contract-engine-version.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\contract-engine-version.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\contract-engine-version.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\contract-engine-version.log"
       ]
     },
     {
@@ -377,9 +377,9 @@
       "status": "not-run",
       "reason": "static profile 未执行引擎",
       "command": [],
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\engine-suite.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\engine-suite.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\engine-suite.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\engine-suite.log"
       ]
     },
     {
@@ -388,9 +388,9 @@
       "status": "not-run",
       "reason": "static profile 未执行导出",
       "command": [],
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\export.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\export.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\export.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\export.log"
       ]
     },
     {
@@ -399,9 +399,9 @@
       "status": "not-run",
       "reason": "static profile 未执行渲染",
       "command": [],
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\render-capture.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\render-capture.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\render-capture.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\render-capture.log"
       ]
     },
     {
@@ -410,9 +410,9 @@
       "status": "pass",
       "reason": "来源工程及工具输入哈希保持一致",
       "command": [],
-      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\source-unchanged.log",
+      "log": "<PROJECT_ROOT>\\.work\\ci\\static-final\\source-unchanged.log",
       "evidence": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\static-final\\source-unchanged.log"
+        "<PROJECT_ROOT>\\.work\\ci\\static-final\\source-unchanged.log"
       ]
     }
   ],

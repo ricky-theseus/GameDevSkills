@@ -34,9 +34,9 @@
 实际命令（在工程根执行；临时目录路径见 audit-evidence/temp-location.txt）：
 
 ```powershell
-& 'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --version
+& '<TOOLS_ROOT>/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --version
 python -X utf8 -B .agents/skills/gdev-verify/scripts/check_project.py check --project . --engine-version 4.4.1.stable.mono.official.49a5bc7b6
-python -B .agents/skills/gdev-verify/scripts/inspect_project.py --project <当前工程绝对路径> --godot D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe --output <临时目录>/inspection
+python -B .agents/skills/gdev-verify/scripts/inspect_project.py --project <当前工程绝对路径> --godot <TOOLS_ROOT>/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe --output <临时目录>/inspection
 ```
 
 最后一条通过 Python subprocess 调用；包装器的实际引擎命令完整保存在 [report.json](audit-evidence/report.json)。追加探针在同一副本运行，完整命令及退出码见 [pixels-command.json](audit-evidence/pixels-command.json)，执行前仅重定向子进程用户数据和临时目录，未输出环境变量。

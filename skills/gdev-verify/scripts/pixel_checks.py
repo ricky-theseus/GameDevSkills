@@ -2,6 +2,8 @@
 
 import struct
 
+from palette_audit import tracked_colors
+
 
 MAX_PIXELS = 4 * 1024 * 1024
 SAMPLE_LIMIT = 8
@@ -51,6 +53,7 @@ def statistics(image, profile):
     """按单个 PNG 全部可见像素统计；RGB 位集固定 2 MiB，诊断最多取 8 个样本。"""
     allowed = {int(value[1:], 16) for value in profile["palette"]}
     seen = bytearray(1 << 21)
+    usage = {rgb: [0, 0] for rgb in tracked_colors(profile)}
     result = dict(profile=profile["name"], width=image["width"], height=image["height"],
                   rgb_encoding="file-encoded-rgb-no-color-management", budget_scope="single-png-visible-rgb-union",
                   visible_colors=0, visible_pixels=0, transparent_pixels=0, semi_transparent_pixels=0, opaque_pixels=0,
@@ -83,6 +86,9 @@ def statistics(image, profile):
                 continue
             result["visible_pixels"] += 1
             rgb = (r << 16) | (g << 8) | b
+            if rgb in usage:
+                usage[rgb][0] += 1
+                usage[rgb][1] += int(alpha < 255)
             position, mask = rgb >> 3, 1 << (rgb & 7)
             new_color = not seen[position] & mask
             if new_color:
@@ -94,6 +100,14 @@ def statistics(image, profile):
                     result["palette_violation_colors"] += 1
                     if len(result["palette_violation_samples"]) < SAMPLE_LIMIT:
                         result["palette_violation_samples"].append(dict(x=x, y=y, rgb=f"#{rgb:06X}"))
+    if "palette_audit" in profile or "approved_remaps" in profile:
+        result["tracked_color_usage"] = [dict(rgb=f"#{rgb:06X}", pixels=counts[0], semi_transparent_pixels=counts[1])
+                                         for rgb, counts in sorted(usage.items()) if counts[0]]
+    if "approved_remaps" in profile:
+        retired = [dict(rgb=item["from"].upper(), to=item["to"].upper(), pixels=usage[int(item["from"][1:], 16)][0])
+                   for item in profile["approved_remaps"] if usage[int(item["from"][1:], 16)][0]]
+        result["retired_color_pixels"] = sum(item["pixels"] for item in retired)
+        result["retired_color_samples"] = retired[:SAMPLE_LIMIT]
     return result
 
 
@@ -121,3 +135,11 @@ def check_pixels(image, profile, target, add, cover):
             add("error", rule, target, evidence)
         else:
             cover(rule, target, "checked", evidence)
+    if "approved_remaps" in profile:
+        evidence = (f"已批准退役色的可见像素 {result['retired_color_pixels']}；样本 {result['retired_color_samples']}；"
+                    "只验证旧色未回流，不证明逐像素替换正确、alpha/轮廓/帧时长未变")
+        if result["retired_color_pixels"]:
+            add("error", "pixel-retired-color", target, evidence)
+        else:
+            cover("pixel-retired-color", target, "checked", evidence)
+    return result

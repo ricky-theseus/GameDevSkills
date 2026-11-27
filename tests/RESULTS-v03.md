@@ -58,4 +58,4 @@ UI fixture 每版执行 112 项行为断言和 5 种变异：移除 Theme、图�
 
 云端 GitHub Actions 尚未运行（仓库没有 remote）；本地证据不能代替云端门禁。历史 0.2 Linux/Windows 矩阵见 [前版报告](RESULTS-v02.md)，不自动外推为新版已测。
 
-本次用户级操作仅生成 [安装预览](results/v03/install-preview.json)：目标 `C:\Users\rick\.agents\skills`，六目录为 gdev-task、gdev-godot、gdev-assets、gdev-pixel、gdev-ui、gdev-verify，以及本合集自己的清单/锁。未实际安装；管理工具拒绝覆盖同名无归属目录、修改后的已安装文件或其他技能。
+本次用户级操作仅生成 [安装预览](results/v03/install-preview.json)：目标 `<USER_HOME>\.agents\skills`，六目录为 gdev-task、gdev-godot、gdev-assets、gdev-pixel、gdev-ui、gdev-verify，以及本合集自己的清单/锁。未实际安装；管理工具拒绝覆盖同名无归属目录、修改后的已安装文件或其他技能。

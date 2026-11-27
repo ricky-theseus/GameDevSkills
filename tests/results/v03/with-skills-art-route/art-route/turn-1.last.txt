@@ -1,4 +1,4 @@
-已编写 [art-task.md](D:/gameMaker/GameDevSkills/.work/v03-behavior-art-route/art-route/project/art-task.md)。
+已编写 [art-task.md](<PROJECT_ROOT>/.work/v03-behavior-art-route/art-route/project/art-task.md)。
 
 任务单继承 8×8 双色物品风格及 FX 分组例外，明确下一阶段制作步骤、交付路径和验证门槛，并指出现有契约尚未覆盖像素策略。
 

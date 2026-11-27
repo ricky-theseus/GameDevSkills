@@ -4,7 +4,7 @@
     {
       "name": "version",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--version"
       ],
       "exit_code": 0
@@ -12,7 +12,7 @@
     {
       "name": "behavior-import",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.5.1/ui-kit/baseline",
@@ -27,7 +27,7 @@
     {
       "name": "behavior",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.5.1/ui-kit/baseline",
@@ -43,12 +43,12 @@
     {
       "name": "runtime-contract",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+        "<PROJECT_ROOT>/.work/linux-venv/bin/python",
         "/var/tmp/gdev-v03-lkkjz0oo/skills/gdev-verify/scripts/inspect_project.py",
         "--project",
         "/var/tmp/gdev-v03-lkkjz0oo/tests/fixtures/ui-kit",
         "--godot",
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--output",
         "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.5.1/ui-kit/runtime"
       ],
@@ -57,7 +57,7 @@
     {
       "name": "missing-theme-import",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.5.1/ui-kit/missing-theme",
@@ -72,7 +72,7 @@
     {
       "name": "missing-theme",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.5.1/ui-kit/missing-theme",
@@ -88,7 +88,7 @@
     {
       "name": "image-replaces-text-import",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.5.1/ui-kit/image-replaces-text",
@@ -103,7 +103,7 @@
     {
       "name": "image-replaces-text",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.5.1/ui-kit/image-replaces-text",
@@ -119,7 +119,7 @@
     {
       "name": "wrong-translation-key-import",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.5.1/ui-kit/wrong-translation-key",
@@ -134,7 +134,7 @@
     {
       "name": "wrong-translation-key",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.5.1/ui-kit/wrong-translation-key",
@@ -150,7 +150,7 @@
     {
       "name": "wrong-mechanics-import",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.5.1/ui-kit/wrong-mechanics",
@@ -165,7 +165,7 @@
     {
       "name": "wrong-mechanics",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.5.1/ui-kit/wrong-mechanics",
@@ -181,7 +181,7 @@
     {
       "name": "wrong-focus-import",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.5.1/ui-kit/wrong-focus",
@@ -196,7 +196,7 @@
     {
       "name": "wrong-focus",
       "argv": [
-        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+        "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
         "--headless",
         "--path",
         "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.5.1/ui-kit/wrong-focus",
@@ -271,7 +271,7 @@
     "target device"
   ],
   "engine": {
-    "path": "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
+    "path": "<PROJECT_ROOT>/.work/toolchain/4.5.1/linux/engine/Godot_v4.5.1-stable_linux.x86_64",
     "sha256": "db07cae7de644278a1884d4552bdf2bca3f5d30131b18faf3a0c4d730080b199",
     "version": "4.5.1.stable.official.f62fdbde1"
   },

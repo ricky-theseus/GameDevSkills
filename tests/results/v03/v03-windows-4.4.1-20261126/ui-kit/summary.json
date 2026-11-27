@@ -4,7 +4,7 @@
     {
       "name": "version",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--version"
       ],
       "exit_code": 0
@@ -12,217 +12,217 @@
     {
       "name": "behavior-import",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\baseline",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\baseline",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\behavior-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\behavior-import.engine.log"
       ],
       "exit_code": 0
     },
     {
       "name": "behavior",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\baseline",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\baseline",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\behavior.engine.log",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\behavior.engine.log",
         "--script",
         "res://validate.gd",
         "--",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\behavior.json"
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\behavior.json"
       ],
       "exit_code": 0
     },
     {
       "name": "runtime-contract",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\inspect_project.py",
+        "<PROJECT_ROOT>\\.work\\ci-venv\\Scripts\\python.exe",
+        "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\inspect_project.py",
         "--project",
-        "D:\\gameMaker\\GameDevSkills\\tests\\fixtures\\ui-kit",
+        "<PROJECT_ROOT>\\tests\\fixtures\\ui-kit",
         "--godot",
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--output",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\runtime"
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\runtime"
       ],
       "exit_code": 0
     },
     {
       "name": "missing-theme-import",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\missing-theme",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\missing-theme",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\missing-theme-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\missing-theme-import.engine.log"
       ],
       "exit_code": 0
     },
     {
       "name": "missing-theme",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\missing-theme",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\missing-theme",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\missing-theme.engine.log",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\missing-theme.engine.log",
         "--script",
         "res://validate.gd",
         "--",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\missing-theme.json"
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\missing-theme.json"
       ],
       "exit_code": 1
     },
     {
       "name": "image-replaces-text-import",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\image-replaces-text",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\image-replaces-text",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\image-replaces-text-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\image-replaces-text-import.engine.log"
       ],
       "exit_code": 0
     },
     {
       "name": "image-replaces-text",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\image-replaces-text",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\image-replaces-text",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\image-replaces-text.engine.log",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\image-replaces-text.engine.log",
         "--script",
         "res://validate.gd",
         "--",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\image-replaces-text.json"
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\image-replaces-text.json"
       ],
       "exit_code": 1
     },
     {
       "name": "wrong-translation-key-import",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-translation-key",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-translation-key",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-translation-key-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-translation-key-import.engine.log"
       ],
       "exit_code": 0
     },
     {
       "name": "wrong-translation-key",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-translation-key",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-translation-key",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-translation-key.engine.log",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-translation-key.engine.log",
         "--script",
         "res://validate.gd",
         "--",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-translation-key.json"
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-translation-key.json"
       ],
       "exit_code": 1
     },
     {
       "name": "wrong-mechanics-import",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-mechanics",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-mechanics",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-mechanics-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-mechanics-import.engine.log"
       ],
       "exit_code": 0
     },
     {
       "name": "wrong-mechanics",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-mechanics",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-mechanics",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-mechanics.engine.log",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-mechanics.engine.log",
         "--script",
         "res://validate.gd",
         "--",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-mechanics.json"
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-mechanics.json"
       ],
       "exit_code": 1
     },
     {
       "name": "wrong-focus-import",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-focus",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-focus",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-focus-import.engine.log"
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-focus-import.engine.log"
       ],
       "exit_code": 0
     },
     {
       "name": "wrong-focus",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-focus",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-focus",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-focus.engine.log",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-focus.engine.log",
         "--script",
         "res://validate.gd",
         "--",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-focus.json"
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\wrong-focus.json"
       ],
       "exit_code": 1
     },
     {
       "name": "capture-en",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\baseline",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\baseline",
         "--position",
         "-10000,-10000",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\capture-en.engine.log",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\capture-en.engine.log",
         "--script",
         "res://capture.gd",
         "--",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\en.png",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\en.png",
         "en"
       ],
       "exit_code": 0
@@ -230,17 +230,17 @@
     {
       "name": "capture-de",
       "argv": [
-        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\baseline",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\baseline",
         "--position",
         "-10000,-10000",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\capture-de.engine.log",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\capture-de.engine.log",
         "--script",
         "res://capture.gd",
         "--",
-        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\de.png",
+        "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\de.png",
         "de"
       ],
       "exit_code": 0
@@ -301,11 +301,11 @@
   },
   "captures": [
     {
-      "path": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\en.png",
+      "path": "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\en.png",
       "sha256": "fc5fddae8b48daf121a13e02b166f533a51ecf2f668ea68fa61522f3b3721c90"
     },
     {
-      "path": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\de.png",
+      "path": "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit\\de.png",
       "sha256": "de8336209a615443da19c8b011567c8ec527f804fd881bbf91dac0869c818fd0"
     }
   ],
@@ -316,7 +316,7 @@
     "target device"
   ],
   "engine": {
-    "path": "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+    "path": "<PROJECT_ROOT>\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
     "sha256": "239e9d89c02c8e20f3a599da4b3efab2760b240daa889dd754e2fc2bcd8d0c7d",
     "version": "4.4.1.stable.official.49a5bc7b6"
   },

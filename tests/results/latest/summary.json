@@ -1,11 +1,11 @@
 {
-  "work": "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7",
+  "work": "<PROJECT_ROOT>\\.work\\validation-02lytyz7",
   "results": [
     {
       "name": "unit",
       "status": "pass",
       "command": [
-        "D:\\tools\\anaconda\\python.exe",
+        "<LOCAL_PATH_863cae8bd76c>",
         "-X",
         "utf8",
         "-m",
@@ -23,11 +23,11 @@
       "name": "format-gdev-assets",
       "status": "pass",
       "command": [
-        "D:\\tools\\anaconda\\python.exe",
+        "<LOCAL_PATH_863cae8bd76c>",
         "-X",
         "utf8",
-        "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-assets"
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-assets"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -37,11 +37,11 @@
       "name": "format-gdev-godot",
       "status": "pass",
       "command": [
-        "D:\\tools\\anaconda\\python.exe",
+        "<LOCAL_PATH_863cae8bd76c>",
         "-X",
         "utf8",
-        "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-godot"
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-godot"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -51,11 +51,11 @@
       "name": "format-gdev-pixel",
       "status": "pass",
       "command": [
-        "D:\\tools\\anaconda\\python.exe",
+        "<LOCAL_PATH_863cae8bd76c>",
         "-X",
         "utf8",
-        "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-pixel"
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-pixel"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -65,11 +65,11 @@
       "name": "format-gdev-task",
       "status": "pass",
       "command": [
-        "D:\\tools\\anaconda\\python.exe",
+        "<LOCAL_PATH_863cae8bd76c>",
         "-X",
         "utf8",
-        "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-task"
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-task"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -79,11 +79,11 @@
       "name": "format-gdev-ui",
       "status": "pass",
       "command": [
-        "D:\\tools\\anaconda\\python.exe",
+        "<LOCAL_PATH_863cae8bd76c>",
         "-X",
         "utf8",
-        "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-ui"
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-ui"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -93,11 +93,11 @@
       "name": "format-gdev-verify",
       "status": "pass",
       "command": [
-        "D:\\tools\\anaconda\\python.exe",
+        "<LOCAL_PATH_863cae8bd76c>",
         "-X",
         "utf8",
-        "C:\\Users\\rick\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify"
+        "<USER_HOME>\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py",
+        "<PROJECT_ROOT>\\skills\\gdev-verify"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -107,11 +107,11 @@
       "name": "contract",
       "status": "pass",
       "command": [
-        "D:\\tools\\anaconda\\python.exe",
-        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\check_project.py",
+        "<LOCAL_PATH_863cae8bd76c>",
+        "<PROJECT_ROOT>\\skills\\gdev-verify\\scripts\\check_project.py",
         "check",
         "--project",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\project"
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\project"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -121,7 +121,7 @@
       "name": "engine-version",
       "status": "pass",
       "command": [
-        "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+        "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
         "--version"
       ],
       "exit_code": 0,
@@ -132,15 +132,15 @@
       "name": "engine-import",
       "status": "pass",
       "command": [
-        "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+        "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\project",
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\project",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\engine-import.engine.log"
+        "<PROJECT_ROOT>\\tests\\results\\latest\\engine-import.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -150,14 +150,14 @@
       "name": "engine-runtime",
       "status": "pass",
       "command": [
-        "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+        "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\project",
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\project",
         "--script",
         "res://validate.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\engine-runtime.engine.log"
+        "<PROJECT_ROOT>\\tests\\results\\latest\\engine-runtime.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -167,14 +167,14 @@
       "name": "asset-import",
       "status": "pass",
       "command": [
-        "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+        "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\project",
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\project",
         "--script",
         "res://check_asset.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\asset-import.engine.log"
+        "<PROJECT_ROOT>\\tests\\results\\latest\\asset-import.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -184,15 +184,15 @@
       "name": "with-skills-import",
       "status": "pass",
       "command": [
-        "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+        "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\with-skills",
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\with-skills",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\with-skills-import.engine.log"
+        "<PROJECT_ROOT>\\tests\\results\\latest\\with-skills-import.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -202,14 +202,14 @@
       "name": "with-skills-runtime",
       "status": "pass",
       "command": [
-        "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+        "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\with-skills",
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\with-skills",
         "--script",
         "res://tests/smoke.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\with-skills-runtime.engine.log"
+        "<PROJECT_ROOT>\\tests\\results\\latest\\with-skills-runtime.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -219,14 +219,14 @@
       "name": "coexist-runtime",
       "status": "pass",
       "command": [
-        "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+        "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\with-skills",
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\with-skills",
         "--script",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\with-skills\\evidence\\coexist_smoke.gd",
+        "<PROJECT_ROOT>\\tests\\results\\with-skills\\evidence\\coexist_smoke.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\coexist-runtime.engine.log"
+        "<PROJECT_ROOT>\\tests\\results\\latest\\coexist-runtime.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -236,15 +236,15 @@
       "name": "repair-import",
       "status": "pass",
       "command": [
-        "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+        "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\repair",
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\repair",
         "--editor",
         "--import",
         "--quit",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\repair-import.engine.log"
+        "<PROJECT_ROOT>\\tests\\results\\latest\\repair-import.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -254,14 +254,14 @@
       "name": "repair-runtime",
       "status": "pass",
       "command": [
-        "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+        "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\repair",
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\repair",
         "--script",
         "res://validate.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\repair-runtime.engine.log"
+        "<PROJECT_ROOT>\\tests\\results\\latest\\repair-runtime.engine.log"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -271,17 +271,17 @@
       "name": "render-capture",
       "status": "pass",
       "command": [
-        "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+        "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\project",
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\project",
         "--position",
         "-10000,-10000",
         "--script",
         "res://capture.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\render-capture.engine.log",
+        "<PROJECT_ROOT>\\tests\\results\\latest\\render-capture.engine.log",
         "--",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\render.png"
+        "<PROJECT_ROOT>\\tests\\results\\latest\\render.png"
       ],
       "exit_code": 0,
       "expected_failure": false,
@@ -291,15 +291,15 @@
       "name": "windows-export",
       "status": "blocked",
       "command": [
-        "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+        "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\project",
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\project",
         "--export-debug",
         "Windows Test",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\export\\reward.exe",
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\export\\reward.exe",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\windows-export.engine.log"
+        "<PROJECT_ROOT>\\tests\\results\\latest\\windows-export.engine.log"
       ],
       "exit_code": 1,
       "expected_failure": false,
@@ -315,14 +315,14 @@
       "name": "mutant-shared-state",
       "status": "pass",
       "command": [
-        "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+        "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
         "--headless",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\project",
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\project",
         "--script",
         "res://validate.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\mutant-shared-state.engine.log"
+        "<PROJECT_ROOT>\\tests\\results\\latest\\mutant-shared-state.engine.log"
       ],
       "exit_code": 1,
       "expected_failure": true,
@@ -332,17 +332,17 @@
       "name": "with-skills-capture",
       "status": "pass",
       "command": [
-        "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+        "<TOOLS_ROOT>\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
         "--path",
-        "D:\\gameMaker\\GameDevSkills\\.work\\validation-02lytyz7\\with-skills",
+        "<PROJECT_ROOT>\\.work\\validation-02lytyz7\\with-skills",
         "--position",
         "-10000,-10000",
         "--script",
         "res://capture.gd",
         "--log-file",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\with-skills-capture.engine.log",
+        "<PROJECT_ROOT>\\tests\\results\\latest\\with-skills-capture.engine.log",
         "--",
-        "D:\\gameMaker\\GameDevSkills\\tests\\results\\latest\\with-skills-zh.png",
+        "<PROJECT_ROOT>\\tests\\results\\latest\\with-skills-zh.png",
         "zh"
       ],
       "exit_code": 0,

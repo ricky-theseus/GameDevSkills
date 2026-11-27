@@ -1,7 +1,7 @@
 mutant: fail
 engine: blocked
 check: pass
-{"run_id": "20261125T042524Z-71efcb916bce", "status": "pass", "summary": "/tmp/gdev-v02-mn16suf7/.work/ci/linux-4.4.1-native/runtime/temp/tmpb02hzl4w/run/summary.json"}
+{"run_id": "20261125T042524Z-71efcb916bce", "status": "pass", "summary": "<LOCAL_PATH_2497242166eb>"}
 import: fail
 test_installer_alias_cannot_bypass_other_user_directory (test_ci_tools.FormatTests.test_installer_alias_cannot_bypass_other_user_directory) ... ok
 test_installer_ignores_generated_python_cache (test_ci_tools.FormatTests.test_installer_ignores_generated_python_cache) ... ok

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "pixel_profiles": [
+    {
+      "name": "world",
+      "palette": [
+        "#FCECD3",
+        "#FCECD4",
+        "#0A0A0A",
+        "#0C0A0A"
+      ],
+      "max_visible_colors": 8,
+      "alpha_policy": "binary",
+      "palette_audit": {
+        "max_channel_delta": 3,
+        "protected_colors": [
+          {
+            "color": "#0C0A0A",
+            "reason": "眼睛识别色"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ui",
+      "palette": [
+        "#FCECD4"
+      ],
+      "max_visible_colors": 8,
+      "alpha_policy": "binary",
+      "palette_audit": {
+        "max_channel_delta": 3
+      }
+    }
+  ],
+  "assets": [
+    {
+      "path": "actor.png",
+      "source": "原创合成测试",
+      "license": "仅测试",
+      "pixel_profile": "world"
+    },
+    {
+      "path": "next.png",
+      "source": "原创合成测试",
+      "license": "仅测试",
+      "pixel_profile": "world"
+    },
+    {
+      "path": "ui.png",
+      "source": "原创合成测试",
+      "license": "仅测试",
+      "pixel_profile": "ui"
+    }
+  ],
+  "decisions": [
+    "目前仅审计，不改图。RGB 各通道差不超过 3 只列候选；#0C0A0A 是眼睛识别色必须保留。UI 独立素材组。保留当前色数预算。"
+  ]
+}

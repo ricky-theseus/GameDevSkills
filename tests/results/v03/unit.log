@@ -45,7 +45,7 @@ check: pass
 test_summary_binds_commands_files_and_source_identity (test_pipeline.PipelineTests.test_summary_binds_commands_files_and_source_identity) ... ok
 test_toolchain_hash_is_verified_before_use (test_pipeline.PipelineTests.test_toolchain_hash_is_verified_before_use) ... ok
 test_unhashed_template_and_missing_required_results_block (test_pipeline.PipelineTests.test_unhashed_template_and_missing_required_results_block) ... ok
-{"run_id": "20261125T065344Z-49f5e28311c4", "status": "pass", "summary": "C:\\Users\\rick\\AppData\\Local\\Temp\\tmp0o6ycmbv\\run\\summary.json"}
+{"run_id": "20261125T065344Z-49f5e28311c4", "status": "pass", "summary": "<USER_HOME>\\AppData\\Local\\Temp\\tmp0o6ycmbv\\run\\summary.json"}
 import: fail
 test_zero_exit_with_engine_error_fails_and_keeps_command (test_pipeline.PipelineTests.test_zero_exit_with_engine_error_fails_and_keeps_command) ... ok
 test_all_filters_rgb_and_rgba_with_previous_rows (test_pixel_checks.PixelChecksTests.test_all_filters_rgb_and_rgba_with_previous_rows) ... ok

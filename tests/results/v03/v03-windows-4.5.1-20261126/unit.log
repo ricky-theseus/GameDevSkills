@@ -1,7 +1,7 @@
 mutant: fail
 engine: blocked
 check: pass
-{"run_id": "20261126T014858Z-23337a46ee2d", "status": "pass", "summary": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.5.1-20261126\\runtime\\temp\\tmpih2mpi1g\\run\\summary.json"}
+{"run_id": "20261126T014858Z-23337a46ee2d", "status": "pass", "summary": "<PROJECT_ROOT>\\.work\\ci\\v03-windows-4.5.1-20261126\\runtime\\temp\\tmpih2mpi1g\\run\\summary.json"}
 import: fail
 test_installer_alias_cannot_bypass_other_user_directory (test_ci_tools.FormatTests.test_installer_alias_cannot_bypass_other_user_directory) ... ok
 test_installer_ignores_generated_python_cache (test_ci_tools.FormatTests.test_installer_ignores_generated_python_cache) ... ok
@@ -104,7 +104,7 @@ test_ui_behaviors_and_mutants (test_ui_fixture.UiFixtureTests.test_ui_behaviors_
 FAIL: test_preview_install_update_uninstall_keeps_others (test_tools.InstallTests.test_preview_install_update_uninstall_keeps_others)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "D:\gameMaker\GameDevSkills\tests\test_tools.py", line 150, in test_preview_install_update_uninstall_keeps_others
+  File "<PROJECT_ROOT>\tests\test_tools.py", line 150, in test_preview_install_update_uninstall_keeps_others
     self.assertEqual(self.manage("install")[0], 0)
 AssertionError: 1 != 0
 

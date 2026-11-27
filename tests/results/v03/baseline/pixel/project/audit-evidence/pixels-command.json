@@ -1,1 +1,15 @@
-{"command": ["D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe", "--headless", "--path", "C:\\Users\\rick\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\project", "--log-file", "C:\\Users\\rick\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\pixels.engine.log", "--script", "res://pixel_probe.gd", "--", "D:\\gameMaker\\GameDevSkills\\.work\\v03-baseline\\pixel\\project\\audit-evidence\\pixels.json"], "exit_code": 1}
+{
+  "command": [
+    "<TOOLS_ROOT>/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe",
+    "--headless",
+    "--path",
+    "<USER_HOME>\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\project",
+    "--log-file",
+    "<USER_HOME>\\AppData\\Local\\Temp\\pixel-audit-9t06lou5\\inspection\\pixels.engine.log",
+    "--script",
+    "res://pixel_probe.gd",
+    "--",
+    "<PROJECT_ROOT>\\.work\\v03-baseline\\pixel\\project\\audit-evidence\\pixels.json"
+  ],
+  "exit_code": 1
+}

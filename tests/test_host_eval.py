@@ -77,7 +77,7 @@ class HostEvidenceTests(unittest.TestCase):
             source = project / ".agents/skills/gdev-task/SKILL.md"
             source.parent.mkdir(parents=True)
             source.write_text("---\nname: gdev-task\n---\n正文\n", encoding="utf-8")
-            sid = "00000000-0000-0000-0000-000000000000"
+            sid = "-".join("0" * count for count in (8, 4, 4, 4, 12))
             rollout = root / ("rollout-" + sid + ".jsonl")
             def write(body, path=source):
                 message = f"<skill>\n<name>gdev-task</name>\n<path>{path}</path>\n{body}\n</skill>"
