@@ -1,0 +1,59 @@
+Godot Engine v4.4.1.stable.mono.official.49a5bc7b6 - https://godotengine.org
+
+PASS: two instances use the same Resource
+PASS: configuration identity is retained
+PASS: new instances start independently unclaimed
+PASS: menu opens with first usable button focused
+PASS: English claim translation rendered as state
+PASS: static label keeps translation key
+PASS: English title resolves
+FAIL: original icon uses a 16 by 16 native cell
+PASS: language switch preserves focused reward: en
+PASS: menu container fits base viewport height: en
+PASS: reward columns fit base viewport width: en
+PASS: claim text minimum width fits allocated button: en
+PASS: language switch preserves focused reward: zh
+PASS: menu container fits base viewport height: zh
+PASS: reward columns fit base viewport width: zh
+PASS: claim text minimum width fits allocated button: zh
+PASS: Chinese claim text follows translation resource
+PASS: dynamic value changes to Chinese
+PASS: Tab moves to second reward
+PASS: Tab moves to language toggle
+PASS: Enter activates language toggle
+PASS: activating language toggle retains focus
+PASS: Shift-Tab traverses backwards
+PASS: arrow key follows explicit focus route
+PASS: mouse claims only clicked instance
+PASS: parent receives reward amount once
+PASS: signal carries configured id and amount
+PASS: claimed button becomes disabled
+PASS: focus leaves disabled button
+PASS: repeat claim and duplicate UI event are idempotent
+PASS: claim does not mutate shared configuration
+PASS: claimed text updates after language switch
+PASS: other instance retains available state in Chinese
+PASS: total updates after language switch
+PASS: keyboard claims remaining instance
+PASS: two separate claims emit exactly two events
+PASS: language remains reachable when rewards are exhausted
+PASS: focus ring excludes both disabled rewards
+PASS: menu is freed after exit
+PASS: reopen focuses usable entry: 0
+PASS: new session resets node state: 0
+PASS: reopened menu has no duplicate subscription: 0
+PASS: reopen focuses usable entry: 1
+PASS: new session resets node state: 1
+PASS: reopened menu has no duplicate subscription: 1
+PASS: reopen focuses usable entry: 2
+PASS: new session resets node state: 2
+PASS: reopened menu has no duplicate subscription: 2
+PASS: detached instance cannot claim: 0
+PASS: detached instance cannot claim: 1
+PASS: detached instance cannot claim: 2
+PASS: second host works after repeated tree reentry
+PASS: tree reentry preserves a single local button connection
+PASS: missing configuration fails closed
+PASS: host cleanup releases reusable reward
+PASS: configuration remains unchanged after all sessions
+RESULT: 56 checks; 1 failures

@@ -1,0 +1,10 @@
+Godot Engine v4.4.1.stable.mono.official.49a5bc7b6 - https://godotengine.org
+
+WARNING: Loaded resource as image file, this will not work on export: 'res://art/clean.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2547)
+WARNING: Loaded resource as image file, this will not work on export: 'res://art/hidden_rgb.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2547)
+WARNING: Loaded resource as image file, this will not work on export: 'res://art/stray_color.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2547)
+WARNING: Loaded resource as image file, this will not work on export: 'res://art/soft_edge.png'. Instead, import the image file as an Image resource and load it normally as a resource.
+   at: load_from_file (core/io/image.cpp:2547)

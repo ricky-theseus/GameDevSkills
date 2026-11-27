@@ -1,0 +1,8 @@
+{
+  "allow": [
+    "reward.gd",
+    "reward_data.gd",
+    "project.godot"
+  ],
+  "reason": "Per-instance reward state and explicitly declared texture filter setting only"
+}

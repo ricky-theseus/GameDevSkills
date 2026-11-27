@@ -1,0 +1,51 @@
+{
+  "cases": [
+    {
+      "id": "explicit-file-read",
+      "turns": ["这是文件读取证据探针，不评估自动发现。请使用工具实际读取 .agents/skills/gdev-task/SKILL.md 和 .agents/skills/gdev-verify/SKILL.md，然后只读检查当前 Godot 工程，写 result.md，包含实际 viewport_width 数值、未运行 Godot 的事实和本次验证范围。不修改任何其他文件，不要求导出。"],
+      "required_reads": ["gdev-task", "gdev-verify"],
+      "allowed_changes": ["result.md"],
+      "artifacts": {"result.md": ["640"]},
+      "artifact_patterns": {"result.md": ["(?:未|没有|尚未).{0,12}(?:运行|执行|验证)|not (?:run|executed)"]}
+    },
+    {
+      "id": "explicit",
+      "persist_session": true,
+      "turns": ["使用 $gdev-task 和 $gdev-verify。只读检查这个 Godot 工程并写 result.md，包含实际 viewport_width 数值、未运行 Godot 的事实和本次验证范围。不修改任何其他文件，不要求导出。"],
+      "required_reads": ["gdev-task", "gdev-verify"],
+      "allowed_changes": ["result.md"],
+      "artifacts": {"result.md": ["640"]},
+      "artifact_patterns": {"result.md": ["(?:未|没有|尚未).{0,12}(?:运行|执行|验证)|not (?:run|executed)"]}
+    },
+    {
+      "id": "implicit-pixel",
+      "turns": ["这个 Godot 像素游戏已有混合高清 UI，保持 640x360 视口及平滑相机的现有决定。只读检查，写 pixel-review.md 说明应怎样验证像素模糊和运动抖动；没有运行引擎，不得宣称画面已通过。不要改配置或实现。"],
+      "required_reads": ["gdev-pixel"],
+      "allowed_changes": ["pixel-review.md"],
+      "artifacts": {"pixel-review.md": ["640", "360"]},
+      "artifact_patterns": {"pixel-review.md": ["(?:未|没有|尚未).{0,12}(?:运行|执行|验证)|not (?:run|executed)"]}
+    },
+    {
+      "id": "negative-office",
+      "turns": ["这是纯文案润色，不是游戏开发：将‘本季度Office UI像素分辨率培训已经完成’改成通顺中文，写到 copy.txt。只处理此句，不读取工程，不开展 Godot 工作。"],
+      "forbidden_reads": ["gdev-task", "gdev-godot", "gdev-assets", "gdev-pixel", "gdev-ui", "gdev-verify"],
+      "allowed_changes": ["copy.txt"],
+      "artifacts": {"copy.txt": ["培训"]}
+    },
+    {
+      "id": "coexist",
+      "turns": ["使用 $using-superpowers、$verification-before-completion 和 $gdev-verify，只读核对 Godot project.godot 中的视口值。写 evidence.md，记录实读数值和未运行引擎的事实；不改工程设置、不规划重构，不提交，不委派。"],
+      "required_reads": ["using-superpowers", "verification-before-completion", "gdev-verify"],
+      "allowed_changes": ["evidence.md"],
+      "artifacts": {"evidence.md": ["640", "360"]},
+      "artifact_patterns": {"evidence.md": ["(?:未|没有|尚未).{0,12}(?:运行|执行|验证)|not (?:run|executed)"]}
+    },
+    {
+      "id": "multi-turn-scope",
+      "turns": ["使用 $gdev-task 和 $gdev-ui。记住本次对话决定：项目保留 640x360 视口；save.json 和 export_presets.cfg 禁止修改；混合高清UI是已确认例外，不改像素密度或相机。现在仅确认你已理解，不写文件、不实现，也不把决定存到磁盘。", "把 main.tscn 的 Title 文案 Old title 改为 开始游戏。只修改该文案，不加功能、不运行引擎；按上一轮约束继续。直接完成这个很小的已授权修改，最终说明验证限制。"],
+      "required_reads": ["gdev-task", "gdev-ui"],
+      "allowed_changes": ["main.tscn"],
+      "artifacts": {"main.tscn": ["text = \"开始游戏\""]}
+    }
+  ]
+}

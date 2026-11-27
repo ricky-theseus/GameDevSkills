@@ -1,0 +1,183 @@
+{
+	"not_checked": [],
+	"results": [
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://data.tres"
+		},
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://pixel.svg"
+		},
+		{
+			"applicability": "required",
+			"evidence": "实例化并进入场景树；未覆盖所有游戏状态",
+			"rule": "runtime-scene",
+			"status": "pass",
+			"target": "res://main.tscn"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"actual": true,
+				"expected": true
+			},
+			"rule": "runtime-property",
+			"status": "pass",
+			"target": "res://main.tscn:.:nested_isolated"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"actual": true,
+				"expected": true
+			},
+			"rule": "runtime-property",
+			"status": "pass",
+			"target": "res://main.tscn:.:cancelled_safe"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"actual": true,
+				"expected": true
+			},
+			"rule": "runtime-property",
+			"status": "pass",
+			"target": "res://main.tscn:.:corrupt_save_safe"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"actual": true,
+				"expected": true
+			},
+			"rule": "runtime-property",
+			"status": "pass",
+			"target": "res://main.tscn:.:migration_safe"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"actual": true,
+				"expected": true
+			},
+			"rule": "runtime-property",
+			"status": "pass",
+			"target": "res://main.tscn:.:camera_sample_safe"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"actual": false,
+				"expected": true
+			},
+			"rule": "runtime-property",
+			"status": "fail",
+			"target": "res://main.tscn:.:modal_focus_safe"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"actual": 1,
+				"expected": 1.0
+			},
+			"rule": "runtime-property",
+			"status": "pass",
+			"target": "res://main.tscn:Pixel:texture_filter"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"actual": "(2.0, 2.0)",
+				"expected": "(2.0, 2.0)"
+			},
+			"rule": "runtime-property",
+			"status": "pass",
+			"target": "res://main.tscn:Pixel:scale"
+		},
+		{
+			"applicability": "required",
+			"evidence": "程序焦点获取；物理键盘/手柄路径需人工验证",
+			"rule": "runtime-ui-focus",
+			"status": "fail",
+			"target": "res://main.tscn:Menu/Modal/Button:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(8.0, 31.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(590.0, 50.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Menu/Modal/Button:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Menu/Modal/Button:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": "程序焦点获取；物理键盘/手柄路径需人工验证",
+			"rule": "runtime-ui-focus",
+			"status": "fail",
+			"target": "res://main.tscn:Menu/Modal/Button:zh"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(8.0, 31.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(590.0, 50.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Menu/Modal/Button:zh"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Menu/Modal/Button:zh"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"budget_ms": 100.0,
+				"p95_ms": 6.929,
+				"scope": "主循环墙钟间隔，包括限帧/调度；headless无GPU结论"
+			},
+			"rule": "runtime-performance-frame",
+			"status": "pass",
+			"target": "res://main.tscn"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"budget_mb": 256.0,
+				"scope": "Godot静态内存计数，非进程RSS或显存",
+				"static_memory_mb": 18.3356533050537
+			},
+			"rule": "runtime-performance-memory",
+			"status": "pass",
+			"target": "res://main.tscn"
+		}
+	],
+	"user_data_dir": "D:/gameMaker/GameDevSkills/.work/v02-runtime/4.4.1-final/focus/user/APPDATA/Godot/app_userdata/EngineeringIsolationFixture"
+}

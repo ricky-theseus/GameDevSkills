@@ -1,0 +1,249 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_ascent (modules/text_server_adv/text_server_adv.cpp:2697)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: 0.0
+   at: _font_get_descent (modules/text_server_adv/text_server_adv.cpp:2731)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: false
+   at: _font_is_script_supported (modules/text_server_adv/text_server_adv.cpp:4044)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: false
+   at: _font_is_script_supported (modules/text_server_adv/text_server_adv.cpp:4044)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: false
+   at: _font_is_script_supported (modules/text_server_adv/text_server_adv.cpp:4044)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: false
+   at: _font_is_script_supported (modules/text_server_adv/text_server_adv.cpp:4044)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: false
+   at: _font_is_script_supported (modules/text_server_adv/text_server_adv.cpp:4044)
+ERROR: FreeType: Error loading font: ''.
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1440)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: false
+   at: _font_is_script_supported (modules/text_server_adv/text_server_adv.cpp:4044)
+ERROR: Parameter "mem" is null.
+   at: alloc_static (core/os/memory.cpp:108)
+ERROR: Parameter "mem_new" is null.
+   at: resize (./core/templates/cowdata.h:369)
+
+================================================================
+CrashHandlerException: Program crashed with signal 11
+Engine version: Godot Engine v4.4.1.stable.official (49a5bc7b616bd04689a2c89e89bda41f50241464)
+Dumping the backtrace. Please include this when reporting the bug to the project developer.
+[1] error(22): read
+[2] error(-1): failed to read executable information
+[3] error(-1): failed to read executable information
+[4] error(-1): failed to read executable information
+[5] error(-1): failed to read executable information
+[6] error(-1): failed to read executable information
+[7] error(-1): failed to read executable information
+[8] error(-1): failed to read executable information
+[9] error(-1): failed to read executable information
+[10] error(-1): failed to read executable information
+[11] error(-1): failed to read executable information
+[12] error(-1): failed to read executable information
+[13] error(-1): failed to read executable information
+[14] error(-1): failed to read executable information
+[15] error(-1): failed to read executable information
+[16] error(-1): failed to read executable information
+[17] error(-1): failed to read executable information
+[18] error(-1): failed to read executable information
+[19] error(-1): failed to read executable information
+[20] error(-1): failed to read executable information
+[21] error(-1): failed to read executable information
+[22] error(-1): failed to read executable information
+[23] error(-1): failed to read executable information
+[24] error(-1): failed to read executable information
+[25] error(-1): failed to read executable information
+[26] error(-1): failed to read executable information
+[27] error(-1): failed to read executable information
+[28] error(-1): failed to read executable information
+[29] error(-1): failed to read executable information
+[30] error(-1): failed to read executable information
+[31] error(-1): failed to read executable information
+[32] error(-1): failed to read executable information
+[33] error(-1): failed to read executable information
+[34] error(-1): failed to read executable information
+[35] error(-1): failed to read executable information
+[36] error(-1): failed to read executable information
+-- END OF BACKTRACE --
+================================================================

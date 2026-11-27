@@ -1,0 +1,31 @@
+[
+  {
+    "argv": [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\v03-independent-coexist\\project",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\v03-independent-coexist\\import.engine.log",
+      "--editor",
+      "--import",
+      "--quit"
+    ],
+    "exit_code": 0,
+    "no_engine_errors": true
+  },
+  {
+    "argv": [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\v03-independent-coexist\\project",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\v03-independent-coexist\\probe.engine.log",
+      "--script",
+      "res://independent_probe.gd"
+    ],
+    "exit_code": 0,
+    "no_engine_errors": true
+  }
+]

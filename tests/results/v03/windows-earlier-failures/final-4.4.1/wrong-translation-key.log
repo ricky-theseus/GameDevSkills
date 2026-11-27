@@ -1,0 +1,5 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+UI_FAIL: translation:en:Panel/Columns/Body/Details/Mechanics actual=BURN_MISSING
+UI_FAIL: translation:de:Panel/Columns/Body/Details/Mechanics actual=BURN_MISSING
+UI_FIXTURE_RESULT: 112 checks; 2 failures

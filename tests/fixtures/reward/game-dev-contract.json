@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "engine_version": "4.4.1",
+  "expected_settings": {
+    "display/window/size/viewport_width": 320,
+    "display/window/size/viewport_height": 180,
+    "display/window/stretch/mode": "viewport",
+    "display/window/stretch/scale_mode": "integer",
+    "rendering/textures/canvas_textures/default_texture_filter": 0
+  },
+  "assets": [
+    {
+      "path": "assets/coin.png",
+      "source": "本合集程序生成的原创测试几何占位",
+      "license": "仅作为本合集测试样本提供；无第三方素材",
+      "size": [
+        16,
+        16
+      ],
+      "frame_size": [
+        16,
+        16
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "engine_version": null,
+  "expected_settings": {},
+  "pixel": {"native_unit_px": null, "viewport": null, "scale_policy": null, "font_policy": null, "camera_policy": null},
+  "assets": [],
+  "exceptions": [],
+  "decisions": [],
+  "runtime": {"scenes": [], "properties": [], "ui": []}
+}

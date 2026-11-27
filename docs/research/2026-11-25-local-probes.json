@@ -1,0 +1,63 @@
+[
+  {
+    "case": "unvalidated-project-parameters",
+    "contract": {
+      "schema_version": 1,
+      "engine_version": "99.99.99",
+      "pixel": {
+        "native_unit_px": "not-a-size",
+        "viewport": [
+          -1,
+          0
+        ],
+        "scale_policy": 42
+      },
+      "decisions": [
+        123
+      ]
+    },
+    "exit_code": 0,
+    "report": {
+      "status": "pass",
+      "scope": "explicit-contract-and-limited-static-references",
+      "findings": [],
+      "manual": [
+        "引擎解析/运行",
+        "视觉、运动与交互复核",
+        "来源授权证据",
+        "按风险选择目标设备与导出"
+      ]
+    },
+    "interpretation": "Records a documented/observed coverage boundary, not an engine validation result."
+  },
+  {
+    "case": "header-only-png",
+    "contract": {
+      "schema_version": 1,
+      "assets": [
+        {
+          "path": "truncated.png",
+          "source": "probe-generated",
+          "license": "test-only",
+          "size": [
+            16,
+            16
+          ]
+        }
+      ]
+    },
+    "exit_code": 0,
+    "report": {
+      "status": "pass",
+      "scope": "explicit-contract-and-limited-static-references",
+      "findings": [],
+      "manual": [
+        "引擎解析/运行",
+        "视觉、运动与交互复核",
+        "来源授权证据",
+        "按风险选择目标设备与导出"
+      ]
+    },
+    "interpretation": "Records a documented/observed coverage boundary, not an engine validation result."
+  }
+]

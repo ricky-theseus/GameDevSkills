@@ -1,0 +1,16 @@
+Godot Engine v4.5.1.stable.mono.official.f62fdbde1 - https://godotengine.org
+
+WARNING: This control can't grab focus. Use set_focus_mode() and set_focus_behavior_recursive() to allow a control to get focus.
+   at: grab_focus (scene/gui/control.cpp:2328)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://main.gd:20)
+       [1] load_scene (res://_gdev_inspect_runtime.gd:22)
+       [2] run (res://_gdev_inspect_runtime.gd:52)
+WARNING: This control can't grab focus. Use set_focus_mode() and set_focus_behavior_recursive() to allow a control to get focus.
+   at: grab_focus (scene/gui/control.cpp:2328)
+   GDScript backtrace (most recent call first):
+       [0] run (res://_gdev_inspect_runtime.gd:78)
+WARNING: This control can't grab focus. Use set_focus_mode() and set_focus_behavior_recursive() to allow a control to get focus.
+   at: grab_focus (scene/gui/control.cpp:2328)
+   GDScript backtrace (most recent call first):
+       [0] run (res://_gdev_inspect_runtime.gd:78)

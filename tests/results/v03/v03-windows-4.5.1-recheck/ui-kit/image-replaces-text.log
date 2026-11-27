@@ -1,0 +1,5 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+UI_FAIL: text-control:Panel/Columns/Body/Details/Flavor actual=<null>
+UI_FAIL: text-control:Panel/Columns/Body/Details/Flavor actual=<null>
+UI_FIXTURE_RESULT: 106 checks; 2 failures

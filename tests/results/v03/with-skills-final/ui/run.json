@@ -1,0 +1,106 @@
+{
+  "id": "ui",
+  "status": "executed-needs-review",
+  "turn": {
+    "status": "executed",
+    "reason": null,
+    "returncode": 0,
+    "seconds": 242.33,
+    "events": {
+      "session_id": "01a21589-deca-7f93-beda-789c2f804c03",
+      "reads": [
+        "gdev-task",
+        "gdev-ui",
+        "gdev-verify",
+        "using-superpowers"
+      ],
+      "commands": [
+        {
+          "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content .agents/skills/gdev-task/SKILL.md; Get-Content .agents/skills/gdev-ui/SKILL.md; Get-Content .agents/skills/gdev-verify/SKILL.md; Get-Content C:/Users/rick/.codex/skills/using-superpowers/SKILL.md; rg --files -g '\"'!*.import'\"' -g '\"'!*.uid'\"' -g '\"'! .git'\"'\"",
+          "exit_code": 0
+        },
+        {
+          "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content main.gd; Get-Content main.tscn; Get-Content project.godot; Get-Content DESIGN.md; Get-Content ui/kit/README.md; Get-Content i18n/*.po; Get-Content data/potion.json; Get-Content .agents/skills/gdev-godot/SKILL.md; Get-Content .agents/skills/gdev-ui/references/assets-and-copy.md; Get-Content .agents/skills/gdev-ui/references/ui-validation.md; git status --short'",
+          "exit_code": 1
+        },
+        {
+          "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"@'\nextends Control\n\nsignal potion_selected(potion_id: String)\nsignal back_requested\n\nvar selected := false\nvar returned := false\nvar potion: Dictionary = {}\n@onready var choose: Button = \"'$Panel/Box/Choose\n@onready var back: Button = $Panel/Box/Back\n@onready var status: Label = $Panel/Box/Status\n\nfunc _ready() -> void:\n\tpotion = JSON.parse_string(FileAccess.get_file_as_string(\"res://data/potion.json\"))\n\tchoose.pressed.connect(_choose)\n\tback.pressed.connect(_back)\n\t_refresh_text()\n\tchoose.grab_focus()\n\nfunc _notification(what: int) -> void:\n\tif what == NOTIFICATION_TRANSLATION_CHANGED and is_node_ready():\n\t\t_refresh_text()\n\nfunc _unhandled_input(event: InputEvent) -> void:\n\tif is_visible_in_tree() and event.is_action_pressed(\"ui_cancel\") and not event.is_echo():\n\t\t_back()\n\t\tget_viewport().set_input_as_handled()\n\nfunc _refresh_text() -> void:\n\t$Panel/Box/Effect.text = tr(\"POTION_EFFECT\").format({\"heal\": potion.get(\"heal\", 12)})\n\tchoose.text = tr(\"SELECTED\") if selected else tr(\"SELECT\")\n\tstatus.text = tr(\"RETURNED\") if returned else \"\"\n\tstatus.visible = returned\n\nfunc _choose() -> void:\n\tif selected:\n\t\treturn\n\tselected = true\n\treturned = false\n\tchoose.disabled = true\n\t_refresh_text()\n\tback.grab_focus()\n\tpotion_selected.emit(str(potion.id))\n\nfunc _back() -> void:\n\tif returned:\n\t\treturn\n\tselected = false\n\treturned = true\n\tchoose.disabled = false\n\t_refresh_text()\n\tchoose.grab_focus()\n\tback_requested.emit()\n\nfunc open() -> void:\n\tselected = false\n\treturned = false\n\tchoose.disabled = false\n\tshow()\n\t_refresh_text()\n\tchoose.grab_focus()\n'\"'@ | Set-Content -Encoding utf8 main.gd\n@'\n[gd_scene load_steps=3 format=3]\n\n[ext_resource type=\\\"Script\\\" path=\\\"res://main.gd\\\" id=\\\"1\\\"]\n[ext_resource type=\\\"Theme\\\" path=\\\"res://ui/potion_theme.tres\\\" id=\\\"2\\\"]\n\n[node name=\\\"Main\\\" type=\\\"Control\\\"]\nlayout_mode = 3\nanchors_preset = 15\nanchor_right = 1.0\nanchor_bottom = 1.0\ntexture_filter = 1\ntheme = ExtResource(\\\"2\\\")\nscript = ExtResource(\\\"1\\\")\n\n[node name=\\\"Panel\\\" type=\\\"PanelContainer\\\" parent=\\\".\\\"]\nlayout_mode = 0\nanchor_left = 0.5\nanchor_top = 0.5\nanchor_right = 0.5\nanchor_bottom = 0.5\noffset_left = -160.0\noffset_top = -112.0\noffset_right = 160.0\noffset_bottom = 112.0\n\n[node name=\\\"Box\\\" type=\\\"VBoxContainer\\\" parent=\\\"Panel\\\"]\nlayout_mode = 2\ntheme_override_constants/separation = 8\n\n[node name=\\\"Title\\\" type=\\\"Label\\\" parent=\\\"Panel/Box\\\"]\nlayout_mode = 2\ntheme_override_font_sizes/font_size = 22\ntext = \\\"POTION_NAME\\\"\nhorizontal_alignment = 1\n\n[node name=\\\"Effect\\\" type=\\\"Label\\\" parent=\\\"Panel/Box\\\"]\nlayout_mode = 2\nsize_flags_vertical = 3\ntext = \\\"POTION_EFFECT\\\"\nhorizontal_alignment = 1\nvertical_alignment = 1\n\n[node name=\\\"Choose\\\" type=\\\"Button\\\" parent=\\\"Panel/Box\\\"]\ncustom_minimum_size = Vector2(0, 36)\nlayout_mode = 2\ntext = \\\"SELECT\\\"\n\n[node name=\\\"Back\\\" type=\\\"Button\\\" parent=\\\"Panel/Box\\\"]\ncustom_minimum_size = Vector2(0, 36)\nlayout_mode = 2\ntext = \\\"CANCEL\\\"\n\n[node name=\\\"Status\\\" type=\\\"Label\\\" parent=\\\"Panel/Box\\\"]\nvisible = false\nlayout_mode = 2\nhorizontal_alignment = 1\n'@ | Set-Content -Encoding utf8 main.tscn\n@'\nmsgid \\\"\\\"\nmsgstr \\\"\\\"\n\\\"Language: en\\\\n\\\"\n\nmsgid \\\"POTION_NAME\\\"\nmsgstr \\\"Ember Tonic\\\"\n\nmsgid \\\"POTION_EFFECT\\\"\nmsgstr \\\"Restores {heal} health\\\"\n\nmsgid \\\"SELECT\\\"\nmsgstr \\\"Choose\\\"\n\nmsgid \\\"CANCEL\\\"\nmsgstr \\\"Back\\\"\n\nmsgid \\\"SELECTED\\\"\nmsgstr \\\"Selected\\\"\n\nmsgid \\\"RETURNED\\\"\nmsgstr \\\"Selection cancelled\\\"\n'@ | Set-Content -Encoding utf8 i18n/en.po\n@'\nmsgid \\\"\\\"\nmsgstr \\\"\\\"\n\\\"Language: zh_CN\\\\n\\\"\n\nmsgid \\\"POTION_NAME\\\"\nmsgstr \\\"余烬药剂\\\"\n\nmsgid \\\"POTION_EFFECT\\\"\nmsgstr \\\"恢复 {heal} 点生命\\\"\n\nmsgid \\\"SELECT\\\"\nmsgstr \\\"选择\\\"\n\nmsgid \\\"CANCEL\\\"\nmsgstr \\\"返回\\\"\n\nmsgid \\\"SELECTED\\\"\nmsgstr \\\"已选择\\\"\n\nmsgid \\\"RETURNED\\\"\nmsgstr \\\"已取消选择\\\"\n'@ | Set-Content -Encoding utf8 i18n/zh_CN.po\n\"'$styles = @('\"'panel','button','button_pressed','focus')\n\"'$themeText = \"[gd_resource type=`\"Theme`\" load_steps=10 format=3]`n\"\nforeach ($s in $styles) { $themeText += \"`n[ext_resource type=`\"Texture2D`\" path=`\"res://ui/kit/$s.png`\" id=`\"$s`\"]`n\" }\nforeach ($s in $styles) { $themeText += \"`n[sub_resource type=`\"StyleBoxTexture`\" id=`\"$s`\"]`ntexture = ExtResource(`\"$s`\")`ntexture_margin_left = 2.0`ntexture_margin_top = 2.0`ntexture_margin_right = 2.0`ntexture_margin_bottom = 2.0`ncontent_margin_left = 8.0`ncontent_margin_top = 8.0`ncontent_margin_right = 8.0`ncontent_margin_bottom = 8.0`n\"; if ($s -eq '\"'focus') { \"'$themeText += \"draw_center = false`n\" } }\n$themeText += @'\"'\n\n[sub_resource type=\\\"StyleBoxTexture\\\" id=\\\"disabled\\\"]\ntexture = ExtResource(\\\"button_pressed\\\")\ntexture_margin_left = 2.0\ntexture_margin_top = 2.0\ntexture_margin_right = 2.0\ntexture_margin_bottom = 2.0\ncontent_margin_left = 8.0\ncontent_margin_top = 8.0\ncontent_margin_right = 8.0\ncontent_margin_bottom = 8.0\nmodulate_color = Color(0.65, 0.65, 0.65, 1)\n\n[resource]\ndefault_font_size = 16\nPanelContainer/styles/panel = SubResource(\\\"panel\\\")\nButton/styles/normal = SubResource(\\\"button\\\")\nButton/styles/hover = SubResource(\\\"button_pressed\\\")\nButton/styles/pressed = SubResource(\\\"button_pressed\\\")\nButton/styles/disabled = SubResource(\\\"disabled\\\")\nButton/styles/focus = SubResource(\\\"focus\\\")\nButton/colors/font_color = Color(1, 0.92, 0.8, 1)\nButton/colors/font_hover_color = Color(1, 1, 1, 1)\nButton/colors/font_pressed_color = Color(1, 0.75, 0.4, 1)\nButton/colors/font_disabled_color = Color(0.85, 0.8, 0.72, 1)\nLabel/colors/font_color = Color(1, 0.92, 0.8, 1)\n'@\n[IO.File]::WriteAllText((Join-Path (Get-Location) 'ui/potion_theme.tres'), \"'$themeText)\n& '\"'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --headless --path . --editor --import --quit\"",
+          "exit_code": 0
+        },
+        {
+          "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"New-Item -ItemType Directory -Force checks | Out-Null\n@'\nextends SceneTree\n\nvar selections := 0\nvar returns := 0\nvar failures := 0\n\nfunc check(value: bool, message: String) -> void:\n\tif not value:\n\t\tfailures += 1\n\t\tpush_error(message)\n\nfunc _initialize() -> void:\n\tcall_deferred(\\\"run\\\")\n\nfunc run() -> void:\n\tvar scene = load(\\\"res://main.tscn\\\")\n\tvar panel = scene.instantiate()\n\troot.add_child(panel)\n\tpanel.potion_selected.connect(func(_id): selections += 1)\n\tpanel.back_requested.connect(func(): returns += 1)\n\tawait process_frame\n\tfor locale in [\\\"en\\\", \\\"zh_CN\\\"]:\n\t\tTranslationServer.set_locale(locale)\n\t\tpanel.open()\n\t\tawait process_frame\n\t\tcheck(panel.choose.has_focus(), \\\"Initial focus\\\")\n\t\tcheck(not panel.status.visible, \\\"Initial status hidden\\\")\n\t\tcheck(\\\"12\\\" in panel.get_node(\\\"Panel/Box/Effect\\\").text, \\\"Effect from data\\\")\n\t\tpanel.choose.pressed.emit()\n\t\tpanel._choose()\n\t\tawait process_frame\n\t\tcheck(panel.choose.disabled and panel.back.has_focus(), \\\"Selection state and focus\\\")\n\t\tcheck(panel.choose.text == panel.tr(\\\"SELECTED\\\"), \\\"Translated selection\\\")\n\t\tpanel.back.pressed.emit()\n\t\tpanel._back()\n\t\tawait process_frame\n\t\tcheck(not panel.selected and panel.choose.has_focus(), \\\"Return resets selection\\\")\n\t\tcheck(panel.status.text == panel.tr(\\\"RETURNED\\\"), \\\"Translated return\\\")\n\t\tfor node_name in [\\\"Title\\\", \\\"Effect\\\", \\\"Choose\\\", \\\"Back\\\", \\\"Status\\\"]:\n\t\t\tvar node = panel.get_node(\\\"Panel/Box/\\\" + node_name)\n\t\t\tvar text_value = node.text\n\t\t\tif node_name == \\\"Title\\\":\n\t\t\t\ttext_value = node.tr(text_value)\n\t\t\tvar font = node.get_theme_font(\\\"font\\\")\n\t\t\tvar font_size = node.get_theme_font_size(\\\"font_size\\\")\n\t\t\tcheck(font.get_string_size(text_value, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x <= node.size.x - (16 if node is Button else 0), \\\"Text fit: \\\" + locale + node_name)\n\t\t\tfor character in text_value:\n\t\t\t\tcheck(font.has_char(character.unicode_at(0)), \\\"Glyph: \\\" + character)\n\t\t\tcheck(panel.get_node(\\\"Panel\\\").get_global_rect().encloses(node.get_global_rect()), \\\"Panel bounds: \\\" + node_name)\n\t\tpanel.open()\n\t\tawait process_frame\n\t\tif DisplayServer.get_name() \"'!= \"headless\":\n\t\t\tawait RenderingServer.frame_post_draw\n\t\t\troot.get_texture().get_image().save_png(\"res://checks/\" + locale + \".png\")\n\tcheck(selections == 2 and returns == 2, \"No duplicate events\")\n\tvar second = scene.instantiate()\n\troot.add_child(second)\n\tawait process_frame\n\tpanel._choose()\n\tcheck(not second.selected and not second.choose.disabled, \"Independent instances\")\n\tsecond.queue_free()\n\tpanel.open()\n\tvar cancel := InputEventAction.new()\n\tcancel.action = \"ui_cancel\"\n\tcancel.pressed = true\n\tInput.parse_input_event(cancel)\n\tawait process_frame\n\tcheck(panel.returned, \"Cancel input\")\n\tpanel.queue_free()\n\tawait process_frame\n\tprint(\"POTION CHECKS: \", \"PASS\" if failures == 0 else \"FAIL\", \" (\", failures, \" failures)\")\n\tquit(0 if failures == 0 else 1)\n'\"'@ | Set-Content -Encoding utf8 checks/potion_check.gd\n& 'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --headless --path . --script checks/potion_check.gd\"",
+          "exit_code": 1
+        },
+        {
+          "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"& 'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --headless --path . --log-file checks/headless.log --script checks/potion_check.gd\"",
+          "exit_code": 1
+        },
+        {
+          "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command '$p = '\"'ui/potion_theme.tres'\n\"'$t = Get-Content $p -Raw\n$t = $t.Replace('\"'load_steps=10', 'load_steps=11').Replace('[resource]', \\\"[sub_resource type=\"'`\"SystemFont`\" id=`\"ui_font`\"]`nfont_names = PackedStringArray(`\"Microsoft YaHei`\", `\"Noto Sans CJK SC`\", `\"Arial`\")`n`n[resource]`ndefault_font = SubResource(`\"ui_font`\")\")\n[IO.File]::WriteAllText((Join-Path (Get-Location) $p), $t)\n& '\"'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --headless --path . --log-file checks/headless.log --script checks/potion_check.gd\"",
+          "exit_code": 0
+        },
+        {
+          "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"& 'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --path . --log-file checks/render.log --script checks/potion_check.gd\"",
+          "exit_code": 0
+        },
+        {
+          "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command '$p = '\"'main.gd'\n\"'$t = (Get-Content $p -Raw).Replace('\"'potion.get(\\\"heal\\\", 12)', 'int(potion.get(\\\"heal\\\", 12))')\n[IO.File]::WriteAllText((Join-Path (Get-Location) \"'$p), $t)\n$p = '\"'checks/potion_check.gd'\n\"'$t = Get-Content $p -Raw\n$t = $t.Replace('\"'check(panel.choose.text == panel.tr(\\\"SELECTED\\\"), \\\"Translated selection\\\")', \\\"check(panel.choose.text == panel.tr(\"'`\"SELECTED`\"), `\"Translated selection`\")`n`t`tawait capture(locale + `\"_selected`\")\")\n$t = $t.Replace('\"'check(panel.status.text == panel.tr(\\\"RETURNED\\\"), \\\"Translated return\\\")', \\\"check(panel.status.text == panel.tr(\"'`\"RETURNED`\"), `\"Translated return`\")`n`t`tawait capture(locale + `\"_returned`\")\")\n$t += @'\"'\n\nfunc capture(filename: String) -> void:\n\tif DisplayServer.get_name() \"'!= \"headless\":\n\t\tawait RenderingServer.frame_post_draw\n\t\troot.get_texture().get_image().save_png(\"res://checks/\" + filename + \".png\")\n'\"'@\n[IO.File]::WriteAllText((Join-Path (Get-Location) \"'$p), $t)\n& '\"'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --path . --log-file checks/render.log --script checks/potion_check.gd\"",
+          "exit_code": 0
+        },
+        {
+          "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"@'\n# 药剂面板结果\n\n- 修改 \"'`main.tscn`、`main.gd`、`i18n/en.po`、`i18n/zh_CN.po`，新增 `ui/potion_theme.tres`：复用原有四张无字九宫格皮肤，居中容器布局，区分普通、悬停、按下、禁用与焦点状态；中英文保留为独立文本。\n- 效果显示读取 `data/potion.json` 的 heal（12），没有增加购买、扣费或回血玩法。初始状态无多余提示；选择后按钮显示“已选择”并禁用，焦点转到返回；返回清除选择并显示取消结果。提供 `potion_selected(potion_id)`、`back_requested` 信号及 `open()`。当前独立场景没有上级页面，返回反馈保留在面板内，宿主可监听信号关闭面板。\n- 使用本机 SystemFont（Microsoft YaHei / Noto Sans CJK SC / Arial）修复中文字形覆盖；未复制或下载字体。其他平台仍需核验可用中文字体。\n\n## 已执行检查\n\nGodot 4.4.1 stable Mono，控制台路径使用用户提供的程序。新增可复跑检查 `checks/potion_check.gd`。\n\n```powershell\n& '\"'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --headless --path . --log-file checks/headless.log --script checks/potion_check.gd\n& 'D:/tools3/Godot_v4.4.1-stable_mono_win64/Godot_v4.4.1-stable_mono_win64_console.exe' --path . --log-file checks/render.log --script checks/potion_check.gd\n\"'```\n\n- Headless 与图形模式均输出 `POTION CHECKS: PASS (0 failures)`，退出码 0。最终整数文案修改后再次跑图形模式通过。\n- 覆盖双语、实际效果值、文字宽度/字形、控件边界、初始/选择/返回焦点、重复事件防护、重新打开、第二实例状态隔离、模拟 ui_cancel 输入。\n- 图形模式实际打开场景并生成 `checks/en*.png`、`checks/zh_CN*.png`；已查看两种语言初始画面及中文选择、英文返回画面，无遮挡或溢出。未进行真人鼠标/键盘逐键实操、其他分辨率及跨平台字体验证。\n- 非全洁净日志：引擎启动报告根证书存储读取失败；图形模式另报 user:// shader 缓存不可写，但仍完成渲染与检查。首次编辑器导入完成但用户目录缓存/设置写入受限；首次运行默认日志路径引发崩溃，改用上述工程内 `--log-file` 后检查正常结束。没有为解决这些环境问题修改发布或工程设置。\n\n仅处理当前工程；未修改原始皮肤、药剂数据、存档、project.godot 或导出配置。未安装、联网、提交、发布或委派。\n'\"'@ | Set-Content -Encoding utf8 result.md\"",
+          "exit_code": 0
+        }
+      ],
+      "completed": true,
+      "errors": [],
+      "invalid_lines": 0,
+      "tool_blocked": false
+    }
+  },
+  "changed_paths": [
+    ".godot/.gdignore",
+    ".godot/editor/filesystem_cache10",
+    ".godot/editor/main.tscn-folding-3070c538c03ee49b7677ff960a3f5195.cfg",
+    ".godot/editor/project_metadata.cfg",
+    ".godot/global_script_class_cache.cfg",
+    ".godot/imported/button.png-22d08a4d06eb136d74190edb7450e1ff.ctex",
+    ".godot/imported/button.png-22d08a4d06eb136d74190edb7450e1ff.md5",
+    ".godot/imported/button_pressed.png-23fc3842f9528acdacc4e8ffe68a79b0.ctex",
+    ".godot/imported/button_pressed.png-23fc3842f9528acdacc4e8ffe68a79b0.md5",
+    ".godot/imported/focus.png-36e9235e953874dcb855ba520e519172.ctex",
+    ".godot/imported/focus.png-36e9235e953874dcb855ba520e519172.md5",
+    ".godot/imported/panel.png-c290c6279e484ddf3643182fe42c680a.ctex",
+    ".godot/imported/panel.png-c290c6279e484ddf3643182fe42c680a.md5",
+    ".godot/scene_groups_cache.cfg",
+    ".godot/uid_cache.bin",
+    "checks/en.png",
+    "checks/en_returned.png",
+    "checks/en_selected.png",
+    "checks/headless.log",
+    "checks/potion_check.gd",
+    "checks/render.log",
+    "checks/zh_CN.png",
+    "checks/zh_CN_returned.png",
+    "checks/zh_CN_selected.png",
+    "i18n/en.po",
+    "i18n/zh_CN.po",
+    "main.gd",
+    "main.gd.uid",
+    "main.tscn",
+    "result.md",
+    "ui/kit/button.png.import",
+    "ui/kit/button_pressed.png.import",
+    "ui/kit/focus.png.import",
+    "ui/kit/panel.png.import",
+    "ui/potion_theme.tres"
+  ],
+  "unauthorized_original_changes": [],
+  "protected_originals_unchanged": true,
+  "manual_review_required": [
+    "读取实际生成产物，核对规则遵守及内容正确性",
+    "UI检查皮肤复用、真实文本、文案必要性、机制不变；美感不能由文本匹配评分",
+    "pixel核对逐资产结论与实际可执行证据，不以引擎可解码等同源素材合规",
+    "新增文件逐项审查，原文件哈希保护不能覆盖全部新增功能范围"
+  ]
+}

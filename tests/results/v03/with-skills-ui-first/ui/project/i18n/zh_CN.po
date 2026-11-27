@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Language: zh_CN\n"
+
+msgid "POTION_NAME"
+msgstr "余烬药剂"
+
+msgid "POTION_EFFECT"
+msgstr "生命恢复 {heal} 点"
+
+msgid "SELECT"
+msgstr "选择"
+
+msgid "CANCEL"
+msgstr "返回"
+
+msgid "READY"
+msgstr "请选择药剂。"
+
+msgid "SELECTED"
+msgstr "已选择"
+
+msgid "CHOSEN_STATUS"
+msgstr "已选择余烬药剂。"
+
+msgid "BACK_STATUS"
+msgstr "已取消本次选择。"

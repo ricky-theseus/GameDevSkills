@@ -1,0 +1,769 @@
+{
+  "schema_version": 1,
+  "run_id": "20261125T043359Z-d5c90867e403",
+  "profile": "release",
+  "status": "pass",
+  "work": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial",
+  "source": {
+    "sha256": "ec6c75b5a4b2c305ba38767807a01d18785527beee3805cf7254adb4d6cb830c",
+    "files": {
+      ".github/workflows/ci.yml": "6b9c78536482251e252f949d41c19ab14000f0e0d603cb86f92f45b867b957e6",
+      "requirements-dev.txt": "57b1b2305f7c6d134bf161cc722ada40fe9e8974378be1f4e5cc38a94eaa0d33",
+      "scripts/evaluate_host.py": "d3fc34f9a8c09b9d2cf214adfb3ef6c8165cb53b6f7a096da2bb7ea51f02eec0",
+      "scripts/lint_workflow.py": "cd059af24825a7497fcad7ef5dfced1bf2258b93f43c795eb3227236845e0d81",
+      "scripts/manage.py": "1525e994a339c6bbae52b6620d7f5d8950077796039f2be50cddac21bdd6efe5",
+      "scripts/run_validation.py": "719fd1232e29f7c69ffa17d173cb0a755f3b27b723ba8f5f8a722ad2f105e298",
+      "scripts/setup_godot.py": "5ed6ba157c294fa9d7437647eea8423df7decf79843ab6bdeed37a6af2e2f1a7",
+      "scripts/validate_collection.py": "5579bb0545347b0adcb63edab1e65cc22d4fafafd53a759e20b0d10464016820",
+      "skills/gdev-assets/SKILL.md": "91a38c4c63ce9fbd898c24de8fe72f1c720b5dabb33e2e33adeb4e258db9f33c",
+      "skills/gdev-assets/agents/openai.yaml": "9b2c0c0755f8d77486ed382d76b289d7349aa1e0e75cb7bc0a171af6c133c850",
+      "skills/gdev-assets/assets/asset-delivery.md": "c4496f85c29410cec8b4bed294e5947603fc4aa545ab7d11ed15ab23e2502fc3",
+      "skills/gdev-godot/SKILL.md": "0c5fbd10eb8291aea300f075a920a57610493c1224a5a6fc6fbac43fd65613e7",
+      "skills/gdev-godot/agents/openai.yaml": "f418b85409bf2ed7c405bdbc05f1c87d2850eae1cadc5e2e9fd0e7c530fdf9e7",
+      "skills/gdev-godot/references/engineering.md": "a3c27ac0fb1a4c51977c54cde0f83390451fbce485017294af9fdc8ce45fdf5a",
+      "skills/gdev-godot/references/performance.md": "88cdb311504a031eac627d93e9bc0711f358d863bbb0e644d2023397834637d3",
+      "skills/gdev-godot/references/reliability.md": "66d283d925478eb534b42d21117c6119e83ffceb7f595f2a5a919bfee98ac99d",
+      "skills/gdev-pixel/SKILL.md": "3e17ca9dfa8a8c1673a2ab816b019e02e835e85e855f8f4491f21dbee5bf271e",
+      "skills/gdev-pixel/agents/openai.yaml": "1b8863d7a5fde4f09060c2a907880d2be7a85614bade39c544af3675c3167f07",
+      "skills/gdev-pixel/references/pixel-validation.md": "c5c72b2738fac14b665a7616a257b7861545f53d87f8929d1b935bc492a4f4d6",
+      "skills/gdev-task/SKILL.md": "92c178aaef00a554d4e1c10ea6a46e034b3e4a1fe5f6a1256373db6c1c716336",
+      "skills/gdev-task/agents/openai.yaml": "d02cf4f710a1741a66ecbc784fdeda63a9bb3eceb2af60d7633d5be1bdf81d6e",
+      "skills/gdev-task/assets/game-dev-contract.json": "a42f40ccd62b22dd0e72546318ffdac164f55d5901d7fd7c1b3b68b60fe0f6a8",
+      "skills/gdev-task/assets/game-dev-contract.schema.json": "53ea8bcda6ed7ee0a0a35ed1b95613260b48045e0333b891cadbc564f01273a0",
+      "skills/gdev-task/references/contract.md": "78170e3b35d90c9f7ac96fafc7f64e240e458c7a541ada9187568b892d2211ce",
+      "skills/gdev-ui/SKILL.md": "cb2bc486ea3848d8b17fb47e5d9c49c6c19d82ed3f3ea5e0f2d113a424859aff",
+      "skills/gdev-ui/agents/openai.yaml": "4270764adbfb73c759300b38da3cc47ef440d7b36783deb79d39380b1d30b10d",
+      "skills/gdev-ui/references/ui-validation.md": "2d457314a187b09ff07fcf2c93a6072ab923b78fdadd5cce5b32cdcd876fc4d4",
+      "skills/gdev-verify/SKILL.md": "ecd058193318e0f89cb71590f824c390a2b215d1a0c63e49bf1f622b0d030ca0",
+      "skills/gdev-verify/agents/openai.yaml": "0ad3554ec9de24f6faaddf5a5b560dfda727f6da850aa293b455abe702953748",
+      "skills/gdev-verify/references/ci.md": "4af00328749ca3ce8fa476c63e457b93c026303b79a27717793db7c736174ff2",
+      "skills/gdev-verify/references/runtime.md": "b06c987ba8b7c8cb0a0db0bccbda73a0ba3b008918c3e14866cc3ce26f13926c",
+      "skills/gdev-verify/references/verification.md": "3cba7125d02be177fd360a85eefcac5863253960deb74ab47f55fb587c7ec627",
+      "skills/gdev-verify/scripts/check_project.py": "349d1329050935ff8f54aca49723b19de5f77835f9b9550a4d0742c2d994ef89",
+      "skills/gdev-verify/scripts/contract_schema.py": "267f8c4059cecdd35d2e2301b5a59380d2ea63e306faac8a8d73ef000ff3fef9",
+      "skills/gdev-verify/scripts/inspect_project.py": "75d985f5b94a4347b2064b78f8a26865fbaaeb538e17c2509607af3ebf29d75b",
+      "skills/gdev-verify/scripts/inspect_runtime.gd": "0746692fea513d1428d631fe5fc309e1762ad63f2a4039896f9d58b9d5dd964e",
+      "skills/gdev-verify/scripts/static_assets.py": "e7d717fb8b429caca16b8c592ef0a4d30cf845f2b79b432056ed982970852647",
+      "tests/fixtures/engineering/data.gd": "f3182aaa45ca7ee8a881bbf88a861ea3141caaf6e8bbe750aed1ff1ac9ffc68e",
+      "tests/fixtures/engineering/data.tres": "c255ed3ce05facacd737099ae995df0e1bf10eead2fb7d2a76fc8880bb1f94df",
+      "tests/fixtures/engineering/en.po": "eb0a917bef46712a5cbe754bbbde1f4537b0ba5ecc5b23f64b6f05f8b7142982",
+      "tests/fixtures/engineering/game-dev-contract.json": "80c3d82c9ef1af9f901b0f6124fcc4a99cdb342785581fcbf0278b9a3f33bd90",
+      "tests/fixtures/engineering/main.gd": "5a6ed6b85298519bdf91c5c47efcd3155d1231eda19314d485a68b71b360d858",
+      "tests/fixtures/engineering/main.tscn": "6b0105f0cdf16161a2425e665af65f4c0af1f9ff8350273e26462883d16657db",
+      "tests/fixtures/engineering/nested.gd": "90a71db1b4d940f8e449180ec3305acf33d989d8993c2daac4d26f75b621ec6f",
+      "tests/fixtures/engineering/pixel.svg": "efa8d9221817ebe0e8fbc007747467550a80e377576befdc7d26da188a621bee",
+      "tests/fixtures/engineering/project.godot": "1b80427792716cdd18ce8b67beb787297a0bf20c74a561a2f959a5ef2cca6286",
+      "tests/fixtures/engineering/zh.po": "d1b82dbea0417cd3b5ec80ffd6292ed353a7a3159cf2d2ff2c735d58197f7be6",
+      "tests/fixtures/reward/assets/coin.png": "3004bd07b58d0e3c2428bfc18a9f19128d7b49600c4db774d96301b1d1765d8d",
+      "tests/fixtures/reward/capture.gd": "86be057daf5157bd90813b92c4414fe1fa9e1ee8a9c7f6ba297106a42e67f585",
+      "tests/fixtures/reward/check_asset.gd": "4042943430367ee5763051a74f2c360ff3e191b30cb29eded2c0f02a582e2afb",
+      "tests/fixtures/reward/game-dev-contract.json": "58434d2a411e6d15507e0ee12c486f8d325acd912ff5afba4c489101af5d4085",
+      "tests/fixtures/reward/main.gd": "8431e7c1adac93360da799dd628596509f5a5b409523767328d3b85358644795",
+      "tests/fixtures/reward/main.gd.uid": "1ce0a98ec9eaf609b5000cedc79320c7774541369711d589e407c4941b734e81",
+      "tests/fixtures/reward/main.tscn": "7ab06797b530d9a963ece889e404cf85dd125d2942d09b8601a3b0001ce11cdc",
+      "tests/fixtures/reward/project.godot": "a3cbf3a8056622547669a2e7b087e1f7c3b024525b17f76223db021a5ce36c05",
+      "tests/fixtures/reward/reward.gd": "0ecf2d9865c562672e87032c3597bd5a45562d5ad66c7b253dd48de7aca8b17e",
+      "tests/fixtures/reward/reward.gd.uid": "dd542e74aebf93d69dd32f0114eb55f89e66dd4ce14e91b2775fac94e420f3c5",
+      "tests/fixtures/reward/reward.tscn": "56a7d749788e36a94242abcf91b18f3ef99c8a8087d0b69a6aefe1f162da8c86",
+      "tests/fixtures/reward/reward_data.gd": "e7da23dc6c324d7d6d62baf1106e980f48e9a132760723dcd99c13545a44cc61",
+      "tests/fixtures/reward/reward_data.gd.uid": "f9bfa31abe5397aa9413474664379868ecdb297d24cab28b7617da4b2db3434f",
+      "tests/fixtures/reward/reward_data.tres": "a0e67780bfc4322d7c7eea73cf193ca3be572ce612b7d38bca97e04a2019acc2",
+      "tests/fixtures/reward/validate.gd": "b488eae2cc2b53fcbab6d0d30a3f9c34063aae904aa96d7636894a9a4caa9e06",
+      "tests/fixtures/reward/validate.gd.uid": "bc4680d20668704685d1a68d40a510eec10f7d1d4fdf71e5dc9402041be4bceb",
+      "tests/host-cases.json": "2fe12823ce7739b0fd7b22676b1ab87557801198718640dcd4b610baebc275ce",
+      "tests/results/repair/project/game-dev-contract.json": "e30030da5e189f9ac4bff01b204c340fad5c42b012746690690c34f99df4e5f6",
+      "tests/results/repair/project/main.gd": "8431e7c1adac93360da799dd628596509f5a5b409523767328d3b85358644795",
+      "tests/results/repair/project/main.gd.uid": "1ce0a98ec9eaf609b5000cedc79320c7774541369711d589e407c4941b734e81",
+      "tests/results/repair/project/main.tscn": "7ab06797b530d9a963ece889e404cf85dd125d2942d09b8601a3b0001ce11cdc",
+      "tests/results/repair/project/project.godot": "a3cbf3a8056622547669a2e7b087e1f7c3b024525b17f76223db021a5ce36c05",
+      "tests/results/repair/project/reward.gd": "0ecf2d9865c562672e87032c3597bd5a45562d5ad66c7b253dd48de7aca8b17e",
+      "tests/results/repair/project/reward.gd.uid": "dd542e74aebf93d69dd32f0114eb55f89e66dd4ce14e91b2775fac94e420f3c5",
+      "tests/results/repair/project/reward.tscn": "56a7d749788e36a94242abcf91b18f3ef99c8a8087d0b69a6aefe1f162da8c86",
+      "tests/results/repair/project/reward_data.gd": "e7da23dc6c324d7d6d62baf1106e980f48e9a132760723dcd99c13545a44cc61",
+      "tests/results/repair/project/reward_data.gd.uid": "f9bfa31abe5397aa9413474664379868ecdb297d24cab28b7617da4b2db3434f",
+      "tests/results/repair/project/reward_data.tres": "a0e67780bfc4322d7c7eea73cf193ca3be572ce612b7d38bca97e04a2019acc2",
+      "tests/results/repair/project/validate.gd": "b488eae2cc2b53fcbab6d0d30a3f9c34063aae904aa96d7636894a9a4caa9e06",
+      "tests/results/repair/project/validate.gd.uid": "bc4680d20668704685d1a68d40a510eec10f7d1d4fdf71e5dc9402041be4bceb",
+      "tests/results/with-skills/evidence/coexist_smoke.gd": "c7c8a2ca496ba8013c1859854c0f5296db570bf63af41e0ff87628f94db9cad2",
+      "tests/results/with-skills/project/game-dev-contract.json": "1098ddb5001fe0d7c318ed4cf95a24a23e1c982cf6b362fe2e1b467de6df623e",
+      "tests/results/with-skills/project/i18n/en.po": "8250deb1d48cabab0492ab482f7d20a41ac0d8cc19a3d31b1ee7db15d263f239",
+      "tests/results/with-skills/project/i18n/zh.po": "56e9cf03b89648442aed6c5c013decd018829fa431218b8a7a22d384ec9a57cd",
+      "tests/results/with-skills/project/main.gd": "3c199e159ad8ded0bef66e5b03d28882e8e75ec798549c1ba1edae23243d07b6",
+      "tests/results/with-skills/project/main.gd.uid": "d9d26ad90e926fcee4a1c81b93e8bec7782cd6467706da53064bfcccf34e41ef",
+      "tests/results/with-skills/project/main.tscn": "7ae2a0c56f227b0dd8e838a01852c8232f74b5855005953a7d1fbc093f2c692e",
+      "tests/results/with-skills/project/project.godot": "88176de778adfd9f30f7e219f7b2596e93bde13a037055790a305f6e23822772",
+      "tests/results/with-skills/project/rewards/reward.gd": "53cf46649d0a6919539da99c6fea47a5dd6f2db465efe8ae5c0ecb55ca2c7476",
+      "tests/results/with-skills/project/rewards/reward.gd.uid": "10cf491937041e8ae15b5761a787351256b630cb6584895e71e4940583123b94",
+      "tests/results/with-skills/project/rewards/reward.tscn": "2fcba19b63d2f655d03764ea1c97f49e5fd8f5ef8f8f5bf0229e09fc0c9fb750",
+      "tests/results/with-skills/project/rewards/reward_config.gd": "a61bb0237f1f59eff48b22e6a9bdffa80ed50767001da18a435876ee6a0b8c63",
+      "tests/results/with-skills/project/rewards/reward_config.gd.uid": "527eb0a2330166c4b4e204a9e5bf219c83713e77b56542fa79789f31538a0f8a",
+      "tests/results/with-skills/project/rewards/reward_icon.gd": "6e2567c781f74f5c2ca0a2a82df248968f8e56c54188752b18e5c2a130747b19",
+      "tests/results/with-skills/project/rewards/reward_icon.gd.uid": "411c43f21997d6c8c739c6819a3f6141553e5e286af6af4ce973d22e4855207d",
+      "tests/results/with-skills/project/rewards/spark.tres": "6d22988af9a1cfa4c1920ff3e60fb33b34cc80dd064c0d5a3acdcfef8e09f8c8",
+      "tests/results/with-skills/project/tests/smoke.gd": "a1e7e5195ec0df21778fdb3643520e4f3ee41e7fef6b8a0a668e8764da34d0b5",
+      "tests/results/with-skills/project/tests/smoke.gd.uid": "d9c01575f54a03efd99b40a133dd50bfe3eb468f00b798b76b751cb1ccb6a6f5",
+      "tests/results/with-skills/project/ui/menu_theme.tres": "3b208609491554488d615acabeb4e55d7f79567d5602dfe60aec6bea94b8a906",
+      "tests/test_ci_tools.py": "3dc64a7bb15df0bc7445a0d40c4ddf59f838b85f2c990b183e7b473e112ae377",
+      "tests/test_contract_v2.py": "e06f2425b56372ba4fc80621f1a83655e51ee0b2c48f8f826bd0e5e0f788bf5e",
+      "tests/test_host_eval.py": "01b06e436262bd2492daa7af5b83e824db3f02a08b2f3d11b98b885e048c5dac",
+      "tests/test_pipeline.py": "eb60c51829bac56aac3476516f5845b661ad5178deb78dfc0ada4309f6056df5",
+      "tests/test_runtime.py": "51a62465ef13fb35fa3aa6998455f4855ddf4bc3ad92b48928b2a3967ff44091",
+      "tests/test_tools.py": "bdc7c681061366c43343a7b14d904d6445aa9e7ec2d5cedd645a40c6089c279f",
+      "toolchain-lock.json": "ec0c5a685572c95042f5ec0f64b50f7b0c5eea8722511083a0b35b52a7fba5f7"
+    }
+  },
+  "source_after_sha256": "ec6c75b5a4b2c305ba38767807a01d18785527beee3805cf7254adb4d6cb830c",
+  "engine": {
+    "path": "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+    "sha256": "54215149d52efb1d653a3dec39d0993587bdf5daa2c56e787b5ee88417fb1339",
+    "verification": "manifest-sha256",
+    "version": "4.4.1.stable.official.49a5bc7b6"
+  },
+  "template": {
+    "path": "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/templates/linux_debug.x86_64",
+    "sha256": "54b5dd448d717036c59410a6451e2fae5aeaed6ec145a659c261003a41e92b3f",
+    "verification": "manifest-sha256"
+  },
+  "evidence": {
+    "engine": {
+      "path": "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "sha256": "54215149d52efb1d653a3dec39d0993587bdf5daa2c56e787b5ee88417fb1339",
+      "verification": "manifest-sha256",
+      "version": "4.4.1.stable.official.49a5bc7b6"
+    },
+    "template": {
+      "path": "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/templates/linux_debug.x86_64",
+      "sha256": "54b5dd448d717036c59410a6451e2fae5aeaed6ec145a659c261003a41e92b3f",
+      "verification": "manifest-sha256"
+    },
+    "adaptations": [
+      {
+        "target": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/reward/game-dev-contract.json",
+        "field": "engine_version",
+        "from": "4.4.1",
+        "to": "4.4.1",
+        "reason": "仅隔离原创 fixture 的矩阵基线版本；来源工程不变"
+      }
+    ],
+    "toolchain": {
+      "version": "4.4.1",
+      "platform": "linux",
+      "archives": [
+        {
+          "name": "Godot_v4.4.1-stable_linux.x86_64.zip",
+          "sha512": "ef4e76880a514257175544952c61191106fdef3095b909bafed9fcbeb230c3e5533920a0f3012882dd4bbde83028a67549825794e2d2c3cf76eba7918b71370e"
+        },
+        {
+          "name": "Godot_v4.4.1-stable_export_templates.tpz",
+          "sha512": "8f461c7d6e91a0fbabfc95b1e4ca70ff1732c6f2920956a16b086ec2a85b5f7e238baf4dbce60dcc5630fae3bcb9a1fa2ae2027b92cb495c02d082705715e441"
+        }
+      ],
+      "sha256": {
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64": "54215149d52efb1d653a3dec39d0993587bdf5daa2c56e787b5ee88417fb1339",
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/templates/linux_debug.x86_64": "54b5dd448d717036c59410a6451e2fae5aeaed6ec145a659c261003a41e92b3f"
+      },
+      "manifest": {
+        "path": "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1-linux.json",
+        "sha256": "12a81f79361102396b3c3ac6518a026f6b06027537106fcdc162fa9487e5e68b"
+      }
+    },
+    "export": {
+      "path": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export/reward.x86_64",
+      "sha256": "a1f42c7e5c39641c289894f432d0016b2876509f184fe26992d06303794edcc6",
+      "platform": "Linux"
+    }
+  },
+  "commands": [
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+      "/var/tmp/gdev-v02-k11e1dl2/scripts/validate_collection.py"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "--version"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+      "/var/tmp/gdev-v02-k11e1dl2/skills/gdev-verify/scripts/check_project.py",
+      "check",
+      "--project",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/reward",
+      "--engine-version",
+      "4.4.1.stable.official.49a5bc7b6"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "--headless",
+      "--path",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/reward",
+      "--editor",
+      "--import",
+      "--quit",
+      "--log-file",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engine-import.engine.log"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "--headless",
+      "--path",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/reward",
+      "--script",
+      "res://validate.gd",
+      "--log-file",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engine-runtime.engine.log"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "--headless",
+      "--path",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/reward",
+      "--script",
+      "res://check_asset.gd",
+      "--log-file",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/asset-import.engine.log"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "--headless",
+      "--path",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/with-skills",
+      "--editor",
+      "--import",
+      "--quit",
+      "--log-file",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/with-skills-import.engine.log"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "--headless",
+      "--path",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/with-skills",
+      "--script",
+      "res://tests/smoke.gd",
+      "--log-file",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/with-skills-runtime.engine.log"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "--headless",
+      "--path",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/with-skills",
+      "--script",
+      "/var/tmp/gdev-v02-k11e1dl2/tests/results/with-skills/evidence/coexist_smoke.gd",
+      "--log-file",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/coexist-runtime.engine.log"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "--headless",
+      "--path",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/repair",
+      "--editor",
+      "--import",
+      "--quit",
+      "--log-file",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/repair-import.engine.log"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "--headless",
+      "--path",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/repair",
+      "--script",
+      "res://validate.gd",
+      "--log-file",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/repair-runtime.engine.log"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+      "/var/tmp/gdev-v02-k11e1dl2/skills/gdev-verify/scripts/inspect_project.py",
+      "--project",
+      "/var/tmp/gdev-v02-k11e1dl2/tests/fixtures/engineering",
+      "--godot",
+      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "--output",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engineering-headless"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "--headless",
+      "--path",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/mutant-shared-state",
+      "--editor",
+      "--import",
+      "--quit",
+      "--log-file",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/mutant-import.engine.log"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "--headless",
+      "--path",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/mutant-shared-state",
+      "--script",
+      "res://validate.gd",
+      "--log-file",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/mutant-shared-state.engine.log"
+    ],
+    [
+      "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+      "--headless",
+      "--path",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/reward",
+      "--export-debug",
+      "CI Test",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export/reward.x86_64",
+      "--log-file",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export.engine.log"
+    ],
+    [
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export/reward.x86_64",
+      "--headless",
+      "--quit-after",
+      "20",
+      "--log-file",
+      "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export-startup.engine.log"
+    ]
+  ],
+  "results": [
+    {
+      "name": "unit",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "OK",
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/unit.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/unit.log"
+      ]
+    },
+    {
+      "name": "collection",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+        "/var/tmp/gdev-v02-k11e1dl2/scripts/validate_collection.py"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/collection.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/collection.log"
+      ]
+    },
+    {
+      "name": "skill-validator",
+      "requirement": "optional",
+      "status": "not-run",
+      "reason": "未指定外部官方校验器；仓库标准校验由 collection 执行",
+      "command": [],
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/skill-validator.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/skill-validator.log"
+      ]
+    },
+    {
+      "name": "engine-version",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--version"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engine-version.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engine-version.log"
+      ]
+    },
+    {
+      "name": "contract",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+        "/var/tmp/gdev-v02-k11e1dl2/skills/gdev-verify/scripts/check_project.py",
+        "check",
+        "--project",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/reward",
+        "--engine-version",
+        "4.4.1.stable.official.49a5bc7b6"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/contract.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/contract.log"
+      ]
+    },
+    {
+      "name": "engine-import",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/reward",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engine-import.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engine-import.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engine-import.log",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engine-import.engine.log"
+      ]
+    },
+    {
+      "name": "engine-runtime",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/reward",
+        "--script",
+        "res://validate.gd",
+        "--log-file",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engine-runtime.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "RESULT: 0 failure(s)",
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engine-runtime.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engine-runtime.log",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engine-runtime.engine.log"
+      ]
+    },
+    {
+      "name": "asset-import",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/reward",
+        "--script",
+        "res://check_asset.gd",
+        "--log-file",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/asset-import.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "ASSET_IMPORT_PASS",
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/asset-import.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/asset-import.log",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/asset-import.engine.log"
+      ]
+    },
+    {
+      "name": "with-skills-import",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/with-skills",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/with-skills-import.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/with-skills-import.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/with-skills-import.log",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/with-skills-import.engine.log"
+      ]
+    },
+    {
+      "name": "with-skills-runtime",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/with-skills",
+        "--script",
+        "res://tests/smoke.gd",
+        "--log-file",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/with-skills-runtime.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "RESULT: 56 checks; 0 failures",
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/with-skills-runtime.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/with-skills-runtime.log",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/with-skills-runtime.engine.log"
+      ]
+    },
+    {
+      "name": "coexist-runtime",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/with-skills",
+        "--script",
+        "/var/tmp/gdev-v02-k11e1dl2/tests/results/with-skills/evidence/coexist_smoke.gd",
+        "--log-file",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/coexist-runtime.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "RESULT: 11 checks; PASS",
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/coexist-runtime.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/coexist-runtime.log",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/coexist-runtime.engine.log"
+      ]
+    },
+    {
+      "name": "repair-import",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/repair",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/repair-import.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/repair-import.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/repair-import.log",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/repair-import.engine.log"
+      ]
+    },
+    {
+      "name": "repair-runtime",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/repair",
+        "--script",
+        "res://validate.gd",
+        "--log-file",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/repair-runtime.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "RESULT: 0 failure(s)",
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/repair-runtime.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/repair-runtime.log",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/repair-runtime.engine.log"
+      ]
+    },
+    {
+      "name": "engineering-headless",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+        "/var/tmp/gdev-v02-k11e1dl2/skills/gdev-verify/scripts/inspect_project.py",
+        "--project",
+        "/var/tmp/gdev-v02-k11e1dl2/tests/fixtures/engineering",
+        "--godot",
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--output",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engineering-headless"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engineering-headless.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/engineering-headless.log"
+      ]
+    },
+    {
+      "name": "render-capture",
+      "requirement": "optional",
+      "status": "not-run",
+      "reason": "未请求桌面渲染；无截图或渲染验证通过声明",
+      "command": [],
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/render-capture.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/render-capture.log"
+      ]
+    },
+    {
+      "name": "mutant-import",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/mutant-shared-state",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/mutant-import.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/mutant-import.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/mutant-import.log",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/mutant-import.engine.log"
+      ]
+    },
+    {
+      "name": "mutant-shared-state",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/mutant-shared-state",
+        "--script",
+        "res://validate.gd",
+        "--log-file",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/mutant-shared-state.engine.log"
+      ],
+      "exit_code": 1,
+      "expected_failure": true,
+      "marker": "FAIL: Enter claims only focused reward",
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/mutant-shared-state.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/mutant-shared-state.log",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/mutant-shared-state.engine.log"
+      ]
+    },
+    {
+      "name": "export",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/projects/reward",
+        "--export-debug",
+        "CI Test",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export/reward.x86_64",
+        "--log-file",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export.log",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export.engine.log"
+      ]
+    },
+    {
+      "name": "export-startup",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export/reward.x86_64",
+        "--headless",
+        "--quit-after",
+        "20",
+        "--log-file",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export-startup.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export-startup.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export-startup.log",
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/export-startup.engine.log"
+      ]
+    },
+    {
+      "name": "source-unchanged",
+      "requirement": "required",
+      "status": "pass",
+      "reason": "来源工程及工具输入哈希保持一致",
+      "command": [],
+      "log": "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/source-unchanged.log",
+      "evidence": [
+        "/var/tmp/gdev-v02-k11e1dl2/.work/ci/linux-4.4.1-serial/source-unchanged.log"
+      ]
+    }
+  ],
+  "limitations": [
+    "静态通过不代表引擎/视觉/物理设备验证",
+    "headless 帧时间仅作逻辑回归",
+    "本机可执行导出不代表签名、认证或商店审核"
+  ],
+  "environment": {
+    "python": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]",
+    "platform": "linux",
+    "os": "posix",
+    "packages": {
+      "PyYAML": "6.0.2",
+      "jsonschema": "4.23.0",
+      "attrs": "24.2.0",
+      "jsonschema-specifications": "2024.10.1",
+      "referencing": "0.35.1",
+      "rpds-py": "0.22.3"
+    }
+  }
+}

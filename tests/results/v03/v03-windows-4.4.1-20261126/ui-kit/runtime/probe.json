@@ -1,0 +1,474 @@
+{
+	"not_checked": [
+		"properties: no explicit declarations",
+		"performance: no declared budget"
+	],
+	"results": [
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://kit_theme.tres"
+		},
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://kit/blade.png"
+		},
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://kit/disabled.png"
+		},
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://kit/focus.png"
+		},
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://kit/hover.png"
+		},
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://kit/normal.png"
+		},
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://kit/panel.png"
+		},
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://kit/pressed.png"
+		},
+		{
+			"applicability": "required",
+			"evidence": "实例化并进入场景树，等待3次process_frame及60ms；未覆盖所有游戏状态",
+			"rule": "runtime-scene",
+			"status": "pass",
+			"target": "res://main.tscn"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(107.0, 84.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(816.0, 84.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Title:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Title:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(355.0, 84.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(816.0, 84.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Title:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Title:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": "程序焦点获取；物理键盘/手柄路径需人工验证",
+			"rule": "runtime-ui-focus",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Blade:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(300.0, 82.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(300.0, 82.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Blade:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Blade:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": "程序焦点获取；物理键盘/手柄路径需人工验证",
+			"rule": "runtime-ui-focus",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Blade:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(300.0, 82.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(300.0, 82.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Blade:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Blade:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(300.0, 82.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(300.0, 82.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Prism:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Prism:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(300.0, 82.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(300.0, 82.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Prism:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Prism:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(138.0, 54.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(300.0, 54.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Requirement:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Requirement:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(235.0, 54.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(300.0, 54.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Requirement:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Items/Requirement:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(106.0, 54.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(486.0, 54.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Details/Name:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Details/Name:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(235.0, 54.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(486.0, 54.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Details/Name:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Details/Name:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(1.0, 54.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(486.0, 54.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Details/Mechanics:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Details/Mechanics:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(1.0, 111.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(486.0, 111.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Details/Mechanics:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Details/Mechanics:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(1.0, 54.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(486.0, 54.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Details/Flavor:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Details/Flavor:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(1.0, 54.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(486.0, 54.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Details/Flavor:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Body/Details/Flavor:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": "程序焦点获取；物理键盘/手柄路径需人工验证",
+			"rule": "runtime-ui-focus",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Actions/Equip:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(78.0, 82.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(558.0, 82.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Actions/Equip:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Actions/Equip:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": "程序焦点获取；物理键盘/手柄路径需人工验证",
+			"rule": "runtime-ui-focus",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Actions/Equip:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(118.0, 82.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(558.0, 82.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Actions/Equip:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Actions/Equip:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": "程序焦点获取；物理键盘/手柄路径需人工验证",
+			"rule": "runtime-ui-focus",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Actions/Back:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(240.0, 82.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(240.0, 82.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Actions/Back:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Actions/Back:en"
+		},
+		{
+			"applicability": "required",
+			"evidence": "程序焦点获取；物理键盘/手柄路径需人工验证",
+			"rule": "runtime-ui-focus",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Actions/Back:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"minimum": "(240.0, 82.0)",
+				"scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+				"size": "(240.0, 82.0)"
+			},
+			"rule": "runtime-ui-fit",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Actions/Back:de"
+		},
+		{
+			"applicability": "required",
+			"evidence": {
+				"missing": []
+			},
+			"rule": "runtime-ui-glyph",
+			"status": "pass",
+			"target": "res://main.tscn:Panel/Columns/Actions/Back:de"
+		}
+	],
+	"user_data_dir": "D:/gameMaker/GameDevSkills/.work/ci/v03-windows-4.4.1-20261126/ui-kit/runtime/user/APPDATA/Godot/app_userdata/OriginalUiKitFixture"
+}

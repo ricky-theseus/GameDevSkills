@@ -1,0 +1,491 @@
+{
+  "review_date": "2026-11-26",
+  "timezone": "Asia/Shanghai",
+  "comparison_target": "GameDevSkills 0.3",
+  "inspection_scope": "Selected upstream documentation, implementation and test source inspection; retrieved-file inventory is not a whole-repository audit.",
+  "upstream_tests_executed": false,
+  "providers_called": false,
+  "user_level_install_performed": false,
+  "sprite_gen_identity_assumption": "aldegad/sprite-gen",
+  "projects": [
+    {
+      "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "branch": "main",
+      "sha": "c6ca6c41c839b68319ffc08430b99ab768debc32",
+      "commit_date": "2026-11-12T07:38:53Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "truncated": false,
+      "paths": 504,
+      "id": "awesome"
+    },
+    {
+      "repo": "htdt/godogen",
+      "branch": "master",
+      "sha": "07eaa1d11e82dc15bfdee1fcda994ec09cb6d965",
+      "commit_date": "2026-11-21T19:59:19Z",
+      "license": "MIT",
+      "archived": false,
+      "truncated": false,
+      "paths": 31,
+      "id": "godogen"
+    },
+    {
+      "repo": "shinyobjectz/raea",
+      "branch": "main",
+      "sha": "64d97bac8fe72b6dbccba3d90bfd84d1d2453654",
+      "commit_date": "2026-11-26T00:30:14Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "truncated": false,
+      "paths": 8207,
+      "id": "raea",
+      "license_from_file": "FSL-1.1-ALv2",
+      "license_file": "LICENSE"
+    },
+    {
+      "repo": "aldegad/sprite-gen",
+      "branch": "main",
+      "sha": "bb3be7b127d46de237e0b4e03f026be4fd207da6",
+      "commit_date": "2026-11-21T12:10:32Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "truncated": false,
+      "paths": 771,
+      "id": "sprite-gen"
+    },
+    {
+      "repo": "Donchitos/Claude-Code-Game-Studios",
+      "branch": "main",
+      "sha": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
+      "commit_date": "2026-11-09T12:39:37Z",
+      "license": "MIT",
+      "archived": false,
+      "truncated": false,
+      "paths": 967,
+      "id": "studios"
+    }
+  ],
+  "retrieved_files": [
+    {
+      "project": "awesome",
+      "path": ".github/workflows/ci.yml",
+      "url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/c6ca6c41c839b68319ffc08430b99ab768debc32/.github/workflows/ci.yml",
+      "bytes": 2226,
+      "sha256": "0b58732d7dde08727f1c879ab617b7196fb705e9241b69113c98321419ebbd9b"
+    },
+    {
+      "project": "awesome",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/c6ca6c41c839b68319ffc08430b99ab768debc32/README.md",
+      "bytes": 26065,
+      "sha256": "89438e11b098bec4ec9c484da5d1759426137969a8657609ccc8e350272a5714"
+    },
+    {
+      "project": "awesome",
+      "path": "evals/RESULTS.md",
+      "url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/c6ca6c41c839b68319ffc08430b99ab768debc32/evals/RESULTS.md",
+      "bytes": 3659,
+      "sha256": "546636b3e81d6db8d7c721cbe40e0702f321cbe83629774e7e340e01a8d8f681"
+    },
+    {
+      "project": "awesome",
+      "path": "router/SKILL.md",
+      "url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/c6ca6c41c839b68319ffc08430b99ab768debc32/router/SKILL.md",
+      "bytes": 26025,
+      "sha256": "6b2002d7c2b729c052dd993c8cc755c7c3f79e960a47347ab27b214bb92f9c3c"
+    },
+    {
+      "project": "awesome",
+      "path": "scripts/run-trigger-evals.py",
+      "url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/c6ca6c41c839b68319ffc08430b99ab768debc32/scripts/run-trigger-evals.py",
+      "bytes": 20883,
+      "sha256": "9f64a4dfa01fb484d4bba8c06041f0cc630bfacaebf3ba8b6dc98af4937e226f"
+    },
+    {
+      "project": "awesome",
+      "path": "skills/disciplines/create-game-assets/SKILL.md",
+      "url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/c6ca6c41c839b68319ffc08430b99ab768debc32/skills/disciplines/create-game-assets/SKILL.md",
+      "bytes": 12624,
+      "sha256": "6e023c9f98b1cb292972c05803b624bc8820ca17919176384b2b707c48e53194"
+    },
+    {
+      "project": "awesome",
+      "path": "skills/disciplines/create-game-assets/assets/asset-manifest.json",
+      "url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/c6ca6c41c839b68319ffc08430b99ab768debc32/skills/disciplines/create-game-assets/assets/asset-manifest.json",
+      "bytes": 969,
+      "sha256": "6cce05638c11b80eb5c8f776cf187f479a2579f1a1729b0970b1cc8e5fab4c8e"
+    },
+    {
+      "project": "awesome",
+      "path": "skills/disciplines/create-game-assets/references/art-direction.md",
+      "url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/c6ca6c41c839b68319ffc08430b99ab768debc32/skills/disciplines/create-game-assets/references/art-direction.md",
+      "bytes": 3876,
+      "sha256": "19b2ccb827eae0c6c4cd3648ab7febb82e44706bef8515f2e8912de23dec0a5c"
+    },
+    {
+      "project": "awesome",
+      "path": "skills/disciplines/create-game-assets/scripts/asset_report.py",
+      "url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/c6ca6c41c839b68319ffc08430b99ab768debc32/skills/disciplines/create-game-assets/scripts/asset_report.py",
+      "bytes": 5392,
+      "sha256": "99f4b38f9c4fe036f97ab1d4effd7f6931b62d24a90330a5a2f5ae71e7d1a77c"
+    },
+    {
+      "project": "awesome",
+      "path": "skills/disciplines/create-game-assets/scripts/build_preview_sheet.py",
+      "url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/c6ca6c41c839b68319ffc08430b99ab768debc32/skills/disciplines/create-game-assets/scripts/build_preview_sheet.py",
+      "bytes": 3353,
+      "sha256": "002a550a7b5fac6d8815078a72afc249dd828c40d975b2323223fc770118c64b"
+    },
+    {
+      "project": "awesome",
+      "path": "skills/disciplines/game-ui-ux/SKILL.md",
+      "url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/c6ca6c41c839b68319ffc08430b99ab768debc32/skills/disciplines/game-ui-ux/SKILL.md",
+      "bytes": 10144,
+      "sha256": "69140650cd9a28dc208bd1540358f47829aabb3f0834311c3d39b7a451e8b163"
+    },
+    {
+      "project": "awesome",
+      "path": "tests/test_asset_tools.py",
+      "url": "https://raw.githubusercontent.com/gamedev-skills/awesome-gamedev-agent-skills/c6ca6c41c839b68319ffc08430b99ab768debc32/tests/test_asset_tools.py",
+      "bytes": 3764,
+      "sha256": "17a332fc1fa0ba70ade6531fa9174c305999faa8e5e0f6ec2a8054f4b9c3c587"
+    },
+    {
+      "project": "godogen",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/htdt/godogen/07eaa1d11e82dc15bfdee1fcda994ec09cb6d965/README.md",
+      "bytes": 4322,
+      "sha256": "8d628344c54415a2cde3fca3ba2fad860e573d905d2fa46f32b1225b33451fe5"
+    },
+    {
+      "project": "godogen",
+      "path": "skills/asset-gen/SKILL.md",
+      "url": "https://raw.githubusercontent.com/htdt/godogen/07eaa1d11e82dc15bfdee1fcda994ec09cb6d965/skills/asset-gen/SKILL.md",
+      "bytes": 7617,
+      "sha256": "9a5f63041c3eb6d202f3c0577afc7495dfd2fe7518f71d8bd64caada2828c1ec"
+    },
+    {
+      "project": "godogen",
+      "path": "skills/asset-gen/scripts/asset_gen.py",
+      "url": "https://raw.githubusercontent.com/htdt/godogen/07eaa1d11e82dc15bfdee1fcda994ec09cb6d965/skills/asset-gen/scripts/asset_gen.py",
+      "bytes": 31744,
+      "sha256": "108f2e3618ac35fddab262b680ed23c0a195bd6d140d33e16c00181bdcbeb987"
+    },
+    {
+      "project": "godogen",
+      "path": "skills/asset-gen/scripts/find_loop_frame.py",
+      "url": "https://raw.githubusercontent.com/htdt/godogen/07eaa1d11e82dc15bfdee1fcda994ec09cb6d965/skills/asset-gen/scripts/find_loop_frame.py",
+      "bytes": 4442,
+      "sha256": "1a614b32977cd49eab3392b1765168bfb5ed0aa577a8a21c147a427fc383a4fb"
+    },
+    {
+      "project": "godogen",
+      "path": "skills/asset-gen/scripts/grid_slice.py",
+      "url": "https://raw.githubusercontent.com/htdt/godogen/07eaa1d11e82dc15bfdee1fcda994ec09cb6d965/skills/asset-gen/scripts/grid_slice.py",
+      "bytes": 1941,
+      "sha256": "55afb459d2e3e069bc49fb63966c709179ab4359c0cef8332a7452d37aa9c6f9"
+    },
+    {
+      "project": "godogen",
+      "path": "skills/engine-guide/SKILL.md",
+      "url": "https://raw.githubusercontent.com/htdt/godogen/07eaa1d11e82dc15bfdee1fcda994ec09cb6d965/skills/engine-guide/SKILL.md",
+      "bytes": 5152,
+      "sha256": "c49519b8ff1923cfd4a62f3f7a967f94421f577ec14b7dd0ed9adfe6fd48ba20"
+    },
+    {
+      "project": "godogen",
+      "path": "skills/engine-guide/godot.md",
+      "url": "https://raw.githubusercontent.com/htdt/godogen/07eaa1d11e82dc15bfdee1fcda994ec09cb6d965/skills/engine-guide/godot.md",
+      "bytes": 5847,
+      "sha256": "1d3975055279ca265a53f9d206eeb1b9c2566a43c5f95702aabe21da52f9943e"
+    },
+    {
+      "project": "raea",
+      "path": ".github/workflows/ci.yml",
+      "url": "https://raw.githubusercontent.com/shinyobjectz/raea/64d97bac8fe72b6dbccba3d90bfd84d1d2453654/.github/workflows/ci.yml",
+      "bytes": 5819,
+      "sha256": "c20edbf41ca5391ea104d1e0699fb5af467833a589f9797bacdee32ce914416d"
+    },
+    {
+      "project": "raea",
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/shinyobjectz/raea/64d97bac8fe72b6dbccba3d90bfd84d1d2453654/LICENSE",
+      "bytes": 3744,
+      "sha256": "fe3ce8198545420f93b83a2fd02e6fff4a4414ffcb2309df50878adf39d1c392"
+    },
+    {
+      "project": "raea",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/shinyobjectz/raea/64d97bac8fe72b6dbccba3d90bfd84d1d2453654/README.md",
+      "bytes": 11217,
+      "sha256": "1442a0c1f82ac9ffa59c9d08b2851345abd4459dbeb7bf7afef3df52aa7f9f32"
+    },
+    {
+      "project": "raea",
+      "path": "docs/manual/reference/cli/export-game.md",
+      "url": "https://raw.githubusercontent.com/shinyobjectz/raea/64d97bac8fe72b6dbccba3d90bfd84d1d2453654/docs/manual/reference/cli/export-game.md",
+      "bytes": 2338,
+      "sha256": "56af7968c6fe91644864aacd9636a7e93e01a5cb8c8e26411757e3c2ca327820"
+    },
+    {
+      "project": "raea",
+      "path": "docs/manual/reference/cli/render.md",
+      "url": "https://raw.githubusercontent.com/shinyobjectz/raea/64d97bac8fe72b6dbccba3d90bfd84d1d2453654/docs/manual/reference/cli/render.md",
+      "bytes": 11171,
+      "sha256": "45c984344c0b862421885080561995a5058784a14e21388f3d6f4334a7035c8d"
+    },
+    {
+      "project": "raea",
+      "path": "runtime/input/src/replay.rs",
+      "url": "https://raw.githubusercontent.com/shinyobjectz/raea/64d97bac8fe72b6dbccba3d90bfd84d1d2453654/runtime/input/src/replay.rs",
+      "bytes": 8813,
+      "sha256": "f2af7995184a27c43ba9b46dd38bdc2beb63d63fa0ab4d333b75eb81449e041e"
+    },
+    {
+      "project": "raea",
+      "path": "sdk/godot/README.md",
+      "url": "https://raw.githubusercontent.com/shinyobjectz/raea/64d97bac8fe72b6dbccba3d90bfd84d1d2453654/sdk/godot/README.md",
+      "bytes": 3330,
+      "sha256": "c619b21fc8babad725193ec611d842718e958e8fbc072d0507ddc223f22783e8"
+    },
+    {
+      "project": "raea",
+      "path": "sdk/godot/build/verify.sh",
+      "url": "https://raw.githubusercontent.com/shinyobjectz/raea/64d97bac8fe72b6dbccba3d90bfd84d1d2453654/sdk/godot/build/verify.sh",
+      "bytes": 1413,
+      "sha256": "943af328952cafac5c7309d1038c92ec5846d7ca369a1317f77247203e52f37f"
+    },
+    {
+      "project": "raea",
+      "path": "sdk/ui/conformance/README.md",
+      "url": "https://raw.githubusercontent.com/shinyobjectz/raea/64d97bac8fe72b6dbccba3d90bfd84d1d2453654/sdk/ui/conformance/README.md",
+      "bytes": 4356,
+      "sha256": "c44000800ee3818f72b58f93c09db1152a856d4b0d5a10f61f22cb1183a66dab"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/README.md",
+      "bytes": 15410,
+      "sha256": "41f51775b66faf64aee9ee1885ae42268f0e87f07fb8d799fb3791288558d323"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "SKILL.md",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/SKILL.md",
+      "bytes": 22795,
+      "sha256": "61a6f2718a0cfa51e2433ffb9cdb2d9c32eafc4aa57e5f6d8f3bb4151e773600"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "docs/atlas-workflow.md",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/docs/atlas-workflow.md",
+      "bytes": 3783,
+      "sha256": "ee52fa0b0d8c61250d74e806261dc06f69dd8f376ab22652467545ab24ed34c4"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "docs/chroma-alpha.md",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/docs/chroma-alpha.md",
+      "bytes": 46203,
+      "sha256": "795340c9a7317941988d9b5d28df26e37b0104484fe9f8238b4baa050a33fe8a"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "docs/curation.md",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/docs/curation.md",
+      "bytes": 14447,
+      "sha256": "17d4153945d28db82ed6752e09c7be5e8a5330c5a1d2c2280801e51a1f416e6c"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "docs/locomotion-curation.md",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/docs/locomotion-curation.md",
+      "bytes": 3676,
+      "sha256": "0f9221bf9ba2e53a6dd9015f1e82f8fe6fb7f97fdd8df1dd1d1dfd72ee0172bc"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "docs/pixel-unfake.md",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/docs/pixel-unfake.md",
+      "bytes": 23838,
+      "sha256": "d383c734924e38e3b25298b3e155fd1c0d9c731cde0eeecfd711c8a38493851e"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "docs/run-contract.md",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/docs/run-contract.md",
+      "bytes": 58026,
+      "sha256": "7c8863e3b02a597b14594c65dda0bfc41405c48a366f6ec11bedb096dea7a165"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "docs/user-workflow.md",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/docs/user-workflow.md",
+      "bytes": 6410,
+      "sha256": "0b0550bd792794feb5346d1bca388d6288aabd5341bed04ab9db686d877d031e"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "scripts/export_aseprite.py",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/scripts/export_aseprite.py",
+      "bytes": 484,
+      "sha256": "6a4899fca86308dcf2e55a24572bb19d95e6ee99129e0c4e051ae2ef66498c53"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "scripts/score_sprite_run.py",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/scripts/score_sprite_run.py",
+      "bytes": 455,
+      "sha256": "eb5a9358a365a01fedc659f73ea5e38a4ea0020bb2fe72e78f8b9cc2f97aa80c"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "sprite_gen/compose/export_aseprite.py",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/sprite_gen/compose/export_aseprite.py",
+      "bytes": 9748,
+      "sha256": "0f57566b35ff7d08a4e7da7f73ce78618613133beffd86842011723473d34cf8"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "sprite_gen/qa/score.py",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/sprite_gen/qa/score.py",
+      "bytes": 6593,
+      "sha256": "82cf84ea71145447c521763b14fc4fe1c157854f1da3fb17b01061e2bff6403d"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "tests/compose/test_export_aseprite.py",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/tests/compose/test_export_aseprite.py",
+      "bytes": 5049,
+      "sha256": "463bc480aec87e89f75a3795a6803702113ddc89e14a94fed5831e427c977cbf"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "tests/curate/test_logical_height_contract.py",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/tests/curate/test_logical_height_contract.py",
+      "bytes": 8748,
+      "sha256": "7857e06f1adf7a4c9c1ad83e0b6ad03316e1f7b05e8d262d5185c486ea866ddc"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "tests/curate/test_pixel_unfake_migration.py",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/tests/curate/test_pixel_unfake_migration.py",
+      "bytes": 16038,
+      "sha256": "eca2214f3cd031851cf963fbb8c1fa35bbc1839a9ef5fdd43ded4e4c0f159444"
+    },
+    {
+      "project": "sprite-gen",
+      "path": "tests/curate/test_snap_phase_policy.py",
+      "url": "https://raw.githubusercontent.com/aldegad/sprite-gen/bb3be7b127d46de237e0b4e03f026be4fd207da6/tests/curate/test_snap_phase_policy.py",
+      "bytes": 4761,
+      "sha256": "25f2df767e9207b4ea3430d1684dbc931264636285d06c0ea5a263bcade6da0a"
+    },
+    {
+      "project": "studios",
+      "path": ".claude/docs/templates/game-brief.md",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/docs/templates/game-brief.md",
+      "bytes": 7074,
+      "sha256": "45a11e23d0de86dba737e5167606f06db2b6fdb02016cead9aeac49e2e27372c"
+    },
+    {
+      "project": "studios",
+      "path": ".claude/hooks/validate-assets.sh",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/hooks/validate-assets.sh",
+      "bytes": 8814,
+      "sha256": "ea1a5d4b39812a873d6cd3cec7a7ff8f0294e1804440a37cd126ffac3a162b2c"
+    },
+    {
+      "project": "studios",
+      "path": ".claude/skills/art-bible/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/skills/art-bible/SKILL.md",
+      "bytes": 25726,
+      "sha256": "52840ec169b256ccee0a320d2b65a8ec676bdf05afa1450c2ab3c2d25934d682"
+    },
+    {
+      "project": "studios",
+      "path": ".claude/skills/art-bible/references/lens-art-director.md",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/skills/art-bible/references/lens-art-director.md",
+      "bytes": 4215,
+      "sha256": "db431cde424bd1dd439e3c6797c388e8859c939c8c1b72b4bca95b285adb7b71"
+    },
+    {
+      "project": "studios",
+      "path": ".claude/skills/art-bible/references/lens-technical-artist.md",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/skills/art-bible/references/lens-technical-artist.md",
+      "bytes": 1486,
+      "sha256": "478e248dfd2cd58767f4529f1270e6b6d27cae2010e3edb9d2e4e46b7c391b36"
+    },
+    {
+      "project": "studios",
+      "path": ".claude/skills/art-bible/references/lens-ux-designer.md",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/skills/art-bible/references/lens-ux-designer.md",
+      "bytes": 1249,
+      "sha256": "a7381144df5014ebbfc115be154924553e9ff1b2397ca1be95b6fa88a2fd9398"
+    },
+    {
+      "project": "studios",
+      "path": ".claude/skills/asset-audit/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/skills/asset-audit/SKILL.md",
+      "bytes": 8235,
+      "sha256": "9aaa056c533cd0d61af1da5332fd26065fbfa6937db4bd117ac0692f8c65a3f4"
+    },
+    {
+      "project": "studios",
+      "path": ".claude/skills/cut/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/skills/cut/SKILL.md",
+      "bytes": 10538,
+      "sha256": "68e9ba619bcfb9e36370bf191b98b25003bad573aa2e1e503820ffbb0cd0d928"
+    },
+    {
+      "project": "studios",
+      "path": ".claude/skills/prototype/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/skills/prototype/SKILL.md",
+      "bytes": 9901,
+      "sha256": "80f4212c6f3081e501a0527d23b88d5989cfa8fe2d9d3f80531162cf96e7a326"
+    },
+    {
+      "project": "studios",
+      "path": ".claude/skills/skill-test/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/skills/skill-test/SKILL.md",
+      "bytes": 28942,
+      "sha256": "8121f3b12ac56e01fa5ea425e179954be9fed3c7538118a5972040a540fb9852"
+    },
+    {
+      "project": "studios",
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/README.md",
+      "bytes": 29935,
+      "sha256": "97e1e304719718c83de08616951eb62144951c5c26d2d290f7cce6519898e423"
+    },
+    {
+      "project": "studios",
+      "path": "project.yaml",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/project.yaml",
+      "bytes": 1168,
+      "sha256": "91761faf7566aa56238fce765823ff79dfc7f56182846a96ff7f0774fd679a58"
+    },
+    {
+      "project": "studios",
+      "path": "studio-tests/README.md",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/studio-tests/README.md",
+      "bytes": 8341,
+      "sha256": "6fa5c47bca7ba52267820e4b6b6140612b981e05d93f78ed4f998b8d6607ef42"
+    },
+    {
+      "project": "studios",
+      "path": "studio-tests/quality-rubric.md",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/studio-tests/quality-rubric.md",
+      "bytes": 15770,
+      "sha256": "afaf5386e79cdb65d1f08795e52b6afbd89e9777c2794b1da09a1cbc1ef4f5e7"
+    },
+    {
+      "project": "studios",
+      "path": "studio-tests/skills/analysis/asset-audit.md",
+      "url": "https://raw.githubusercontent.com/Donchitos/Claude-Code-Game-Studios/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/studio-tests/skills/analysis/asset-audit.md",
+      "bytes": 15325,
+      "sha256": "5c014a16b408f263d320c422a005c5434c167a4fd841bfd7a623aee49ff3e42b"
+    }
+  ]
+}

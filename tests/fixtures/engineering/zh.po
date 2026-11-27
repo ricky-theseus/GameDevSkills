@@ -1,0 +1,6 @@
+msgid ""
+msgstr ""
+"Language: zh\n"
+
+msgid "CONTINUE"
+msgstr "Continue with the deliberately extended translated label"

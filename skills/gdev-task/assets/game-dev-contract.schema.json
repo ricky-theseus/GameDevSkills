@@ -1,0 +1,511 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gamedevskills.local/game-dev-contract.schema.json",
+  "title": "GameDevSkills 项目契约 v1（0.3 扩展）",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1
+    },
+    "engine_version": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^4\\.[0-9]+\\.[0-9]+(?:[.-][A-Za-z0-9_.+-]+)?$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "expected_settings": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[^/\\s]+/.+$"
+      },
+      "additionalProperties": {
+        "type": [
+          "string",
+          "number",
+          "boolean"
+        ]
+      }
+    },
+    "pixel": {
+      "type": "object",
+      "properties": {
+        "native_unit_px": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "viewport": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scale_policy": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "font_policy": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "camera_policy": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "pixel_profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "palette": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "maxLength": 7
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "max_visible_colors": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "alpha_policy": {
+            "enum": [
+              "binary",
+              "opaque",
+              "any"
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "palette",
+          "max_visible_colors",
+          "alpha_policy"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "license": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "size": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "frame_size": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "pixel_profile": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "source_path": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "pivot": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "import_settings": {
+            "type": "object",
+            "propertyNames": {
+              "type": "string",
+              "pattern": "^[^/\\s]+/.+$"
+            },
+            "additionalProperties": {
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ]
+            }
+          },
+          "frames": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "rect": {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  ],
+                  "items": false,
+                  "minItems": 4,
+                  "maxItems": 4
+                },
+                "duration_ms": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              },
+              "required": [
+                "rect",
+                "duration_ms"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          }
+        },
+        "required": [
+          "path",
+          "source",
+          "license"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "exceptions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rule": {
+            "enum": [
+              "setting-value",
+              "asset-size",
+              "asset-grid"
+            ]
+          },
+          "target": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "rule",
+          "target",
+          "reason",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "translations": {
+      "type": "object",
+      "properties": {
+        "po_files": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "required_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "uniqueItems": true
+        },
+        "check_placeholders": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "po_files"
+      ],
+      "additionalProperties": false
+    },
+    "dependencies": {
+      "type": "object",
+      "properties": {
+        "modules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "path": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "allow": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "name",
+              "path",
+              "allow"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "modules"
+      ],
+      "additionalProperties": false
+    },
+    "runtime": {
+      "type": "object",
+      "properties": {
+        "scenes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^res://(?:[^./\\\\:\\s][^/\\\\:]*?/)*[^./\\\\:\\s][^/\\\\:]*$"
+          },
+          "uniqueItems": true
+        },
+        "properties": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "scene": {
+                "type": "string",
+                "pattern": "^res://(?:[^./\\\\:\\s][^/\\\\:]*?/)*[^./\\\\:\\s][^/\\\\:]*$"
+              },
+              "node": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "property": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "expected": {}
+            },
+            "required": [
+              "scene",
+              "node",
+              "property",
+              "expected"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "ui": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "scene": {
+                "type": "string",
+                "pattern": "^res://(?:[^./\\\\:\\s][^/\\\\:]*?/)*[^./\\\\:\\s][^/\\\\:]*$"
+              },
+              "node": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "locales": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "require_focus": {
+                "type": "boolean"
+              },
+              "require_fit": {
+                "type": "boolean"
+              },
+              "glyphs": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "scene",
+              "node"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "performance": {
+          "type": "object",
+          "properties": {
+            "scene": {
+              "type": "string",
+              "pattern": "^res://(?:[^./\\\\:\\s][^/\\\\:]*?/)*[^./\\\\:\\s][^/\\\\:]*$"
+            },
+            "frames": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "warmup_frames": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "max_frame_p95_ms": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "max_memory_mb": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          },
+          "required": [
+            "scene"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version"
+  ],
+  "additionalProperties": false
+}

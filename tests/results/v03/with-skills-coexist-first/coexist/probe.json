@@ -1,0 +1,133 @@
+{
+  "buttons": [
+    {
+      "focus_mode": 2,
+      "path": "Center/Panel/Box/Choose",
+      "styles": {
+        "disabled": {
+          "texture": "res://ui/kit/button_pressed.png",
+          "type": "StyleBoxTexture"
+        },
+        "focus": {
+          "texture": "res://ui/kit/focus.png",
+          "type": "StyleBoxTexture"
+        },
+        "hover": {
+          "texture": "res://ui/kit/button.png",
+          "type": "StyleBoxTexture"
+        },
+        "normal": {
+          "texture": "res://ui/kit/button.png",
+          "type": "StyleBoxTexture"
+        },
+        "pressed": {
+          "texture": "res://ui/kit/button_pressed.png",
+          "type": "StyleBoxTexture"
+        }
+      }
+    },
+    {
+      "focus_mode": 2,
+      "path": "Center/Panel/Box/Back",
+      "styles": {
+        "disabled": {
+          "texture": "res://ui/kit/button_pressed.png",
+          "type": "StyleBoxTexture"
+        },
+        "focus": {
+          "texture": "res://ui/kit/focus.png",
+          "type": "StyleBoxTexture"
+        },
+        "hover": {
+          "texture": "res://ui/kit/button.png",
+          "type": "StyleBoxTexture"
+        },
+        "normal": {
+          "texture": "res://ui/kit/button.png",
+          "type": "StyleBoxTexture"
+        },
+        "pressed": {
+          "texture": "res://ui/kit/button_pressed.png",
+          "type": "StyleBoxTexture"
+        }
+      }
+    }
+  ],
+  "focus_owner": "Center/Panel/Box/Choose",
+  "locales": {
+    "en": [
+      {
+        "path": "Center/Panel/Box/Title",
+        "text": "POTION_NAME",
+        "translated": "Ember Tonic",
+        "type": "Label",
+        "visible": true
+      },
+      {
+        "path": "Center/Panel/Box/Effect",
+        "text": "Restores 12 health",
+        "translated": "Restores 12 health",
+        "type": "Label",
+        "visible": true
+      },
+      {
+        "path": "Center/Panel/Box/Status",
+        "text": "No potion selected",
+        "translated": "No potion selected",
+        "type": "Label",
+        "visible": true
+      },
+      {
+        "path": "Center/Panel/Box/Choose",
+        "text": "Choose",
+        "translated": "Choose",
+        "type": "Button",
+        "visible": true
+      },
+      {
+        "path": "Center/Panel/Box/Back",
+        "text": "CANCEL",
+        "translated": "Back",
+        "type": "Button",
+        "visible": true
+      }
+    ],
+    "zh_CN": [
+      {
+        "path": "Center/Panel/Box/Title",
+        "text": "POTION_NAME",
+        "translated": "余烬药剂",
+        "type": "Label",
+        "visible": true
+      },
+      {
+        "path": "Center/Panel/Box/Effect",
+        "text": "恢复 12 点生命",
+        "translated": "恢复 12 点生命",
+        "type": "Label",
+        "visible": true
+      },
+      {
+        "path": "Center/Panel/Box/Status",
+        "text": "尚未选择药剂",
+        "translated": "尚未选择药剂",
+        "type": "Label",
+        "visible": true
+      },
+      {
+        "path": "Center/Panel/Box/Choose",
+        "text": "选择",
+        "translated": "选择",
+        "type": "Button",
+        "visible": true
+      },
+      {
+        "path": "Center/Panel/Box/Back",
+        "text": "CANCEL",
+        "translated": "返回",
+        "type": "Button",
+        "visible": true
+      }
+    ]
+  }
+}

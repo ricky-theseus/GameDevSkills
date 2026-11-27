@@ -1,0 +1,3 @@
+已完成面板布局、按钮状态、选择/返回反馈及中英文文案，复用现有美术，未新增玩法。
+
+Godot 4.4.1 可执行检查为 `failures=0`，已查看实际渲染截图。环境错误、字体依赖及返回信号接入边界均记录在 [result.md](D:/gameMaker/GameDevSkills/.work/v03-behavior-20261126/coexist/project/result.md)。

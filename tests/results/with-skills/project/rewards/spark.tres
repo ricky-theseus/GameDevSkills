@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="RewardConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://rewards/reward_config.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+reward_id = &"spark"
+title_key = &"REWARD_NAME"
+amount = 10
+color = Color(1, 0.796, 0.4, 1)

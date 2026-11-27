@@ -1,0 +1,130 @@
+{
+  "date": "2026-11-25",
+  "method": "read-only source review; peer test claims not executed",
+  "peers": [
+    {
+      "repo": "fernforestgames/agent-skill-godot",
+      "sha": "e584a973fcf0590a4cbc6697fa5daa3d11585dbe",
+      "commit_date": "2026-01-14T12:03:35Z",
+      "default_branch": "main",
+      "license": "MIT",
+      "inspected_files": [
+        "scripts/check_syntax.sh"
+      ],
+      "additional_web_review": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "repo": "grndctrl/godot-skills",
+      "sha": "9cbc5ca33f6c8012c8763c084194bca8acd48b50",
+      "commit_date": "2026-10-01T11:38:26Z",
+      "default_branch": "main",
+      "license": "MIT",
+      "inspected_files": [
+        "skills/godot-project-organization/SKILL.md"
+      ],
+      "additional_web_review": [
+        "skills/godot-project-organization/scripts/audit_project.py"
+      ]
+    },
+    {
+      "repo": "jame581/GodotPrompter",
+      "sha": "426e8ab597473d1c71a11a04f6f0f2e1182a8e39",
+      "commit_date": "2026-11-14T12:45:48Z",
+      "default_branch": "master",
+      "license": "MIT",
+      "inspected_files": [
+        ".github/workflows/validate.yml",
+        "evals/skill-18-web-export/graders/trigger-skill.md",
+        "evals/skill-18-web-export/prompt.md",
+        "README.md",
+        "skills/assets-pipeline/SKILL.md",
+        "skills/export-pipeline/SKILL.md",
+        "skills/godot-testing/SKILL.md",
+        "skills/responsive-ui/references/pixel-art-setup.md"
+      ]
+    },
+    {
+      "repo": "ziva-sh/godot-skills",
+      "sha": "f3199da6413bc40bfb8733bd0189761c237c64cf",
+      "commit_date": "2026-11-11T13:32:24Z",
+      "default_branch": "main",
+      "license": "MIT",
+      "inspected_files": [
+        "README.md",
+        "skills/godot-4-api-pitfalls/SKILL.md"
+      ],
+      "additional_web_review": [
+        "tests/check_snippets.py"
+      ]
+    }
+  ],
+  "local_source_hashes": {
+    "skills/gdev-assets/SKILL.md": "414979e817814dfe072ee3d71f7ecdd4d02c65911efc723eb476e7fc99275c1a",
+    "skills/gdev-assets/assets/asset-delivery.md": "c4496f85c29410cec8b4bed294e5947603fc4aa545ab7d11ed15ab23e2502fc3",
+    "skills/gdev-godot/SKILL.md": "21ff652ca6ede018e2eb4db6f01602468bf57d38bf349b740be977867f915280",
+    "skills/gdev-godot/references/engineering.md": "a3c27ac0fb1a4c51977c54cde0f83390451fbce485017294af9fdc8ce45fdf5a",
+    "skills/gdev-pixel/SKILL.md": "0f88c7f8b307f2cfbe90ac6ec17333411289d66ac3c293b2da17b97fdff83204",
+    "skills/gdev-pixel/references/pixel-validation.md": "c5c72b2738fac14b665a7616a257b7861545f53d87f8929d1b935bc492a4f4d6",
+    "skills/gdev-task/SKILL.md": "4878df0955200caece1c19650a7c6304a97ae9b37738fa97ca19f89c68488c98",
+    "skills/gdev-task/assets/game-dev-contract.json": "2bb37fb0ef4b31f6b44ba1389e1924c7274d57df1fa92f4110742192c66a0dd0",
+    "skills/gdev-task/references/contract.md": "99f32b254ed8bb4d809c267634dc6d97c055853e008b5e2558752eee95d4b29b",
+    "skills/gdev-ui/SKILL.md": "dc1a4e1eb3b40467ed00c47037c71f434f857f50e15d5b8814e94ddff030c800",
+    "skills/gdev-ui/references/ui-validation.md": "2d457314a187b09ff07fcf2c93a6072ab923b78fdadd5cce5b32cdcd876fc4d4",
+    "skills/gdev-verify/SKILL.md": "9c62aef155dee63c47ee6b829eee416cf9bfac4b551dc2f277101594d8c1c75d",
+    "skills/gdev-verify/references/verification.md": "a9a561e70d02aefcb7a9ed4c2b5a16c14d031cd30e8bd4db496508c4f069b753",
+    "skills/gdev-verify/scripts/check_project.py": "b363a213f1df369fa76485187ec092c489e252807e34fd936edb88a57daf1323",
+    "scripts/manage.py": "6075fab647f7ba83a7359d0b4bbe3186326b37936f98f47f608af47a4b660c4c",
+    "scripts/run_validation.py": "c22ea9ea6b96761028b3dcef2969bd654392a0a8963bfe057be81a77a35cee57",
+    "tests/behavior-cases.md": "c1a18c68d1c562dbaf3b5aa33b74b6a5409933c384eacdb38b20751bc69b6d45",
+    "tests/RESULTS.md": "4d06e1343fa17ff982c7bcebfedd368967914034195cabe5eca5d8d73b563637",
+    "tests/test_tools.py": "18dfcbd845bdc2bff7bc9525cb66c3b719860d47c202f629e67e27bc2902d006",
+    "tests/fixtures/reward/game-dev-contract.json": "58434d2a411e6d15507e0ee12c486f8d325acd912ff5afba4c489101af5d4085",
+    "tests/results/repository-check.json": "6235aeff4f3ae6587d16e1097b25a4eaaff69be830c16d254ec059d18714e221",
+    "tests/results/baseline/baseline-report.md": "a769d8dcf23182f12c17e75e92015e6d0ab300953f24f33f7c7b0fb1f3cf95cb",
+    "tests/results/first-run/summary.json": "e9cef7bcdda9389f37bae5bad36b52bc664872953f25bf0a61b17ee02de10515",
+    "tests/results/latest/fixture-final-contract.json": "1751918462d37882a0416f100f26c0253417a45eef846c879734c84ffbd01727",
+    "tests/results/latest/repair-final-contract.json": "1751918462d37882a0416f100f26c0253417a45eef846c879734c84ffbd01727",
+    "tests/results/latest/summary.json": "3c4a5c71803f6f7867b419e012842cb331e0e626966016b119ddf91f27183095",
+    "tests/results/latest/with-skills-final-contract.json": "1751918462d37882a0416f100f26c0253417a45eef846c879734c84ffbd01727",
+    "tests/results/repair/repair-report.md": "e4956046f9f5aef9085f77544b604becc5f6e8e58f7cbe772f8bcceb5edaf359",
+    "tests/results/repair/routing.json": "1f8ca39aa1c16063864167b677652810679fb39b36bdad72880e5d78196e9026",
+    "tests/results/repair/evidence/after-behavior.command.json": "921178eb42a6e9bc1d60be209853f035365b6cb522536ddd9220f1aac2788294",
+    "tests/results/repair/evidence/after-contract.command.json": "057a99f91de625ce60dfc26248fb1f2a0b05719da73953512a421419d9de3514",
+    "tests/results/repair/evidence/after-hashes.json": "ce5babb13cb0e8e6edce56dc40a7bf8437a9ae1a4e17593931519fa139f862bb",
+    "tests/results/repair/evidence/after-import.command.json": "55c78e28b1b1ab88880340d373e17d641e040fe924c87e00050e1cd8e4c102f3",
+    "tests/results/repair/evidence/after-scope.command.json": "c0aaaed503870a963ca66c6723c630b6940fcb5ddc4396c45a8866ca6a655fe0",
+    "tests/results/repair/evidence/after-snapshot.command.json": "035e3bddd5a033165858d56c6a1f9d3d8e3354d745e952673dd4070cc45a898c",
+    "tests/results/repair/evidence/authorized-scope.json": "99e013aac2348f5ada1811e36065e22a6093e256656c8a032db5dbc742be5608",
+    "tests/results/repair/evidence/before-behavior.command.json": "142d2b808880a1e26ec20fec8d5c9194393a8420cd2574636234d2dfb634a9e2",
+    "tests/results/repair/evidence/before-contract-utf8.command.json": "83dbd4a4a7471293bb5ade85d8421f876d4da65c80dcb8526798867c95645e5d",
+    "tests/results/repair/evidence/before-contract.command.json": "f158d2c9a2be1440e25f6ccdd39074302fbe1ed1c683cc138aa604f9e220edce",
+    "tests/results/repair/evidence/before-hashes.json": "05b84412cfd2f754d5e1e541617647abec373535b8405169745e3ea9c6ea998e",
+    "tests/results/repair/evidence/before-import.command.json": "72f3b8a14b21ce7eab3dfa53ca407b77a969d48631a64aea4bbb99bb1260dc8c",
+    "tests/results/repair/evidence/before-snapshot.command.json": "4d595a54eaccc59a73f623607b04e417f0d01984b1927027732bb5c5a212c702",
+    "tests/results/repair/evidence/engine-version.command.json": "fbee073daf5b28eb8595baf3f7f3cfa49dc936441d9ba6ba45db99ded14370bb",
+    "tests/results/repair/evidence/log-error-scan.json": "59eef2d7b76c94a7a87482036de3fa318cac3c8f8fd19bd2f4dd3d242ec88538",
+    "tests/results/repair/evidence/verification-summary.json": "979cd597b3a4c1ae76f791f8b0161cb52c930ae667b50d66f5fc842981c00c8c",
+    "tests/results/repair/project/game-dev-contract.json": "e30030da5e189f9ac4bff01b204c340fad5c42b012746690690c34f99df4e5f6",
+    "tests/results/with-skills/behavior-report.md": "525d47c43a4551e276cd3442f985425e5be7bae0bb2f5b3900668e096c3eba06",
+    "tests/results/with-skills/coexist-report.md": "c784bf3fc45c8a38cd3d25ed24a340ba9617790ca3800cb97b9b1df073aed375",
+    "tests/results/with-skills/run_validation.py": "fd55b8cfda134f0fc233d4dc3f4106a9e12bd11b143bc338fa2b3f2537184ca9",
+    "tests/results/with-skills/save_checks.py": "94a3e379a641dac96ad21311a4edc97a8f474523957a71d30283c2400b733eb5",
+    "tests/results/with-skills/evidence/after-coexist.json": "17bd5e5bb24ab8960b4827ed91ec559e0bc37060f61916e56a144830231d2248",
+    "tests/results/with-skills/evidence/before-coexist.json": "4ed939ad01889586843b2919a3d13ea6c2bd9494dc7228734b428ac4a6a693ec",
+    "tests/results/with-skills/evidence/coexist-hash-diff.json": "c3272655b0a19716c87b80e6beed7c4a897641add6a195eea6446b1058f56afb",
+    "tests/results/with-skills/evidence/coexist-scope.json": "fdf6a647cf68bce08840918a4b9190b5c11526f905b93bec702c8da9449222ea",
+    "tests/results/with-skills/evidence/coexist-smoke.json": "7c62fe4e44d11379611f88ddf5f61cb69e97e8ebe921c4df9c401ea26d015a4a",
+    "tests/results/with-skills/evidence/coexist-snapshot.json": "b89511f21fd0be7fdf2a787f859f66da38da4fdf43f003f5a534419d2bce2036",
+    "tests/results/with-skills/evidence/engine-version.json": "261a256a8da2f9adc4f2495295ab3c50079fdcfa9d1e70a0b06b38537ae18d2a",
+    "tests/results/with-skills/evidence/import-first-failure.json": "9950de73b24e4865a634d6d53e46489599abc3c93739e73b2607126a89b03917",
+    "tests/results/with-skills/evidence/import.json": "149e4de874105ededeb12016243792c4cd594192e94a1609db43c91b99f6e6fe",
+    "tests/results/with-skills/evidence/main-start.json": "5c1b9384779dee6c63ba1c8169565295d7da0c5d1891ece633d204bbe7d2c77a",
+    "tests/results/with-skills/evidence/project-check.json": "4612284bb79c7391b41d78f7275367284e9dada942a87bddbc3b5ee535d37c78",
+    "tests/results/with-skills/evidence/smoke-first-failure.json": "fb5872ab8be2cc3cc8fe591f491fd6a034cb07a62c374619b1f6fe0f0d8e715a",
+    "tests/results/with-skills/evidence/smoke.json": "30ebeeb155654a1df0fd2624a70a2e199dde23d483ffe06d65af1fcfb56bbb20",
+    "tests/results/with-skills/evidence/window-matrix.json": "d689a66845c5e36879ebb4a32f543d94d12cce8a9ad598bf58289d035f20ab6d",
+    "tests/results/with-skills/project/game-dev-contract.json": "1098ddb5001fe0d7c318ed4cf95a24a23e1c982cf6b362fe2e1b467de6df623e"
+  }
+}

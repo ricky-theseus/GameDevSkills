@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://data.gd" id="1"]
+[ext_resource type="Script" path="res://nested.gd" id="2"]
+
+[sub_resource type="Resource" id="Nested"]
+script = ExtResource("2")
+amount = 7
+
+[resource]
+script = ExtResource("1")
+nested = SubResource("Nested")

@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+
+msgid "POTION_NAME"
+msgstr "Ember Tonic"
+
+msgid "POTION_EFFECT"
+msgstr "Restores {heal} health"
+
+msgid "SELECT"
+msgstr "Choose"
+
+msgid "SELECTED"
+msgstr "Selected"
+
+msgid "CANCEL"
+msgstr "Back"
+
+msgid "SELECTION_CANCELLED"
+msgstr "Selection cancelled"

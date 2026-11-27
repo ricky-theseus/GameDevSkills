@@ -1,0 +1,39 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+first_scan_filesystem: begin: 项目初始化 steps: 5
+	first_scan_filesystem: step 0: 正在扫描文件结构……
+	first_scan_filesystem: step 1: 正在加载全局类名……
+	first_scan_filesystem: step 2: 正在校验 GDExtension……
+	first_scan_filesystem: step 3: 正在创建自动加载脚本……
+	first_scan_filesystem: step 4: 正在初始化插件……
+	first_scan_filesystem: step 5: 正在启动文件扫描……
+first_scan_filesystem: end
+savepack: begin: 打包中 steps: 102
+	savepack: step 2: 保存文件：res://.godot/imported/coin.png-f04b9cd408b88aba3ab0966b4da32df0.ctex
+	savepack: step 2: 保存文件：res://assets/coin.png.import
+	savepack: step 11: 保存文件：res://capture.gdc
+	savepack: step 20: 保存文件：res://check_asset.gdc
+	savepack: step 29: 保存文件：res://game-dev-contract.json
+	savepack: step 38: 保存文件：res://main.gdc
+	savepack: step 47: 保存文件：res://.godot/exported/133200997/export-3070c538c03ee49b7677ff960a3f5195-main.scn
+	savepack: step 56: 保存文件：res://reward.gdc
+	savepack: step 65: 保存文件：res://.godot/exported/133200997/export-d74af6620c3a855e32a54cb777053c2f-reward.scn
+	savepack: step 74: 保存文件：res://reward_data.gdc
+	savepack: step 83: 保存文件：res://.godot/exported/133200997/export-1c51e864c99fe5a2611712588f154a99-reward_data.res
+	savepack: step 92: 保存文件：res://validate.gdc
+	savepack: step 92: 保存文件：res://capture.gd.remap
+	savepack: step 92: 保存文件：res://check_asset.gd.remap
+	savepack: step 92: 保存文件：res://main.gd.remap
+	savepack: step 92: 保存文件：res://main.tscn.remap
+	savepack: step 92: 保存文件：res://reward.gd.remap
+	savepack: step 92: 保存文件：res://reward.tscn.remap
+	savepack: step 92: 保存文件：res://reward_data.gd.remap
+	savepack: step 92: 保存文件：res://reward_data.tres.remap
+	savepack: step 92: 保存文件：res://validate.gd.remap
+	savepack: step 92: 保存文件：res://.godot/global_script_class_cache.cfg
+	savepack: step 92: 保存文件：res://.godot/uid_cache.bin
+	savepack: step 92: 保存文件：res://project.binary
+savepack: end
+loading_editor_layout: begin: 正在加载编辑器 steps: 5
+	loading_editor_layout: step 0: 正在加载编辑器布局……
+loading_editor_layout: end

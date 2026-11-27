@@ -1,0 +1,19 @@
+config_version=5
+
+[application]
+config/name="OriginalUiKitFixture"
+run/main_scene="res://main.tscn"
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=800
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+
+[internationalization]
+locale/translations=PackedStringArray("res://en.po", "res://de.po")
+locale/fallback="en"
+

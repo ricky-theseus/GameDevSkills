@@ -1,0 +1,39 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+first_scan_filesystem: begin: Project initialization steps: 5
+	first_scan_filesystem: step 0: Scanning file structure...
+	first_scan_filesystem: step 1: Loading global class names...
+	first_scan_filesystem: step 2: Verifying GDExtensions...
+	first_scan_filesystem: step 3: Creating autoload scripts...
+	first_scan_filesystem: step 4: Initializing plugins...
+	first_scan_filesystem: step 5: Starting file scan...
+first_scan_filesystem: end
+savepack: begin: Packing steps: 102
+	savepack: step 2: Storing File: res://.godot/imported/coin.png-f04b9cd408b88aba3ab0966b4da32df0.ctex
+	savepack: step 2: Storing File: res://assets/coin.png.import
+	savepack: step 11: Storing File: res://capture.gdc
+	savepack: step 20: Storing File: res://check_asset.gdc
+	savepack: step 29: Storing File: res://game-dev-contract.json
+	savepack: step 38: Storing File: res://main.gdc
+	savepack: step 47: Storing File: res://.godot/exported/133200997/export-3070c538c03ee49b7677ff960a3f5195-main.scn
+	savepack: step 56: Storing File: res://reward.gdc
+	savepack: step 65: Storing File: res://.godot/exported/133200997/export-d74af6620c3a855e32a54cb777053c2f-reward.scn
+	savepack: step 74: Storing File: res://reward_data.gdc
+	savepack: step 83: Storing File: res://.godot/exported/133200997/export-1c51e864c99fe5a2611712588f154a99-reward_data.res
+	savepack: step 92: Storing File: res://validate.gdc
+	savepack: step 92: Storing File: res://capture.gd.remap
+	savepack: step 92: Storing File: res://check_asset.gd.remap
+	savepack: step 92: Storing File: res://main.gd.remap
+	savepack: step 92: Storing File: res://main.tscn.remap
+	savepack: step 92: Storing File: res://reward.gd.remap
+	savepack: step 92: Storing File: res://reward.tscn.remap
+	savepack: step 92: Storing File: res://reward_data.gd.remap
+	savepack: step 92: Storing File: res://reward_data.tres.remap
+	savepack: step 92: Storing File: res://validate.gd.remap
+	savepack: step 92: Storing File: res://.godot/global_script_class_cache.cfg
+	savepack: step 92: Storing File: res://.godot/uid_cache.bin
+	savepack: step 92: Storing File: res://project.binary
+savepack: end
+loading_editor_layout: begin: Loading editor steps: 5
+	loading_editor_layout: step 0: Loading editor layout...
+loading_editor_layout: end

@@ -1,0 +1,577 @@
+{
+	"checks": [
+		{
+			"actual": "<null>",
+			"name": "initial-focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "theme-assigned",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "panel-nine-slice",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "theme-texture:normal",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "theme-reuse:normal",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "texture-source:normal",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "nine-slice:normal",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "theme-texture:hover",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "theme-reuse:hover",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "texture-source:hover",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "nine-slice:hover",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "theme-texture:pressed",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "theme-reuse:pressed",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "texture-source:pressed",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "nine-slice:pressed",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "theme-texture:disabled",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "theme-reuse:disabled",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "texture-source:disabled",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "nine-slice:disabled",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "theme-texture:focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "theme-reuse:focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "texture-source:focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "nine-slice:focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "nearest-filter",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Title",
+			"pass": true
+		},
+		{
+			"actual": "Field kit",
+			"name": "translation:en:Panel/Columns/Title",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Title",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Body/Items/Blade",
+			"pass": true
+		},
+		{
+			"actual": "Ember knife",
+			"name": "translation:en:Panel/Columns/Body/Items/Blade",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Body/Items/Blade",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Body/Items/Prism",
+			"pass": true
+		},
+		{
+			"actual": "Storm prism",
+			"name": "translation:en:Panel/Columns/Body/Items/Prism",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Body/Items/Prism",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Body/Details/Name",
+			"pass": true
+		},
+		{
+			"actual": "Ember knife",
+			"name": "translation:en:Panel/Columns/Body/Details/Name",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Body/Details/Name",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Body/Details/Flavor",
+			"pass": true
+		},
+		{
+			"actual": "The forge is cold. The edge remembers.",
+			"name": "translation:en:Panel/Columns/Body/Details/Flavor",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Body/Details/Flavor",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Actions/Equip",
+			"pass": true
+		},
+		{
+			"actual": "Equip",
+			"name": "translation:en:Panel/Columns/Actions/Equip",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Actions/Equip",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Actions/Back",
+			"pass": true
+		},
+		{
+			"actual": "Back",
+			"name": "translation:en:Panel/Columns/Actions/Back",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Actions/Back",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Body/Details/Mechanics",
+			"pass": true
+		},
+		{
+			"actual": "BURN_MISSING",
+			"name": "translation:en:Panel/Columns/Body/Details/Mechanics",
+			"pass": false
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Body/Details/Mechanics",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Body/Items/Requirement",
+			"pass": true
+		},
+		{
+			"actual": "Requires level 4",
+			"name": "translation:en:Panel/Columns/Body/Items/Requirement",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Body/Items/Requirement",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "locked-by-data:en",
+			"pass": true
+		},
+		{
+			"actual": "{ \"viewport\": [P: (0.0, 0.0), S: (960.0, 800.0)], \"panel\": [P: (48.0, 80.0), S: (864.0, 640.0)] }",
+			"name": "panel-in-viewport:en",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "wrapped-lines-fit:en:Panel/Columns/Body/Details/Mechanics",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "wrapped-lines-fit:en:Panel/Columns/Body/Details/Flavor",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "tab-skips-disabled:en",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "tab-back:en",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "tab-wrap:en",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "reverse-tab:en",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "closed-focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "reopen-focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "closed-focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "reopen-focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "closed-focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "reopen-focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Title",
+			"pass": true
+		},
+		{
+			"actual": "Ausrüstung für unterwegs",
+			"name": "translation:de:Panel/Columns/Title",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Title",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Body/Items/Blade",
+			"pass": true
+		},
+		{
+			"actual": "Glutgeschmiedetes Messer",
+			"name": "translation:de:Panel/Columns/Body/Items/Blade",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Body/Items/Blade",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Body/Items/Prism",
+			"pass": true
+		},
+		{
+			"actual": "Gewitterprisma",
+			"name": "translation:de:Panel/Columns/Body/Items/Prism",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Body/Items/Prism",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Body/Details/Name",
+			"pass": true
+		},
+		{
+			"actual": "Glutgeschmiedetes Messer",
+			"name": "translation:de:Panel/Columns/Body/Details/Name",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Body/Details/Name",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Body/Details/Flavor",
+			"pass": true
+		},
+		{
+			"actual": "Die Esse ist kalt. Die Klinge erinnert sich.",
+			"name": "translation:de:Panel/Columns/Body/Details/Flavor",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Body/Details/Flavor",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Actions/Equip",
+			"pass": true
+		},
+		{
+			"actual": "Ausrüsten",
+			"name": "translation:de:Panel/Columns/Actions/Equip",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Actions/Equip",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Actions/Back",
+			"pass": true
+		},
+		{
+			"actual": "Zurück",
+			"name": "translation:de:Panel/Columns/Actions/Back",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Actions/Back",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Body/Details/Mechanics",
+			"pass": true
+		},
+		{
+			"actual": "BURN_MISSING",
+			"name": "translation:de:Panel/Columns/Body/Details/Mechanics",
+			"pass": false
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Body/Details/Mechanics",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "text-control:Panel/Columns/Body/Items/Requirement",
+			"pass": true
+		},
+		{
+			"actual": "Benötigt Erfahrungsstufe 4",
+			"name": "translation:de:Panel/Columns/Body/Items/Requirement",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "visible-text:Panel/Columns/Body/Items/Requirement",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "locked-by-data:de",
+			"pass": true
+		},
+		{
+			"actual": "{ \"viewport\": [P: (0.0, 0.0), S: (960.0, 800.0)], \"panel\": [P: (48.0, 80.0), S: (864.0, 640.0)] }",
+			"name": "panel-in-viewport:de",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "wrapped-lines-fit:de:Panel/Columns/Body/Details/Mechanics",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "wrapped-lines-fit:de:Panel/Columns/Body/Details/Flavor",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "tab-skips-disabled:de",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "tab-back:de",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "tab-wrap:de",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "reverse-tab:de",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "closed-focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "reopen-focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "closed-focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "reopen-focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "closed-focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "reopen-focus",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "disabled-click",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "item-activation",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "equip-once",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "equipped-translation",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "equipped-reopen",
+			"pass": true
+		},
+		{
+			"actual": "<null>",
+			"name": "tab-skips-equipped",
+			"pass": true
+		}
+	],
+	"failures": 2,
+	"font": "Open Sans SemiBold",
+	"not_tested": [
+		"CJK",
+		"RTL",
+		"physical keyboard/gamepad/touch",
+		"target device"
+	],
+	"tested_locales": [
+		"en",
+		"de"
+	],
+	"user_data_dir": "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/user/XDG_DATA_HOME/godot/app_userdata/OriginalUiKitFixture"
+}

@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "PACK"
+msgstr "Ausrüstung für unterwegs"
+
+msgid "BLADE"
+msgstr "Glutgeschmiedetes Messer"
+
+msgid "PRISM"
+msgstr "Gewitterprisma"
+
+msgid "LEVEL"
+msgstr "Benötigt Erfahrungsstufe {level}"
+
+msgid "BURN"
+msgstr "Bei einem Treffer: Verbrennung verursacht {damage} Schaden über {duration} Sekunden."
+
+msgid "FLAVOR"
+msgstr "Die Esse ist kalt. Die Klinge erinnert sich."
+
+msgid "EQUIP"
+msgstr "Ausrüsten"
+
+msgid "BACK"
+msgstr "Zurück"
+
+msgid "EQUIPPED"
+msgstr "Ausgerüstet"
+
+msgid "OPEN"
+msgstr "Ausrüstung"
+

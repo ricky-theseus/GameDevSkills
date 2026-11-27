@@ -1,0 +1,35 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://main.gd" id="1"]
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1")
+
+[node name="Box" type="VBoxContainer" parent="."]
+offset_left = 100.0
+offset_top = 35.0
+offset_right = 380.0
+offset_bottom = 235.0
+
+[node name="Title" type="Label" parent="Box"]
+layout_mode = 2
+text = "POTION_NAME"
+
+[node name="Effect" type="Label" parent="Box"]
+layout_mode = 2
+text = "POTION_EFFECT"
+
+[node name="Choose" type="Button" parent="Box"]
+layout_mode = 2
+text = "SELECT"
+
+[node name="Back" type="Button" parent="Box"]
+layout_mode = 2
+text = "CANCEL"
+
+[node name="Status" type="Label" parent="Box"]
+layout_mode = 2

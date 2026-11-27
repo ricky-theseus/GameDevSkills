@@ -1,0 +1,22 @@
+{
+  "command": [
+    "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+    "--headless",
+    "--path",
+    "D:\\gameMaker\\GameDevSkills\\.work\\repair\\project",
+    "--log-file",
+    "D:\\gameMaker\\GameDevSkills\\.work\\repair\\evidence\\after-import-engine.log",
+    "--editor",
+    "--import",
+    "--quit"
+  ],
+  "returncode": 0,
+  "timeout_seconds": 45,
+  "environment_overrides": {
+    "APPDATA": "D:\\gameMaker\\GameDevSkills\\.work\\repair\\runtime\\appdata",
+    "LOCALAPPDATA": "D:\\gameMaker\\GameDevSkills\\.work\\repair\\runtime\\localappdata",
+    "TEMP": "D:\\gameMaker\\GameDevSkills\\.work\\repair\\runtime\\temp",
+    "TMP": "D:\\gameMaker\\GameDevSkills\\.work\\repair\\runtime\\tmp",
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

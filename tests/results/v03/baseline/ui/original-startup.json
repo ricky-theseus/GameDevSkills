@@ -1,0 +1,13 @@
+{
+  "command": [
+    "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+    "--headless",
+    "--path",
+    "D:\\gameMaker\\GameDevSkills\\.work\\v03-baseline\\ui\\original",
+    "--quit-after",
+    "5"
+  ],
+  "returncode": 0,
+  "stdout": "Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org\n\n",
+  "stderr": ""
+}

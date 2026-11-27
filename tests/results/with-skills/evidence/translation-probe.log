@@ -1,0 +1,7 @@
+Godot Engine v4.4.1.stable.mono.official.49a5bc7b6 - https://godotengine.org
+
+ERROR: No loader found for resource: res://i18n/en.tres (expected type: )
+   at: _load (core/io/resource_loader.cpp:359)
+ERROR: No loader found for resource: res://i18n/zh.tres (expected type: )
+   at: _load (core/io/resource_loader.cpp:359)
+PROBE: runtime load type=Translation; CLAIM=Claim

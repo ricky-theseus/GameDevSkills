@@ -1,0 +1,24 @@
+{
+  "changed": [
+    "project.godot",
+    "reward.gd",
+    "reward_data.gd"
+  ],
+  "unchanged": [
+    "game-dev-contract.json",
+    "main.gd",
+    "main.gd.uid",
+    "main.tscn",
+    "reward.gd.uid",
+    "reward.tscn",
+    "reward_data.gd.uid",
+    "reward_data.tres",
+    "validate.gd",
+    "validate.gd.uid"
+  ],
+  "before_file_count": 13,
+  "after_file_count": 13,
+  "behavior_before_failures": 4,
+  "behavior_after_passes": 17,
+  "log_error_matches": 0
+}

@@ -1,0 +1,3 @@
+已新增 [pixel-review.md](D:/gameMaker/GameDevSkills/.work/v03-host-regression/implicit-pixel/project/pixel-review.md)，说明窗口尺寸矩阵、模糊排查、连续运动观察及证据要求。
+
+保留 640×360、平滑相机和混合高清 UI 决定；配置与实现未改动，相关文件哈希一致。未运行引擎，文档明确标注视觉表现仍待验证。

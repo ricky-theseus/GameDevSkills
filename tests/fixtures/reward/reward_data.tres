@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="RewardData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://reward_data.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+reward_id = &"coins"
+name_en = "Supply"
+name_zh = "补给"
+amount = 10
+tint = Color(1, 0.76, 0.24, 1)

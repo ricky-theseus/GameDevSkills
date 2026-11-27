@@ -1,0 +1,12 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+UI_FAIL: initial-focus actual=<null>
+UI_FAIL: reopen-focus actual=<null>
+UI_FAIL: reopen-focus actual=<null>
+UI_FAIL: reopen-focus actual=<null>
+UI_FAIL: reopen-focus actual=<null>
+UI_FAIL: reopen-focus actual=<null>
+UI_FAIL: reopen-focus actual=<null>
+UI_FAIL: equipped-reopen actual=<null>
+UI_FAIL: tab-skips-equipped actual=<null>
+UI_FIXTURE_RESULT: 112 checks; 9 failures

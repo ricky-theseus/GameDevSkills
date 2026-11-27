@@ -1,0 +1,18 @@
+{
+  "status": "fail",
+  "scope": "explicit-contract-and-limited-static-references",
+  "findings": [
+    {
+      "level": "error",
+      "rule": "setting-value",
+      "target": "rendering/textures/canvas_textures/default_texture_filter",
+      "message": "预期 0，实际 1"
+    }
+  ],
+  "manual": [
+    "引擎解析/运行",
+    "视觉、运动与交互复核",
+    "来源授权证据",
+    "按风险选择目标设备与导出"
+  ]
+}

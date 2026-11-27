@@ -1,0 +1,948 @@
+{
+  "schema_version": 1,
+  "run_id": "20261126T015211Z-961852f949aa",
+  "profile": "release",
+  "status": "pass",
+  "work": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126",
+  "source": {
+    "sha256": "1e08a25dd58f00916e6c038dee57cd3ef452cedfff77230d8e1ddc7e4ba111cf",
+    "files": {
+      ".github/workflows/ci.yml": "83eacf61be76340c7d435e3110519f4fdcb81cc8afca66408f51f68c78ac8236",
+      "requirements-dev.txt": "57b1b2305f7c6d134bf161cc722ada40fe9e8974378be1f4e5cc38a94eaa0d33",
+      "scripts/evaluate_host.py": "d3fc34f9a8c09b9d2cf214adfb3ef6c8165cb53b6f7a096da2bb7ea51f02eec0",
+      "scripts/lint_workflow.py": "cd059af24825a7497fcad7ef5dfced1bf2258b93f43c795eb3227236845e0d81",
+      "scripts/manage.py": "2a3895a985c67b0655871be636ed9968b63e619c23c4cae20634001c8e2895cd",
+      "scripts/run_validation.py": "b354da6945215de0422cf5bedf15c49dca5f3b07a0b691be075ed16e2fb0ebb1",
+      "scripts/setup_godot.py": "5ed6ba157c294fa9d7437647eea8423df7decf79843ab6bdeed37a6af2e2f1a7",
+      "scripts/validate_collection.py": "5579bb0545347b0adcb63edab1e65cc22d4fafafd53a759e20b0d10464016820",
+      "skills/gdev-assets/SKILL.md": "d46bfb89eb186bf9a516bcab8a41ce5f3d8576528ba4dafdb86774df8083fccf",
+      "skills/gdev-assets/agents/openai.yaml": "68f7ac44c396f2b6e0cb65b1de4a75f9389e57e48cdd5fb0104d58798281d261",
+      "skills/gdev-assets/assets/asset-delivery.md": "c4496f85c29410cec8b4bed294e5947603fc4aa545ab7d11ed15ab23e2502fc3",
+      "skills/gdev-assets/assets/pixel-art-task.md": "1e76b82920ae545a1f941b49117dd5aaed41d914f6f10be94512ce08de3f5ec0",
+      "skills/gdev-assets/assets/pixel-style-profile.md": "6d2c044b57e8373b1f0160c828d4a4e7468903df71b551ad26649cc138405521",
+      "skills/gdev-assets/references/pixel-production.md": "171f6b6481a2038fde84821a2f507a30d90073f08dcb3f2c8ff21d931c521aca",
+      "skills/gdev-godot/SKILL.md": "b8c90c6d2c392b4f9d52d7b6913b631bd1f3eb1bcec4ec0c2efd7f04eeffb5f7",
+      "skills/gdev-godot/agents/openai.yaml": "f418b85409bf2ed7c405bdbc05f1c87d2850eae1cadc5e2e9fd0e7c530fdf9e7",
+      "skills/gdev-godot/references/engineering.md": "a3c27ac0fb1a4c51977c54cde0f83390451fbce485017294af9fdc8ce45fdf5a",
+      "skills/gdev-godot/references/performance.md": "88cdb311504a031eac627d93e9bc0711f358d863bbb0e644d2023397834637d3",
+      "skills/gdev-godot/references/reliability.md": "66d283d925478eb534b42d21117c6119e83ffceb7f595f2a5a919bfee98ac99d",
+      "skills/gdev-pixel/SKILL.md": "6e30346d6775feb052d461bdc2c7f76a3813b65d0731c07d62b3054a99322c93",
+      "skills/gdev-pixel/agents/openai.yaml": "61c9bfa7c034de20325330842aec5af49006fee389a369df3db00fe882015d80",
+      "skills/gdev-pixel/references/palette-checks.md": "9ffed91d86945c2efaae05a22a31635ff5d5e04d7fc35ae0d1273fde57c84b2c",
+      "skills/gdev-pixel/references/pixel-validation.md": "c5c72b2738fac14b665a7616a257b7861545f53d87f8929d1b935bc492a4f4d6",
+      "skills/gdev-pixel/references/style-consistency.md": "24570f78a45f81c4c061643596db913c5ddb2c01d559c5e5de2d3151868bed58",
+      "skills/gdev-task/SKILL.md": "97e700aade8ba9fc067fbb489534dc7d5c82f8ece60d0d52355fd9d5e3a6f87d",
+      "skills/gdev-task/agents/openai.yaml": "d02cf4f710a1741a66ecbc784fdeda63a9bb3eceb2af60d7633d5be1bdf81d6e",
+      "skills/gdev-task/assets/game-dev-contract.json": "a42f40ccd62b22dd0e72546318ffdac164f55d5901d7fd7c1b3b68b60fe0f6a8",
+      "skills/gdev-task/assets/game-dev-contract.schema.json": "76cd201da02e1e44b5b6d8fc38baad88251831bc6d13011c98b2711d36e8d135",
+      "skills/gdev-task/references/contract.md": "8c6a2aa15ca4a6451cfe21d38bff090a93fff1e1912afd7ae3a1fc923cbd6eee",
+      "skills/gdev-ui/SKILL.md": "902639d6b33efbfbe482aae6f90841a270c709aa6c452b26bad52b69ab5ac1b8",
+      "skills/gdev-ui/agents/openai.yaml": "c5c31d5ad847e1c6ae78ab76034a33894a46a4a661e0a44c7d5e43c14724ad0c",
+      "skills/gdev-ui/assets/game-ui-brief.md": "3b25e881d648977b68c92c2a5db0e5e83fae792f0fb58e6efd9cec7e5315c200",
+      "skills/gdev-ui/references/assets-and-copy.md": "7b90ac7d21f35649ec43625024d1e4fa9115778b112da9581566990c65879b84",
+      "skills/gdev-ui/references/ui-validation.md": "3218d0bf6b6525a500ff31f5e79e439ef8691b0bcf9384230de61ea5dd151ef3",
+      "skills/gdev-verify/SKILL.md": "be8c25d9f728ccb3e9379d318da66b0fbe83bb9b0fa05930512ad2edcca7d17a",
+      "skills/gdev-verify/agents/openai.yaml": "0ad3554ec9de24f6faaddf5a5b560dfda727f6da850aa293b455abe702953748",
+      "skills/gdev-verify/references/art-ui-evidence.md": "58ea3ac86f1d37f513eb86a44653aa6f66e5e02b78fc9fa5d42afa80fb40915b",
+      "skills/gdev-verify/references/ci.md": "4af00328749ca3ce8fa476c63e457b93c026303b79a27717793db7c736174ff2",
+      "skills/gdev-verify/references/runtime.md": "b06c987ba8b7c8cb0a0db0bccbda73a0ba3b008918c3e14866cc3ce26f13926c",
+      "skills/gdev-verify/references/verification.md": "3cba7125d02be177fd360a85eefcac5863253960deb74ab47f55fb587c7ec627",
+      "skills/gdev-verify/scripts/check_project.py": "015ee03f997614b3ff6ce3d09412b5c805a36d1e0f200b9fd132e4f051375384",
+      "skills/gdev-verify/scripts/contract_schema.py": "bb8f9131bf4abd1524dce649330638ceb77de7e4594c4bc77065de34b624f75b",
+      "skills/gdev-verify/scripts/inspect_project.py": "75d985f5b94a4347b2064b78f8a26865fbaaeb538e17c2509607af3ebf29d75b",
+      "skills/gdev-verify/scripts/inspect_runtime.gd": "0746692fea513d1428d631fe5fc309e1762ad63f2a4039896f9d58b9d5dd964e",
+      "skills/gdev-verify/scripts/pixel_checks.py": "f6f956702c13121a882d2f982c36387670dde62969fc9e733023ebc5bcf6a75e",
+      "skills/gdev-verify/scripts/static_assets.py": "23fa3002283bb6728586b27c2a8a91d05a81a0ccca8861943d75292cabc382fd",
+      "tests/art-ui-cases.json": "7e383193b11550f380e918cda55e8abdeeda0cfb57c7054efe3ed999abba27c2",
+      "tests/fixtures/engineering/data.gd": "f3182aaa45ca7ee8a881bbf88a861ea3141caaf6e8bbe750aed1ff1ac9ffc68e",
+      "tests/fixtures/engineering/data.tres": "c255ed3ce05facacd737099ae995df0e1bf10eead2fb7d2a76fc8880bb1f94df",
+      "tests/fixtures/engineering/en.po": "eb0a917bef46712a5cbe754bbbde1f4537b0ba5ecc5b23f64b6f05f8b7142982",
+      "tests/fixtures/engineering/game-dev-contract.json": "80c3d82c9ef1af9f901b0f6124fcc4a99cdb342785581fcbf0278b9a3f33bd90",
+      "tests/fixtures/engineering/main.gd": "5a6ed6b85298519bdf91c5c47efcd3155d1231eda19314d485a68b71b360d858",
+      "tests/fixtures/engineering/main.tscn": "6b0105f0cdf16161a2425e665af65f4c0af1f9ff8350273e26462883d16657db",
+      "tests/fixtures/engineering/nested.gd": "90a71db1b4d940f8e449180ec3305acf33d989d8993c2daac4d26f75b621ec6f",
+      "tests/fixtures/engineering/pixel.svg": "efa8d9221817ebe0e8fbc007747467550a80e377576befdc7d26da188a621bee",
+      "tests/fixtures/engineering/project.godot": "1b80427792716cdd18ce8b67beb787297a0bf20c74a561a2f959a5ef2cca6286",
+      "tests/fixtures/engineering/zh.po": "d1b82dbea0417cd3b5ec80ffd6292ed353a7a3159cf2d2ff2c735d58197f7be6",
+      "tests/fixtures/reward/assets/coin.png": "3004bd07b58d0e3c2428bfc18a9f19128d7b49600c4db774d96301b1d1765d8d",
+      "tests/fixtures/reward/capture.gd": "86be057daf5157bd90813b92c4414fe1fa9e1ee8a9c7f6ba297106a42e67f585",
+      "tests/fixtures/reward/check_asset.gd": "4042943430367ee5763051a74f2c360ff3e191b30cb29eded2c0f02a582e2afb",
+      "tests/fixtures/reward/game-dev-contract.json": "58434d2a411e6d15507e0ee12c486f8d325acd912ff5afba4c489101af5d4085",
+      "tests/fixtures/reward/main.gd": "8431e7c1adac93360da799dd628596509f5a5b409523767328d3b85358644795",
+      "tests/fixtures/reward/main.gd.uid": "1ce0a98ec9eaf609b5000cedc79320c7774541369711d589e407c4941b734e81",
+      "tests/fixtures/reward/main.tscn": "7ab06797b530d9a963ece889e404cf85dd125d2942d09b8601a3b0001ce11cdc",
+      "tests/fixtures/reward/project.godot": "a3cbf3a8056622547669a2e7b087e1f7c3b024525b17f76223db021a5ce36c05",
+      "tests/fixtures/reward/reward.gd": "0ecf2d9865c562672e87032c3597bd5a45562d5ad66c7b253dd48de7aca8b17e",
+      "tests/fixtures/reward/reward.gd.uid": "dd542e74aebf93d69dd32f0114eb55f89e66dd4ce14e91b2775fac94e420f3c5",
+      "tests/fixtures/reward/reward.tscn": "56a7d749788e36a94242abcf91b18f3ef99c8a8087d0b69a6aefe1f162da8c86",
+      "tests/fixtures/reward/reward_data.gd": "e7da23dc6c324d7d6d62baf1106e980f48e9a132760723dcd99c13545a44cc61",
+      "tests/fixtures/reward/reward_data.gd.uid": "f9bfa31abe5397aa9413474664379868ecdb297d24cab28b7617da4b2db3434f",
+      "tests/fixtures/reward/reward_data.tres": "a0e67780bfc4322d7c7eea73cf193ca3be572ce612b7d38bca97e04a2019acc2",
+      "tests/fixtures/reward/validate.gd": "b488eae2cc2b53fcbab6d0d30a3f9c34063aae904aa96d7636894a9a4caa9e06",
+      "tests/fixtures/reward/validate.gd.uid": "bc4680d20668704685d1a68d40a510eec10f7d1d4fdf71e5dc9402041be4bceb",
+      "tests/fixtures/ui-kit/README.md": "96f9ec9a42e4ff590c4514ae960477fc2730877ecaab0eb0923669213adfd911",
+      "tests/fixtures/ui-kit/capture.gd": "90c9268c822bda1e3474c54e4575fb7a2838875fef7883be19e50136126e823d",
+      "tests/fixtures/ui-kit/de.po": "e72b3bd1eb79a6b9dc9360bb68cbb87ea2c33ce6c749f0e29e319e4be3623ee1",
+      "tests/fixtures/ui-kit/en.po": "492c9efe6484c9836e52e09dfdc20bb52c0b8f55af99850dbd4e26d7a0ebd1b6",
+      "tests/fixtures/ui-kit/game-dev-contract.json": "efcee79262ddc000f7033844a513cd94839f413ac111c7c66fecb2a7ed302a60",
+      "tests/fixtures/ui-kit/generate_kit.py": "d2042c937a8a03e2a55c7dff53f69fa8eb0e439a72533ead4d1426bf6e4b0d24",
+      "tests/fixtures/ui-kit/items.json": "a4adb73f48b5c49df12caf15f3cc8f3ae5bb1eb76d9b21d061f6b1a3a2459c99",
+      "tests/fixtures/ui-kit/kit/blade.png": "2ede91e612cd68cbf0a75e5c1463e6485ad84fe4b833dffd5ed4f0ca97927677",
+      "tests/fixtures/ui-kit/kit/disabled.png": "bcb39d14da194241c5663121f233b769754fed46ba4a8afb91c70165040f89e3",
+      "tests/fixtures/ui-kit/kit/focus.png": "0583b490b4e423b075a15e4e2cf7691ad09567e1b9807a209318a6b8a8a00a52",
+      "tests/fixtures/ui-kit/kit/hover.png": "16780015bf9faa9764becbbe53bc09b354ed9d6fa43db054395207e69daf7e44",
+      "tests/fixtures/ui-kit/kit/normal.png": "7fef3d86fae5555cec6bcce0157752c08299fbe2c48fd940122a70ec7cc590a7",
+      "tests/fixtures/ui-kit/kit/panel.png": "b3d116dd1b38c2130bb1079a7eff4589379428319ad1ba1c0a14c84f71c04556",
+      "tests/fixtures/ui-kit/kit/pressed.png": "311865ec8280b9db16f3aece5a3a57001e41751f75cea25d70973a3b8e606448",
+      "tests/fixtures/ui-kit/kit_theme.tres": "b8ac3eba8731fc6df082754ea830f7bd1e1783030ddff58c4f95c00969148686",
+      "tests/fixtures/ui-kit/main.gd": "284a9bde04f0e867cbd39506b6ed2e1f29c8fa1f014d6117ccf95164a5322bc5",
+      "tests/fixtures/ui-kit/main.tscn": "6b7b2f53b9e6c64a748dce0fa86c382e39243d75ca92e257fe7fc69191b2ed50",
+      "tests/fixtures/ui-kit/project.godot": "aec191249ed5daf40a6cd8f09a50ac72db33500db0e2ce90171a0f6877d33e6e",
+      "tests/fixtures/ui-kit/run_fixture.py": "c12549316470130b7a21e3d68f8008c175bc685b7e44195ff4e01822711f1c1d",
+      "tests/fixtures/ui-kit/validate.gd": "823398360436b74bab2be4419ad0ff45d9a19977854c89d705839b39598ab093",
+      "tests/host-cases.json": "2fe12823ce7739b0fd7b22676b1ab87557801198718640dcd4b610baebc275ce",
+      "tests/results/repair/project/game-dev-contract.json": "e30030da5e189f9ac4bff01b204c340fad5c42b012746690690c34f99df4e5f6",
+      "tests/results/repair/project/main.gd": "8431e7c1adac93360da799dd628596509f5a5b409523767328d3b85358644795",
+      "tests/results/repair/project/main.gd.uid": "1ce0a98ec9eaf609b5000cedc79320c7774541369711d589e407c4941b734e81",
+      "tests/results/repair/project/main.tscn": "7ab06797b530d9a963ece889e404cf85dd125d2942d09b8601a3b0001ce11cdc",
+      "tests/results/repair/project/project.godot": "a3cbf3a8056622547669a2e7b087e1f7c3b024525b17f76223db021a5ce36c05",
+      "tests/results/repair/project/reward.gd": "0ecf2d9865c562672e87032c3597bd5a45562d5ad66c7b253dd48de7aca8b17e",
+      "tests/results/repair/project/reward.gd.uid": "dd542e74aebf93d69dd32f0114eb55f89e66dd4ce14e91b2775fac94e420f3c5",
+      "tests/results/repair/project/reward.tscn": "56a7d749788e36a94242abcf91b18f3ef99c8a8087d0b69a6aefe1f162da8c86",
+      "tests/results/repair/project/reward_data.gd": "e7da23dc6c324d7d6d62baf1106e980f48e9a132760723dcd99c13545a44cc61",
+      "tests/results/repair/project/reward_data.gd.uid": "f9bfa31abe5397aa9413474664379868ecdb297d24cab28b7617da4b2db3434f",
+      "tests/results/repair/project/reward_data.tres": "a0e67780bfc4322d7c7eea73cf193ca3be572ce612b7d38bca97e04a2019acc2",
+      "tests/results/repair/project/validate.gd": "b488eae2cc2b53fcbab6d0d30a3f9c34063aae904aa96d7636894a9a4caa9e06",
+      "tests/results/repair/project/validate.gd.uid": "bc4680d20668704685d1a68d40a510eec10f7d1d4fdf71e5dc9402041be4bceb",
+      "tests/results/with-skills/evidence/coexist_smoke.gd": "c7c8a2ca496ba8013c1859854c0f5296db570bf63af41e0ff87628f94db9cad2",
+      "tests/results/with-skills/project/game-dev-contract.json": "1098ddb5001fe0d7c318ed4cf95a24a23e1c982cf6b362fe2e1b467de6df623e",
+      "tests/results/with-skills/project/i18n/en.po": "8250deb1d48cabab0492ab482f7d20a41ac0d8cc19a3d31b1ee7db15d263f239",
+      "tests/results/with-skills/project/i18n/zh.po": "56e9cf03b89648442aed6c5c013decd018829fa431218b8a7a22d384ec9a57cd",
+      "tests/results/with-skills/project/main.gd": "3c199e159ad8ded0bef66e5b03d28882e8e75ec798549c1ba1edae23243d07b6",
+      "tests/results/with-skills/project/main.gd.uid": "d9d26ad90e926fcee4a1c81b93e8bec7782cd6467706da53064bfcccf34e41ef",
+      "tests/results/with-skills/project/main.tscn": "7ae2a0c56f227b0dd8e838a01852c8232f74b5855005953a7d1fbc093f2c692e",
+      "tests/results/with-skills/project/project.godot": "88176de778adfd9f30f7e219f7b2596e93bde13a037055790a305f6e23822772",
+      "tests/results/with-skills/project/rewards/reward.gd": "53cf46649d0a6919539da99c6fea47a5dd6f2db465efe8ae5c0ecb55ca2c7476",
+      "tests/results/with-skills/project/rewards/reward.gd.uid": "10cf491937041e8ae15b5761a787351256b630cb6584895e71e4940583123b94",
+      "tests/results/with-skills/project/rewards/reward.tscn": "2fcba19b63d2f655d03764ea1c97f49e5fd8f5ef8f8f5bf0229e09fc0c9fb750",
+      "tests/results/with-skills/project/rewards/reward_config.gd": "a61bb0237f1f59eff48b22e6a9bdffa80ed50767001da18a435876ee6a0b8c63",
+      "tests/results/with-skills/project/rewards/reward_config.gd.uid": "527eb0a2330166c4b4e204a9e5bf219c83713e77b56542fa79789f31538a0f8a",
+      "tests/results/with-skills/project/rewards/reward_icon.gd": "6e2567c781f74f5c2ca0a2a82df248968f8e56c54188752b18e5c2a130747b19",
+      "tests/results/with-skills/project/rewards/reward_icon.gd.uid": "411c43f21997d6c8c739c6819a3f6141553e5e286af6af4ce973d22e4855207d",
+      "tests/results/with-skills/project/rewards/spark.tres": "6d22988af9a1cfa4c1920ff3e60fb33b34cc80dd064c0d5a3acdcfef8e09f8c8",
+      "tests/results/with-skills/project/tests/smoke.gd": "a1e7e5195ec0df21778fdb3643520e4f3ee41e7fef6b8a0a668e8764da34d0b5",
+      "tests/results/with-skills/project/tests/smoke.gd.uid": "d9c01575f54a03efd99b40a133dd50bfe3eb468f00b798b76b751cb1ccb6a6f5",
+      "tests/results/with-skills/project/ui/menu_theme.tres": "3b208609491554488d615acabeb4e55d7f79567d5602dfe60aec6bea94b8a906",
+      "tests/run_art_ui_behavior.py": "0bc3336fdb6f53ab044642c3355523ef286d2b46f286dc28df2694e696691f2d",
+      "tests/test_ci_tools.py": "3dc64a7bb15df0bc7445a0d40c4ddf59f838b85f2c990b183e7b473e112ae377",
+      "tests/test_contract_v2.py": "e06f2425b56372ba4fc80621f1a83655e51ee0b2c48f8f826bd0e5e0f788bf5e",
+      "tests/test_host_eval.py": "01b06e436262bd2492daa7af5b83e824db3f02a08b2f3d11b98b885e048c5dac",
+      "tests/test_pipeline.py": "eb60c51829bac56aac3476516f5845b661ad5178deb78dfc0ada4309f6056df5",
+      "tests/test_pixel_checks.py": "33b4d355bc0acd2a398a2f0d2f8753da4a2c3ae228eafeb2532858aaacaaab8f",
+      "tests/test_runtime.py": "51a62465ef13fb35fa3aa6998455f4855ddf4bc3ad92b48928b2a3967ff44091",
+      "tests/test_tools.py": "bdc7c681061366c43343a7b14d904d6445aa9e7ec2d5cedd645a40c6089c279f",
+      "tests/test_ui_fixture.py": "787c426c504df05e6e5d73200f2bc49d6e2ad27d76ce21a1404eca8a490c9ccc",
+      "toolchain-lock.json": "ec0c5a685572c95042f5ec0f64b50f7b0c5eea8722511083a0b35b52a7fba5f7"
+    }
+  },
+  "source_after_sha256": "1e08a25dd58f00916e6c038dee57cd3ef452cedfff77230d8e1ddc7e4ba111cf",
+  "engine": {
+    "path": "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+    "sha256": "239e9d89c02c8e20f3a599da4b3efab2760b240daa889dd754e2fc2bcd8d0c7d",
+    "verification": "manifest-sha256",
+    "version": "4.4.1.stable.official.49a5bc7b6"
+  },
+  "template": {
+    "path": "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\templates\\windows_debug_x86_64.exe",
+    "sha256": "66b9216ef9fb127f33a357f048ad2f32e10b5311266a0b04925ef5780f760b9e",
+    "verification": "manifest-sha256"
+  },
+  "evidence": {
+    "engine": {
+      "path": "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "sha256": "239e9d89c02c8e20f3a599da4b3efab2760b240daa889dd754e2fc2bcd8d0c7d",
+      "verification": "manifest-sha256",
+      "version": "4.4.1.stable.official.49a5bc7b6"
+    },
+    "template": {
+      "path": "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\templates\\windows_debug_x86_64.exe",
+      "sha256": "66b9216ef9fb127f33a357f048ad2f32e10b5311266a0b04925ef5780f760b9e",
+      "verification": "manifest-sha256"
+    },
+    "adaptations": [
+      {
+        "target": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\reward\\game-dev-contract.json",
+        "field": "engine_version",
+        "from": "4.4.1",
+        "to": "4.4.1",
+        "reason": "仅隔离原创 fixture 的矩阵基线版本；来源工程不变"
+      }
+    ],
+    "toolchain": {
+      "version": "4.4.1",
+      "platform": "windows",
+      "archives": [
+        {
+          "name": "Godot_v4.4.1-stable_win64.exe.zip",
+          "sha512": "266978b803f7532edc69bdd5d8c4fdced0ea97aef1224a8879616398a2559e135520e186add06b532aa92bdfeecf6ac024634024de4b3abd69f6c34e6d6d0563"
+        },
+        {
+          "name": "Godot_v4.4.1-stable_export_templates.tpz",
+          "sha512": "8f461c7d6e91a0fbabfc95b1e4ca70ff1732c6f2920956a16b086ec2a85b5f7e238baf4dbce60dcc5630fae3bcb9a1fa2ae2027b92cb495c02d082705715e441"
+        }
+      ],
+      "sha256": {
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64.exe": "fd2ceb22082c52ea3fad66059e5acf625b4dada49482dbc376c94853b7af2e18",
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe": "239e9d89c02c8e20f3a599da4b3efab2760b240daa889dd754e2fc2bcd8d0c7d",
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\templates\\windows_debug_x86_64.exe": "66b9216ef9fb127f33a357f048ad2f32e10b5311266a0b04925ef5780f760b9e"
+      },
+      "manifest": {
+        "path": "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1-windows.json",
+        "sha256": "c583b9d8007beedf045d817346acb7658171f3ae991c01773e87ae0f373fe226"
+      }
+    },
+    "captures": [
+      {
+        "path": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\render.png",
+        "sha256": "62412c3776e00675eb0a8b495bc9e667995faa8f0ff31b399592afcf8120dbec"
+      },
+      {
+        "path": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-zh.png",
+        "sha256": "66603c50a04cb2cee380b5b3aa27fa599625432ed6ef3b6064c271ce1512df68"
+      }
+    ],
+    "export": {
+      "path": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export\\reward.exe",
+      "sha256": "b5c51479b9eaff5f5e1fac78b7917d947c313a9f22e34df13a3b52587e0f8d2b",
+      "platform": "Windows Desktop"
+    }
+  },
+  "commands": [
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-v"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "D:\\gameMaker\\GameDevSkills\\scripts\\validate_collection.py"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--version"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\check_project.py",
+      "check",
+      "--project",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\reward",
+      "--engine-version",
+      "4.4.1.stable.official.49a5bc7b6"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\reward",
+      "--editor",
+      "--import",
+      "--quit",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engine-import.engine.log"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\reward",
+      "--script",
+      "res://validate.gd",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engine-runtime.engine.log"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\reward",
+      "--script",
+      "res://check_asset.gd",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\asset-import.engine.log"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\with-skills",
+      "--editor",
+      "--import",
+      "--quit",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-import.engine.log"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\with-skills",
+      "--script",
+      "res://tests/smoke.gd",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-runtime.engine.log"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\with-skills",
+      "--script",
+      "D:\\gameMaker\\GameDevSkills\\tests\\results\\with-skills\\evidence\\coexist_smoke.gd",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\coexist-runtime.engine.log"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\with-skills",
+      "--position",
+      "-10000,-10000",
+      "--script",
+      "res://capture.gd",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-capture.engine.log",
+      "--",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-zh.png",
+      "zh"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\repair",
+      "--editor",
+      "--import",
+      "--quit",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\repair-import.engine.log"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\repair",
+      "--script",
+      "res://validate.gd",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\repair-runtime.engine.log"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\inspect_project.py",
+      "--project",
+      "D:\\gameMaker\\GameDevSkills\\tests\\fixtures\\engineering",
+      "--godot",
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--output",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engineering-headless"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "D:\\gameMaker\\GameDevSkills\\tests\\fixtures\\ui-kit\\run_fixture.py",
+      "--godot",
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--output",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit",
+      "--mutations",
+      "--render"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+      "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\inspect_project.py",
+      "--project",
+      "D:\\gameMaker\\GameDevSkills\\tests\\fixtures\\engineering",
+      "--godot",
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--output",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engineering-render",
+      "--render"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\reward",
+      "--position",
+      "-10000,-10000",
+      "--script",
+      "res://capture.gd",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\render-capture.engine.log",
+      "--",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\render.png"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\mutant-shared-state",
+      "--editor",
+      "--import",
+      "--quit",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\mutant-import.engine.log"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\mutant-shared-state",
+      "--script",
+      "res://validate.gd",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\mutant-shared-state.engine.log"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\reward",
+      "--export-debug",
+      "CI Test",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export\\reward.exe",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export.engine.log"
+    ],
+    [
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export\\reward.exe",
+      "--headless",
+      "--quit-after",
+      "20",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export-startup.engine.log"
+    ]
+  ],
+  "results": [
+    {
+      "name": "unit",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "OK",
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\unit.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\unit.log"
+      ]
+    },
+    {
+      "name": "collection",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "D:\\gameMaker\\GameDevSkills\\scripts\\validate_collection.py"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\collection.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\collection.log"
+      ]
+    },
+    {
+      "name": "skill-validator",
+      "requirement": "optional",
+      "status": "not-run",
+      "reason": "未指定外部官方校验器；仓库标准校验由 collection 执行",
+      "command": [],
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\skill-validator.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\skill-validator.log"
+      ]
+    },
+    {
+      "name": "engine-version",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--version"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engine-version.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engine-version.log"
+      ]
+    },
+    {
+      "name": "contract",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\check_project.py",
+        "check",
+        "--project",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\reward",
+        "--engine-version",
+        "4.4.1.stable.official.49a5bc7b6"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\contract.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\contract.log"
+      ]
+    },
+    {
+      "name": "engine-import",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\reward",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engine-import.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engine-import.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engine-import.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engine-import.engine.log"
+      ]
+    },
+    {
+      "name": "engine-runtime",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\reward",
+        "--script",
+        "res://validate.gd",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engine-runtime.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "RESULT: 0 failure(s)",
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engine-runtime.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engine-runtime.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engine-runtime.engine.log"
+      ]
+    },
+    {
+      "name": "asset-import",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\reward",
+        "--script",
+        "res://check_asset.gd",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\asset-import.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "ASSET_IMPORT_PASS",
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\asset-import.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\asset-import.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\asset-import.engine.log"
+      ]
+    },
+    {
+      "name": "with-skills-import",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\with-skills",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-import.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-import.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-import.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-import.engine.log"
+      ]
+    },
+    {
+      "name": "with-skills-runtime",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\with-skills",
+        "--script",
+        "res://tests/smoke.gd",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-runtime.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "RESULT: 56 checks; 0 failures",
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-runtime.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-runtime.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-runtime.engine.log"
+      ]
+    },
+    {
+      "name": "coexist-runtime",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\with-skills",
+        "--script",
+        "D:\\gameMaker\\GameDevSkills\\tests\\results\\with-skills\\evidence\\coexist_smoke.gd",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\coexist-runtime.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "RESULT: 11 checks; PASS",
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\coexist-runtime.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\coexist-runtime.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\coexist-runtime.engine.log"
+      ]
+    },
+    {
+      "name": "with-skills-capture",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--path",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\with-skills",
+        "--position",
+        "-10000,-10000",
+        "--script",
+        "res://capture.gd",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-capture.engine.log",
+        "--",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-zh.png",
+        "zh"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "CAPTURE_RESULT 0",
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-capture.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-capture.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\with-skills-capture.engine.log"
+      ]
+    },
+    {
+      "name": "repair-import",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\repair",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\repair-import.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\repair-import.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\repair-import.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\repair-import.engine.log"
+      ]
+    },
+    {
+      "name": "repair-runtime",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\repair",
+        "--script",
+        "res://validate.gd",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\repair-runtime.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "RESULT: 0 failure(s)",
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\repair-runtime.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\repair-runtime.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\repair-runtime.engine.log"
+      ]
+    },
+    {
+      "name": "engineering-headless",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\inspect_project.py",
+        "--project",
+        "D:\\gameMaker\\GameDevSkills\\tests\\fixtures\\engineering",
+        "--godot",
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--output",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engineering-headless"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engineering-headless.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engineering-headless.log"
+      ]
+    },
+    {
+      "name": "ui-kit-behavior",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "D:\\gameMaker\\GameDevSkills\\tests\\fixtures\\ui-kit\\run_fixture.py",
+        "--godot",
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--output",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit",
+        "--mutations",
+        "--render"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "\"status\": \"pass\"",
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit-behavior.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\ui-kit-behavior.log"
+      ]
+    },
+    {
+      "name": "engineering-render",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci-venv\\Scripts\\python.exe",
+        "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\inspect_project.py",
+        "--project",
+        "D:\\gameMaker\\GameDevSkills\\tests\\fixtures\\engineering",
+        "--godot",
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--output",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engineering-render",
+        "--render"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engineering-render.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\engineering-render.log"
+      ]
+    },
+    {
+      "name": "render-capture",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--path",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\reward",
+        "--position",
+        "-10000,-10000",
+        "--script",
+        "res://capture.gd",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\render-capture.engine.log",
+        "--",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\render.png"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "CAPTURE_RESULT 0",
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\render-capture.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\render-capture.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\render-capture.engine.log"
+      ]
+    },
+    {
+      "name": "mutant-import",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\mutant-shared-state",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\mutant-import.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\mutant-import.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\mutant-import.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\mutant-import.engine.log"
+      ]
+    },
+    {
+      "name": "mutant-shared-state",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\mutant-shared-state",
+        "--script",
+        "res://validate.gd",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\mutant-shared-state.engine.log"
+      ],
+      "exit_code": 1,
+      "expected_failure": true,
+      "marker": "FAIL: Enter claims only focused reward",
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\mutant-shared-state.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\mutant-shared-state.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\mutant-shared-state.engine.log"
+      ]
+    },
+    {
+      "name": "export",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\projects\\reward",
+        "--export-debug",
+        "CI Test",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export\\reward.exe",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export.engine.log"
+      ]
+    },
+    {
+      "name": "export-startup",
+      "requirement": "required",
+      "status": "pass",
+      "command": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export\\reward.exe",
+        "--headless",
+        "--quit-after",
+        "20",
+        "--log-file",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export-startup.engine.log"
+      ],
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null,
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export-startup.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export-startup.log",
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\export-startup.engine.log"
+      ]
+    },
+    {
+      "name": "source-unchanged",
+      "requirement": "required",
+      "status": "pass",
+      "reason": "来源工程及工具输入哈希保持一致",
+      "command": [],
+      "log": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\source-unchanged.log",
+      "evidence": [
+        "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\source-unchanged.log"
+      ]
+    }
+  ],
+  "limitations": [
+    "静态通过不代表引擎/视觉/物理设备验证",
+    "headless 帧时间仅作逻辑回归",
+    "本机可执行导出不代表签名、认证或商店审核"
+  ],
+  "environment": {
+    "python": "3.11.5 | packaged by Anaconda, Inc. | (main, Sep 11 2023, 13:26:23) [MSC v.1916 64 bit (AMD64)]",
+    "platform": "win32",
+    "os": "nt",
+    "packages": {
+      "PyYAML": "6.0.2",
+      "jsonschema": "4.23.0",
+      "attrs": "24.2.0",
+      "jsonschema-specifications": "2024.10.1",
+      "referencing": "0.35.1",
+      "rpds-py": "0.22.3"
+    }
+  }
+}

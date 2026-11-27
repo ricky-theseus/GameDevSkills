@@ -1,0 +1,237 @@
+{
+  "status": "incomplete",
+  "scope": "explicit-contract-and-limited-static-references",
+  "findings": [
+    {
+      "level": "review",
+      "rule": "dynamic-reference",
+      "target": ".agents/skills/gdev-verify/scripts/inspect_runtime.gd",
+      "message": "动态路径或非单字面参数需运行验证",
+      "applicability": "declared-or-discovered",
+      "evidence": "动态路径或非单字面参数需运行验证",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "level": "review",
+      "rule": "dynamic-reference",
+      "target": "audit-evidence/pixel_probe.gd",
+      "message": "动态路径或非单字面参数需运行验证",
+      "applicability": "declared-or-discovered",
+      "evidence": "动态路径或非单字面参数需运行验证",
+      "tool": "gdev-static/0.2"
+    }
+  ],
+  "coverage": [
+    {
+      "rule": "contract-schema",
+      "target": "D:\\gameMaker\\GameDevSkills\\.work\\v03-baseline\\pixel\\project\\game-dev-contract.json",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "schema_version=1；严格字段结构",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "engine-version",
+      "target": "engine_version",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "contract=None; supplied='4.4.1.stable.mono.official.49a5bc7b6'；显式版本声明，不代表引擎执行",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "pixel",
+      "target": "pixel",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "只验证设计记录结构；有效设置需 expected_settings 或引擎探针",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "decisions",
+      "target": "decisions",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "只验证设计记录结构；有效设置需 expected_settings 或引擎探针",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "runtime",
+      "target": "runtime",
+      "applicability": "declared",
+      "status": "not-run",
+      "evidence": "静态工具不执行引擎；资源解码、运行属性、UI与性能由 inspect_project 验证",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-path",
+      "target": "art/clean.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "文件存在、大小写匹配、路径在工程内且不经过链接",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-png",
+      "target": "art/clean.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "完整块序列、CRC、受限解压和扫描行结构；像素解码仍需引擎",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-size",
+      "target": "art/clean.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "IHDR=8x8",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-path",
+      "target": "art/hidden_rgb.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "文件存在、大小写匹配、路径在工程内且不经过链接",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-png",
+      "target": "art/hidden_rgb.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "完整块序列、CRC、受限解压和扫描行结构；像素解码仍需引擎",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-size",
+      "target": "art/hidden_rgb.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "IHDR=8x8",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-path",
+      "target": "art/stray_color.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "文件存在、大小写匹配、路径在工程内且不经过链接",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-png",
+      "target": "art/stray_color.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "完整块序列、CRC、受限解压和扫描行结构；像素解码仍需引擎",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-size",
+      "target": "art/stray_color.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "IHDR=8x8",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-path",
+      "target": "art/soft_edge.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "文件存在、大小写匹配、路径在工程内且不经过链接",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-png",
+      "target": "art/soft_edge.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "完整块序列、CRC、受限解压和扫描行结构；像素解码仍需引擎",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-size",
+      "target": "art/soft_edge.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "IHDR=8x8",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "translations",
+      "target": "translations",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "未声明 PO 检查",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "module-dependency",
+      "target": "dependencies",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "未声明模块边界",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-license",
+      "target": "assets",
+      "applicability": "declared",
+      "status": "not-run",
+      "evidence": "source/license 是声明，授权证据需人工复核",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "static-references",
+      "target": "project",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "仅扫描文本 ext_resource 和字面量 load/preload；动态/UID/二进制不在静态覆盖内",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "expected_settings",
+      "target": "expected_settings",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "仅验证显式契约；不会推测默认值",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "assets",
+      "target": "assets",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "仅验证显式契约；不会推测默认值",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "dynamic-reference",
+      "target": ".agents/skills/gdev-verify/scripts/inspect_runtime.gd",
+      "applicability": "declared",
+      "status": "not-run",
+      "evidence": "动态路径或非单字面参数需运行验证",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "dynamic-reference",
+      "target": "audit-evidence/pixel_probe.gd",
+      "applicability": "declared",
+      "status": "not-run",
+      "evidence": "动态路径或非单字面参数需运行验证",
+      "tool": "gdev-static/0.2"
+    }
+  ],
+  "evidence": {
+    "tool": "gdev-static/0.2",
+    "python": "3.11.5",
+    "engine_version_supplied": "4.4.1.stable.mono.official.49a5bc7b6"
+  },
+  "manual": [
+    "引擎解析/运行",
+    "视觉、运动与交互复核",
+    "来源授权证据",
+    "按风险选择目标设备与导出"
+  ]
+}

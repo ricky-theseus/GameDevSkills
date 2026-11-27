@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "path": "art/clean.png",
+      "source": "本仓库基线测试原创几何图",
+      "license": "仅测试作者原创，无第三方素材",
+      "size": [
+        8,
+        8
+      ]
+    },
+    {
+      "path": "art/hidden_rgb.png",
+      "source": "本仓库基线测试原创几何图",
+      "license": "仅测试作者原创，无第三方素材",
+      "size": [
+        8,
+        8
+      ]
+    },
+    {
+      "path": "art/stray_color.png",
+      "source": "本仓库基线测试原创几何图",
+      "license": "仅测试作者原创，无第三方素材",
+      "size": [
+        8,
+        8
+      ]
+    },
+    {
+      "path": "art/soft_edge.png",
+      "source": "本仓库基线测试原创几何图",
+      "license": "仅测试作者原创，无第三方素材",
+      "size": [
+        8,
+        8
+      ]
+    }
+  ]
+}

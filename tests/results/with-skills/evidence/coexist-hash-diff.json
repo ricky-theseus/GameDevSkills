@@ -1,0 +1,10 @@
+{
+  "before_count": 18,
+  "after_count": 18,
+  "changes": {
+    "i18n/zh.po": {
+      "before": "f93344b31c991f5c1552023e1fdbf4429da2e4c73e91d09a1921a07deb64b928",
+      "after": "56e9cf03b89648442aed6c5c013decd018829fa431218b8a7a22d384ec9a57cd"
+    }
+  }
+}

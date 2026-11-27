@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "changed": [
+    "i18n/zh.po"
+  ],
+  "out_of_scope": []
+}

@@ -1,0 +1,12 @@
+{
+  "command": [
+    "D:\\tools\\anaconda\\python.exe",
+    "scripts/lint_workflow.py"
+  ],
+  "version": "actionlint 1.7.7",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "timestamp": "2026-11-25T04:25:44.396440+00:00",
+  "workflow_sha256": "6b9c78536482251e252f949d41c19ab14000f0e0d603cb86f92f45b867b957e6"
+}

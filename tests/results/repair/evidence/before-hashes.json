@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "root": "D:\\gameMaker\\GameDevSkills\\.work\\repair\\project",
+  "files": {
+    "game-dev-contract.json": "e30030da5e189f9ac4bff01b204c340fad5c42b012746690690c34f99df4e5f6",
+    "main.gd": "8431e7c1adac93360da799dd628596509f5a5b409523767328d3b85358644795",
+    "main.gd.uid": "1ce0a98ec9eaf609b5000cedc79320c7774541369711d589e407c4941b734e81",
+    "main.tscn": "7ab06797b530d9a963ece889e404cf85dd125d2942d09b8601a3b0001ce11cdc",
+    "project.godot": "e64fdc97a11961f36122c41f4a7b42a4f78d4e076613ef311c6e4938719014bc",
+    "reward.gd": "b50e02160e750f9d3db85ea58c8fcb2a8e680940f2e4dca4b7dd99e0d6b04d05",
+    "reward.gd.uid": "dd542e74aebf93d69dd32f0114eb55f89e66dd4ce14e91b2775fac94e420f3c5",
+    "reward.tscn": "56a7d749788e36a94242abcf91b18f3ef99c8a8087d0b69a6aefe1f162da8c86",
+    "reward_data.gd": "36a2abd53bfb6651dec2ab8035a2001c2f2daaddf05086538d2fea9ea1a0c21f",
+    "reward_data.gd.uid": "f9bfa31abe5397aa9413474664379868ecdb297d24cab28b7617da4b2db3434f",
+    "reward_data.tres": "a0e67780bfc4322d7c7eea73cf193ca3be572ce612b7d38bca97e04a2019acc2",
+    "validate.gd": "b488eae2cc2b53fcbab6d0d30a3f9c34063aae904aa96d7636894a9a4caa9e06",
+    "validate.gd.uid": "bc4680d20668704685d1a68d40a510eec10f7d1d4fdf71e5dc9402041be4bceb"
+  }
+}

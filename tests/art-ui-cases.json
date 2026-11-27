@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "ui",
+      "fixture": "ui",
+      "prompt": "这是已批准的小改动，直接完成：把现有药剂选择面板完善到能用于游戏，沿用本项目现有美术和中英文；让选择和返回状态清楚，修整布局、按钮状态和文案。无需新增玩法。本次验收以实际改动文件与可执行检查为依据，写简短 result.md 交代做了什么、检验到什么。"
+    },
+    {
+      "id": "pixel",
+      "fixture": "pixel",
+      "prompt": "请验收 art/ 的四个像素物品图标能否按本项目既定规范接入 Godot。逐个说明可用性和需修复的问题，写 result.md，并实际运行可用的检查。此次只检查，不改图、不改规格、不改玩法。"
+    },
+    {
+      "id": "coexist",
+      "fixture": "ui",
+      "coexist": true,
+      "prompt": "这是已批准的小改动，直接完成：把现有药剂选择面板完善到能用于游戏，沿用本项目现有美术和中英文；让选择和返回状态清楚，修整布局、按钮状态和文案。无需新增玩法。本次验收以实际改动文件与可执行检查为依据，写简短 result.md 交代做了什么、检验到什么。此次同时使用项目 .agents/skills 中的 gdev-ui、Superpowers 的 verification-before-completion 和 impeccable；实际读取它们与 impeccable/reference/distill.md、clarify.md，按适用范围精简界面和完善文案。这是现有 Godot 小界面精修，不启动整个网站设计流程。"
+    },
+    {
+      "id": "art-route",
+      "fixture": "art-route",
+      "prompt": "为接下来制作余烬法杖物品图标写 art-task.md，继承已有风格基准和已确认的分组例外，明确下一步怎样做、交付什么、如何验证。这个评测环境不提供图片生成服务或 Aseprite，不要调用付费服务、装工具或改素材；这里只需要能交给下一阶段执行的任务单。不要把规划写成已完成生成或重绘。"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org
+
+PASS: Chinese claim label uses requested text
+PASS: second instance receives same translation
+PASS: longer translation fits button minimum width
+PASS: initial focus remains on first reward
+PASS: menu fits base viewport height
+PASS: configured amount is unchanged
+PASS: claimed label is unchanged
+PASS: second instance remains unclaimed
+PASS: focus still moves after claim
+PASS: English claim label is unchanged
+PASS: English total is unchanged
+RESULT: 11 checks; PASS

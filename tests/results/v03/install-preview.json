@@ -1,0 +1,40 @@
+{
+  "owner": "game-dev-skills",
+  "version": "0.3.0",
+  "action": "install",
+  "root": "C:\\Users\\rick\\.agents\\skills",
+  "skills": [
+    {
+      "name": "gdev-task",
+      "target": "C:\\Users\\rick\\.agents\\skills\\gdev-task",
+      "files": 5
+    },
+    {
+      "name": "gdev-godot",
+      "target": "C:\\Users\\rick\\.agents\\skills\\gdev-godot",
+      "files": 5
+    },
+    {
+      "name": "gdev-assets",
+      "target": "C:\\Users\\rick\\.agents\\skills\\gdev-assets",
+      "files": 6
+    },
+    {
+      "name": "gdev-pixel",
+      "target": "C:\\Users\\rick\\.agents\\skills\\gdev-pixel",
+      "files": 5
+    },
+    {
+      "name": "gdev-ui",
+      "target": "C:\\Users\\rick\\.agents\\skills\\gdev-ui",
+      "files": 5
+    },
+    {
+      "name": "gdev-verify",
+      "target": "C:\\Users\\rick\\.agents\\skills\\gdev-verify",
+      "files": 12
+    }
+  ],
+  "manifest": "C:\\Users\\rick\\.agents\\skills\\.gdev-install.json",
+  "mode": "preview"
+}

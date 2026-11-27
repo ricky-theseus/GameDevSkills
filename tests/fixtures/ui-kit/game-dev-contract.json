@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "engine_version": null,
+  "runtime": {
+    "scenes": [
+      "res://main.tscn"
+    ],
+    "ui": [
+      {
+        "scene": "res://main.tscn",
+        "node": "Panel/Columns/Title",
+        "locales": [
+          "en",
+          "de"
+        ],
+        "require_fit": true,
+        "require_focus": false,
+        "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .:üöäÜÖÄß"
+      },
+      {
+        "scene": "res://main.tscn",
+        "node": "Panel/Columns/Body/Items/Blade",
+        "locales": [
+          "en",
+          "de"
+        ],
+        "require_fit": true,
+        "require_focus": true,
+        "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .:üöäÜÖÄß"
+      },
+      {
+        "scene": "res://main.tscn",
+        "node": "Panel/Columns/Body/Items/Prism",
+        "locales": [
+          "en",
+          "de"
+        ],
+        "require_fit": true,
+        "require_focus": false,
+        "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .:üöäÜÖÄß"
+      },
+      {
+        "scene": "res://main.tscn",
+        "node": "Panel/Columns/Body/Items/Requirement",
+        "locales": [
+          "en",
+          "de"
+        ],
+        "require_fit": true,
+        "require_focus": false,
+        "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .:üöäÜÖÄß"
+      },
+      {
+        "scene": "res://main.tscn",
+        "node": "Panel/Columns/Body/Details/Name",
+        "locales": [
+          "en",
+          "de"
+        ],
+        "require_fit": true,
+        "require_focus": false,
+        "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .:üöäÜÖÄß"
+      },
+      {
+        "scene": "res://main.tscn",
+        "node": "Panel/Columns/Body/Details/Mechanics",
+        "locales": [
+          "en",
+          "de"
+        ],
+        "require_fit": true,
+        "require_focus": false,
+        "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .:üöäÜÖÄß"
+      },
+      {
+        "scene": "res://main.tscn",
+        "node": "Panel/Columns/Body/Details/Flavor",
+        "locales": [
+          "en",
+          "de"
+        ],
+        "require_fit": true,
+        "require_focus": false,
+        "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .:üöäÜÖÄß"
+      },
+      {
+        "scene": "res://main.tscn",
+        "node": "Panel/Columns/Actions/Equip",
+        "locales": [
+          "en",
+          "de"
+        ],
+        "require_fit": true,
+        "require_focus": true,
+        "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .:üöäÜÖÄß"
+      },
+      {
+        "scene": "res://main.tscn",
+        "node": "Panel/Columns/Actions/Back",
+        "locales": [
+          "en",
+          "de"
+        ],
+        "require_fit": true,
+        "require_focus": true,
+        "glyphs": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .:üöäÜÖÄß"
+      }
+    ]
+  }
+}

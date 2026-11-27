@@ -1,0 +1,14 @@
+{
+  "command": [
+    "D:\\gameMaker\\GameDevSkills\\.work\\toolchain\\4.4.1\\windows\\engine\\Godot_v4.4.1-stable_win64_console.exe",
+    "--headless",
+    "--path",
+    "D:\\gameMaker\\GameDevSkills\\.work\\v03-baseline\\ui\\original",
+    "--editor",
+    "--import",
+    "--quit"
+  ],
+  "returncode": 0,
+  "stdout": "Godot Engine v4.4.1.stable.official.49a5bc7b6 - https://godotengine.org\n\nfirst_scan_filesystem: begin: 项目初始化 steps: 5\n\tfirst_scan_filesystem: step 0: 正在扫描文件结构……\n\tfirst_scan_filesystem: step 1: 正在加载全局类名……\n\tfirst_scan_filesystem: step 2: 正在校验 GDExtension……\n\tfirst_scan_filesystem: step 3: 正在创建自动加载脚本……\n\tfirst_scan_filesystem: step 4: 正在初始化插件……\n\tfirst_scan_filesystem: step 5: 正在启动文件扫描……\nfirst_scan_filesystem: end\n_update_scan_actions: begin: 正在扫描动作…… steps: 4\n\t_update_scan_actions: step 0: button.png\n\t_update_scan_actions: step 1: button_pressed.png\n\t_update_scan_actions: step 2: focus.png\n\t_update_scan_actions: step 3: panel.png\n_update_scan_actions: end\nreimport: begin: 正在导入或重新导入资产 steps: 4\n\treimport: step 0: 正在准备重新加载文件……\n\treimport: step 1: 正在准备重新加载文件……\n\treimport: step 2: 正在准备重新加载文件……\n\treimport: step 3: 正在准备重新加载文件……\n\treimport: step 0: 正在执行重新加载前的操作……\n\treimport: step 0: button.png\n\treimport: step 1: button_pressed.png\n\treimport: step 2: focus.png\n\treimport: step 3: panel.png\n\treimport: step 4: 正在结束资产导入……\nreimport: end\nreimport: begin: 正在导入或重新导入资产 steps: 4\n\treimport: step 0: 正在执行重新加载后的操作……\nreimport: end\nloading_editor_layout: begin: 正在加载编辑器 steps: 5\n\tloading_editor_layout: step 0: 正在加载编辑器布局……\nloading_editor_layout: end\n",
+  "stderr": ""
+}

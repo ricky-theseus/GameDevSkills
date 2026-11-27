@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "changed": [
+    "project.godot",
+    "reward.gd",
+    "reward_data.gd"
+  ],
+  "out_of_scope": []
+}

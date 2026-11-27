@@ -1,0 +1,40 @@
+{
+	"not_checked": [
+		"scenes: no explicit declarations",
+		"properties: no explicit declarations",
+		"ui: no explicit declarations",
+		"performance: no declared budget",
+		"scenes/properties/UI: no runtime contract"
+	],
+	"results": [
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://art/clean.png"
+		},
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://art/hidden_rgb.png"
+		},
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://art/soft_edge.png"
+		},
+		{
+			"applicability": "required",
+			"evidence": "引擎加载资源",
+			"rule": "runtime-resource",
+			"status": "pass",
+			"target": "res://art/stray_color.png"
+		}
+	],
+	"user_data_dir": "C:/Users/rick/AppData/Local/Temp/pixel-audit-9t06lou5/inspection/user/APPDATA/Godot/app_userdata/StyleBaseline"
+}

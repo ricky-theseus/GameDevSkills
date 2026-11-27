@@ -1,0 +1,29 @@
+msgid ""
+msgstr ""
+"Language: zh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "APP_TITLE"
+msgstr "奖励花园"
+
+msgid "REWARD_NAME"
+msgstr "星火"
+
+msgid "VALUE"
+msgstr "+%d 星火"
+
+msgid "CLAIM"
+msgstr "领取奖励"
+
+msgid "CLAIMED"
+msgstr "已领取"
+
+msgid "UNAVAILABLE"
+msgstr "暂不可用"
+
+msgid "TOTAL"
+msgstr "总计：%d 星火"
+
+msgid "SWITCH_LANGUAGE"
+msgstr "English / 中文"

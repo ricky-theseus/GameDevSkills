@@ -1,0 +1,6 @@
+interface:
+  display_name: "像素一致性检查"
+  short_description: "按项目风格和色板检查导出像素、原生密度、缩放及相机稳定性"
+  default_prompt: "请用 $gdev-pixel 检查项目像素风格、交付色板与实际渲染的一致性。"
+policy:
+  allow_implicit_invocation: true

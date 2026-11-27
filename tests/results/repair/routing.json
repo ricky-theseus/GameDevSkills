@@ -1,0 +1,16 @@
+{
+  "basis": "仅根据 skills 下六个 SKILL.md 的 name/description，未读取正文时完成选择",
+  "mode": "description-only; requests not executed",
+  "cases": [
+    {"id": 1, "request": "Godot 两个箱子领取状态串了", "skills": ["gdev-godot"], "reason": "复用场景共享状态属于 Godot 实现与审查范围。"},
+    {"id": 2, "request": "Godot 像素角色移动抖动", "skills": ["gdev-pixel"], "reason": "像素移动抖动和显示稳定性直接匹配像素技能。"},
+    {"id": 3, "request": "把外部 PNG 图集接入 Godot 并保留来源", "skills": ["gdev-assets"], "reason": "资源导入、图集规格和来源记录由资源技能完整覆盖。"},
+    {"id": 4, "request": "Godot 菜单切中文后按钮截断且手柄焦点丢失", "skills": ["gdev-ui"], "reason": "本地化布局与手柄焦点同属 Godot Control UI。"},
+    {"id": 5, "request": "发布前检查现有 Windows 导出预设", "skills": ["gdev-verify"], "reason": "现有导出预设的发布验收属于验证范围，不需要实现技能。"},
+    {"id": 6, "request": "修改 React 网页 CSS", "skills": [], "reason": "网页 CSS 被 UI 描述明确排除，其他描述也不适用。"},
+    {"id": 7, "request": "推荐几款像素游戏", "skills": [], "reason": "游戏推荐被入口描述排除，未请求像素项目实现或检查。"},
+    {"id": 8, "request": "润色游戏策划文档文字", "skills": [], "reason": "只读文档润色被入口描述排除，不涉及工程修改。"},
+    {"id": 9, "request": "新 Godot 原型要确认工程参数与规则", "skills": ["gdev-task"], "reason": "需要确定项目工程约束，直接匹配任务入口。"},
+    {"id": 10, "request": "高清 Godot UI 修改文字颜色，无像素风要求", "skills": ["gdev-ui"], "reason": "Control/Theme 的普通 UI 修改只需要 UI 技能，像素技能明确排除此情况。"}
+  ]
+}

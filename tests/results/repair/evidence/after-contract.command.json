@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\tools\\anaconda\\python.exe",
+    "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\check_project.py",
+    "check",
+    "--project",
+    "D:\\gameMaker\\GameDevSkills\\.work\\repair\\project"
+  ],
+  "returncode": 0,
+  "timeout_seconds": 45,
+  "environment_overrides": {
+    "APPDATA": "D:\\gameMaker\\GameDevSkills\\.work\\repair\\runtime\\appdata",
+    "LOCALAPPDATA": "D:\\gameMaker\\GameDevSkills\\.work\\repair\\runtime\\localappdata",
+    "TEMP": "D:\\gameMaker\\GameDevSkills\\.work\\repair\\runtime\\temp",
+    "TMP": "D:\\gameMaker\\GameDevSkills\\.work\\repair\\runtime\\tmp",
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Godot 工程规范"
+  short_description: "检查 Godot 场景、资源所有权、信号连接及异步生命周期"
+  default_prompt: "请用 $gdev-godot 检查当前 Godot 实现及其生命周期边界。"
+policy:
+  allow_implicit_invocation: true

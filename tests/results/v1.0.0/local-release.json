@@ -1,0 +1,230 @@
+{
+  "release": "1.0.0",
+  "date": "2026-11-27",
+  "environment": "Windows / Godot 4.5.1",
+  "scope": "Pre-publication local workspace release profile; cloud CI validates the Git checkout separately.",
+  "status": "pass",
+  "run_id": "20261127T050526Z-a5751bcffc35",
+  "source_sha256": "13db6a9686ac07132cf910a869532d1dd4b0a1bb02bfc6b1d0c08c3fc8426b40",
+  "engine": {
+    "sha256": "f0336c8b2ae039d39767a64c416f01b1b49d95d8dde87724012874dd4be1c1a8",
+    "verification": "manifest-sha256",
+    "version": "4.5.1.stable.official.f62fdbde1"
+  },
+  "template": {
+    "sha256": "30a3e5433e3858660e5d948f309b76dafe5542f753ae4341de725b313cc16a43",
+    "verification": "manifest-sha256"
+  },
+  "checks": [
+    {
+      "name": "unit",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "OK"
+    },
+    {
+      "name": "collection",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null
+    },
+    {
+      "name": "format-gdev-assets",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "Skill is valid!"
+    },
+    {
+      "name": "format-gdev-godot",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "Skill is valid!"
+    },
+    {
+      "name": "format-gdev-pixel",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "Skill is valid!"
+    },
+    {
+      "name": "format-gdev-task",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "Skill is valid!"
+    },
+    {
+      "name": "format-gdev-ui",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "Skill is valid!"
+    },
+    {
+      "name": "format-gdev-verify",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "Skill is valid!"
+    },
+    {
+      "name": "engine-version",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null
+    },
+    {
+      "name": "contract",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null
+    },
+    {
+      "name": "engine-import",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null
+    },
+    {
+      "name": "engine-runtime",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "RESULT: 0 failure(s)"
+    },
+    {
+      "name": "asset-import",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "ASSET_IMPORT_PASS"
+    },
+    {
+      "name": "with-skills-import",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null
+    },
+    {
+      "name": "with-skills-runtime",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "RESULT: 56 checks; 0 failures"
+    },
+    {
+      "name": "coexist-runtime",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "RESULT: 11 checks; PASS"
+    },
+    {
+      "name": "repair-import",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null
+    },
+    {
+      "name": "repair-runtime",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "RESULT: 0 failure(s)"
+    },
+    {
+      "name": "engineering-headless",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null
+    },
+    {
+      "name": "ui-kit-behavior",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": "\"status\": \"pass\""
+    },
+    {
+      "name": "render-capture",
+      "requirement": "optional",
+      "status": "not-run",
+      "reason": "未请求桌面渲染；无截图或渲染验证通过声明"
+    },
+    {
+      "name": "mutant-import",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null
+    },
+    {
+      "name": "mutant-shared-state",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 1,
+      "expected_failure": true,
+      "marker": "FAIL: Enter claims only focused reward"
+    },
+    {
+      "name": "export",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null
+    },
+    {
+      "name": "export-startup",
+      "requirement": "required",
+      "status": "pass",
+      "exit_code": 0,
+      "expected_failure": false,
+      "marker": null
+    },
+    {
+      "name": "source-unchanged",
+      "requirement": "required",
+      "status": "pass",
+      "reason": "来源工程及工具输入哈希保持一致"
+    }
+  ],
+  "unit_tests": {
+    "collected": 96,
+    "passed": 91,
+    "skipped": 5
+  },
+  "raw_logs": "Retained locally under .work/ci/v1.0.0-local-release; not bundled in this compact record."
+}

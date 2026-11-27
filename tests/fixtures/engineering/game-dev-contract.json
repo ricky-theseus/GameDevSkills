@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "engine_version": null,
+  "runtime": {
+    "scenes": ["res://main.tscn"],
+    "properties": [
+      {"scene":"res://main.tscn","node":".","property":"nested_isolated","expected":true},
+      {"scene":"res://main.tscn","node":".","property":"cancelled_safe","expected":true},
+      {"scene":"res://main.tscn","node":".","property":"corrupt_save_safe","expected":true},
+      {"scene":"res://main.tscn","node":".","property":"migration_safe","expected":true},
+      {"scene":"res://main.tscn","node":".","property":"camera_sample_safe","expected":true},
+      {"scene":"res://main.tscn","node":".","property":"modal_focus_safe","expected":true},
+      {"scene":"res://main.tscn","node":"Pixel","property":"texture_filter","expected":1},
+      {"scene":"res://main.tscn","node":"Pixel","property":"scale","expected":"(2.0, 2.0)"}
+    ],
+    "ui":[{"scene":"res://main.tscn","node":"Menu/Modal/Button","locales":["en","zh"],"require_focus":true,"require_fit":true,"glyphs":"Continue"}],
+    "performance":{"scene":"res://main.tscn","frames":30,"warmup_frames":5,"max_frame_p95_ms":100.0,"max_memory_mb":256.0}
+  }
+}

@@ -1,0 +1,26 @@
+test_bad_contract (test_tools.CheckerTests.test_bad_contract) ... ok
+test_binary_source_needs_engine (test_tools.CheckerTests.test_binary_source_needs_engine) ... ok
+test_case_mismatch_missing_and_dynamic_references (test_tools.CheckerTests.test_case_mismatch_missing_and_dynamic_references) ... ok
+test_missing_contract_and_implicit_setting_incomplete (test_tools.CheckerTests.test_missing_contract_and_implicit_setting_incomplete) ... ok
+test_missing_explicit_main_scene (test_tools.CheckerTests.test_missing_explicit_main_scene) ... ok
+test_pass_is_read_only_and_not_fixed_viewport (test_tools.CheckerTests.test_pass_is_read_only_and_not_fixed_viewport) ... ok
+test_png_size_grid_hash_and_path (test_tools.CheckerTests.test_png_size_grid_hash_and_path) ... ok
+test_runtime_override_not_claimed_as_effective_pass (test_tools.CheckerTests.test_runtime_override_not_claimed_as_effective_pass) ... ok
+test_scope_detects_added_changed_deleted (test_tools.CheckerTests.test_scope_detects_added_changed_deleted) ... ok
+test_snapshot_cannot_write_project (test_tools.CheckerTests.test_snapshot_cannot_write_project) ... ok
+test_uid_and_script_heuristic_require_engine (test_tools.CheckerTests.test_uid_and_script_heuristic_require_engine) ... ok
+test_wrong_setting_and_scoped_exception (test_tools.CheckerTests.test_wrong_setting_and_scoped_exception) ... ok
+test_collision_not_owned (test_tools.InstallTests.test_collision_not_owned) ... ok
+test_failed_rollback_retains_recovery_backup (test_tools.InstallTests.test_failed_rollback_retains_recovery_backup) ... ok
+test_failed_update_rolls_back (test_tools.InstallTests.test_failed_update_rolls_back) ... ok
+test_forged_manifest_other_skill_not_deleted (test_tools.InstallTests.test_forged_manifest_other_skill_not_deleted) ... ok
+test_link_is_refused_when_os_supports_it (test_tools.InstallTests.test_link_is_refused_when_os_supports_it) ... skipped '当前系统未授权创建符号链接'
+test_malformed_manifest_returns_structured_block (test_tools.InstallTests.test_malformed_manifest_returns_structured_block) ... ok
+test_modified_and_extra_files_refuse_update_uninstall (test_tools.InstallTests.test_modified_and_extra_files_refuse_update_uninstall) ... ok
+test_preview_install_update_uninstall_keeps_others (test_tools.InstallTests.test_preview_install_update_uninstall_keeps_others) ... ok
+test_windows_junction_refused (test_tools.InstallTests.test_windows_junction_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 8.672s
+
+OK (skipped=1)

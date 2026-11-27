@@ -1,0 +1,14 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+ERROR: FreeType: Error loading font: '' (face_index=0).
+   at: _ensure_cache_for_size (modules/text_server_adv/text_server_adv.cpp:1449)
+ERROR: Condition "!_ensure_cache_for_size(fd, size, ffsd)" is true. Returning: Dictionary()
+   at: _font_supported_variation_list (modules/text_server_adv/text_server_adv.cpp:4346)
+ERROR: Parameter "mem" is null.
+   at: alloc_static (core/os/memory.cpp:111)
+ERROR: Parameter "mem_new" is null.
+   at: _alloc (./core/templates/cowdata.h:384)
+ERROR: Parameter "mem" is null.
+   at: realloc_static (core/os/memory.cpp:165)
+
+================================================================

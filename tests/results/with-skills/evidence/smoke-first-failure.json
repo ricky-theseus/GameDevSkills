@@ -1,0 +1,15 @@
+{
+  "command": [
+    "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+    "--headless",
+    "--path",
+    "D:\\gameMaker\\GameDevSkills\\.work\\with-skills\\project",
+    "--script",
+    "res://tests/smoke.gd"
+  ],
+  "exit_code": 1,
+  "error_lines": [
+    "FAIL: original icon uses a 16 by 16 native cell"
+  ],
+  "log": "smoke.log"
+}

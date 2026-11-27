@@ -1,0 +1,29 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "APP_TITLE"
+msgstr "REWARD GARDEN"
+
+msgid "REWARD_NAME"
+msgstr "Spark"
+
+msgid "VALUE"
+msgstr "+%d sparks"
+
+msgid "CLAIM"
+msgstr "Claim"
+
+msgid "CLAIMED"
+msgstr "Claimed"
+
+msgid "UNAVAILABLE"
+msgstr "Unavailable"
+
+msgid "TOTAL"
+msgstr "Total: %d sparks"
+
+msgid "SWITCH_LANGUAGE"
+msgstr "中文 / English"

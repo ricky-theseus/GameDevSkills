@@ -1,0 +1,121 @@
+{
+	"assets": [
+		{
+			"accepted": true,
+			"alpha_counts": {
+				"255": 64
+			},
+			"bad_alpha": [],
+			"bad_colors": [],
+			"hidden_rgb": [],
+			"imported_size": [
+				8,
+				8
+			],
+			"mipmaps": false,
+			"path": "res://art/clean.png",
+			"size": [
+				8,
+				8
+			],
+			"visible_rgb": {
+				"#223344": 32,
+				"#CC8844": 32
+			}
+		},
+		{
+			"accepted": true,
+			"alpha_counts": {
+				"0": 1,
+				"255": 63
+			},
+			"bad_alpha": [],
+			"bad_colors": [],
+			"hidden_rgb": [
+				{
+					"rgb": "#0B1621",
+					"x": 0,
+					"y": 0
+				}
+			],
+			"imported_size": [
+				8,
+				8
+			],
+			"mipmaps": false,
+			"path": "res://art/hidden_rgb.png",
+			"size": [
+				8,
+				8
+			],
+			"visible_rgb": {
+				"#223344": 31,
+				"#CC8844": 32
+			}
+		},
+		{
+			"accepted": false,
+			"alpha_counts": {
+				"255": 64
+			},
+			"bad_alpha": [],
+			"bad_colors": [
+				{
+					"alpha": 255,
+					"rgb": "#233344",
+					"x": 4,
+					"y": 2
+				}
+			],
+			"hidden_rgb": [],
+			"imported_size": [
+				8,
+				8
+			],
+			"mipmaps": false,
+			"path": "res://art/stray_color.png",
+			"size": [
+				8,
+				8
+			],
+			"visible_rgb": {
+				"#223344": 32,
+				"#233344": 1,
+				"#CC8844": 31
+			}
+		},
+		{
+			"accepted": false,
+			"alpha_counts": {
+				"127": 1,
+				"255": 63
+			},
+			"bad_alpha": [
+				{
+					"alpha": 127,
+					"rgb": "#223344",
+					"x": 2,
+					"y": 1
+				}
+			],
+			"bad_colors": [],
+			"hidden_rgb": [],
+			"imported_size": [
+				8,
+				8
+			],
+			"mipmaps": false,
+			"path": "res://art/soft_edge.png",
+			"size": [
+				8,
+				8
+			],
+			"visible_rgb": {
+				"#223344": 32,
+				"#CC8844": 32
+			}
+		}
+	],
+	"default_texture_filter": 1,
+	"root_texture_filter": 1
+}

@@ -1,0 +1,281 @@
+{
+  "status": "pass",
+  "commands": [
+    {
+      "name": "version",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--version"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "behavior-import",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/baseline",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/behavior-import.engine.log"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "behavior",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/baseline",
+        "--log-file",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/behavior.engine.log",
+        "--script",
+        "res://validate.gd",
+        "--",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/behavior.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "runtime-contract",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/linux-venv/bin/python",
+        "/var/tmp/gdev-v03-lkkjz0oo/skills/gdev-verify/scripts/inspect_project.py",
+        "--project",
+        "/var/tmp/gdev-v03-lkkjz0oo/tests/fixtures/ui-kit",
+        "--godot",
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--output",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/runtime"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "missing-theme-import",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/missing-theme",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/missing-theme-import.engine.log"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "missing-theme",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/missing-theme",
+        "--log-file",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/missing-theme.engine.log",
+        "--script",
+        "res://validate.gd",
+        "--",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/missing-theme.json"
+      ],
+      "exit_code": 1
+    },
+    {
+      "name": "image-replaces-text-import",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/image-replaces-text",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/image-replaces-text-import.engine.log"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "image-replaces-text",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/image-replaces-text",
+        "--log-file",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/image-replaces-text.engine.log",
+        "--script",
+        "res://validate.gd",
+        "--",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/image-replaces-text.json"
+      ],
+      "exit_code": 1
+    },
+    {
+      "name": "wrong-translation-key-import",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-translation-key",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-translation-key-import.engine.log"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "wrong-translation-key",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-translation-key",
+        "--log-file",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-translation-key.engine.log",
+        "--script",
+        "res://validate.gd",
+        "--",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-translation-key.json"
+      ],
+      "exit_code": 1
+    },
+    {
+      "name": "wrong-mechanics-import",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-mechanics",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-mechanics-import.engine.log"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "wrong-mechanics",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-mechanics",
+        "--log-file",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-mechanics.engine.log",
+        "--script",
+        "res://validate.gd",
+        "--",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-mechanics.json"
+      ],
+      "exit_code": 1
+    },
+    {
+      "name": "wrong-focus-import",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-focus",
+        "--editor",
+        "--import",
+        "--quit",
+        "--log-file",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-focus-import.engine.log"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "wrong-focus",
+      "argv": [
+        "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+        "--headless",
+        "--path",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-focus",
+        "--log-file",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-focus.engine.log",
+        "--script",
+        "res://validate.gd",
+        "--",
+        "/var/tmp/gdev-v03-lkkjz0oo/.work/ci/linux-4.4.1/ui-kit/wrong-focus.json"
+      ],
+      "exit_code": 1
+    }
+  ],
+  "mutations": [
+    {
+      "name": "missing-theme",
+      "expected_failure": "theme-assigned",
+      "detected": true
+    },
+    {
+      "name": "image-replaces-text",
+      "expected_failure": "text-control:Panel/Columns/Body/Details/Flavor",
+      "detected": true
+    },
+    {
+      "name": "wrong-translation-key",
+      "expected_failure": "translation:en:Panel/Columns/Body/Details/Mechanics",
+      "detected": true
+    },
+    {
+      "name": "wrong-mechanics",
+      "expected_failure": "translation:en:Panel/Columns/Body/Details/Mechanics",
+      "detected": true
+    },
+    {
+      "name": "wrong-focus",
+      "expected_failure": "initial-focus",
+      "detected": true
+    }
+  ],
+  "tested_locales": [
+    "en",
+    "de"
+  ],
+  "source_sha256": {
+    "README.md": "96f9ec9a42e4ff590c4514ae960477fc2730877ecaab0eb0923669213adfd911",
+    "capture.gd": "90c9268c822bda1e3474c54e4575fb7a2838875fef7883be19e50136126e823d",
+    "de.po": "e72b3bd1eb79a6b9dc9360bb68cbb87ea2c33ce6c749f0e29e319e4be3623ee1",
+    "en.po": "492c9efe6484c9836e52e09dfdc20bb52c0b8f55af99850dbd4e26d7a0ebd1b6",
+    "game-dev-contract.json": "efcee79262ddc000f7033844a513cd94839f413ac111c7c66fecb2a7ed302a60",
+    "generate_kit.py": "d2042c937a8a03e2a55c7dff53f69fa8eb0e439a72533ead4d1426bf6e4b0d24",
+    "items.json": "a4adb73f48b5c49df12caf15f3cc8f3ae5bb1eb76d9b21d061f6b1a3a2459c99",
+    "kit/blade.png": "2ede91e612cd68cbf0a75e5c1463e6485ad84fe4b833dffd5ed4f0ca97927677",
+    "kit/disabled.png": "bcb39d14da194241c5663121f233b769754fed46ba4a8afb91c70165040f89e3",
+    "kit/focus.png": "0583b490b4e423b075a15e4e2cf7691ad09567e1b9807a209318a6b8a8a00a52",
+    "kit/hover.png": "16780015bf9faa9764becbbe53bc09b354ed9d6fa43db054395207e69daf7e44",
+    "kit/normal.png": "7fef3d86fae5555cec6bcce0157752c08299fbe2c48fd940122a70ec7cc590a7",
+    "kit/panel.png": "b3d116dd1b38c2130bb1079a7eff4589379428319ad1ba1c0a14c84f71c04556",
+    "kit/pressed.png": "311865ec8280b9db16f3aece5a3a57001e41751f75cea25d70973a3b8e606448",
+    "kit_theme.tres": "b8ac3eba8731fc6df082754ea830f7bd1e1783030ddff58c4f95c00969148686",
+    "main.gd": "284a9bde04f0e867cbd39506b6ed2e1f29c8fa1f014d6117ccf95164a5322bc5",
+    "main.tscn": "6b7b2f53b9e6c64a748dce0fa86c382e39243d75ca92e257fe7fc69191b2ed50",
+    "project.godot": "aec191249ed5daf40a6cd8f09a50ac72db33500db0e2ce90171a0f6877d33e6e",
+    "run_fixture.py": "c12549316470130b7a21e3d68f8008c175bc685b7e44195ff4e01822711f1c1d",
+    "validate.gd": "823398360436b74bab2be4419ad0ff45d9a19977854c89d705839b39598ab093"
+  },
+  "captures": [],
+  "not_tested": [
+    "CJK",
+    "RTL",
+    "physical keyboard/gamepad/touch",
+    "target device"
+  ],
+  "engine": {
+    "path": "/mnt/d/gameMaker/GameDevSkills/.work/toolchain/4.4.1/linux/engine/Godot_v4.4.1-stable_linux.x86_64",
+    "sha256": "54215149d52efb1d653a3dec39d0993587bdf5daa2c56e787b5ee88417fb1339",
+    "version": "4.4.1.stable.official.49a5bc7b6"
+  },
+  "behavior_checks": 112,
+  "source_cache_unchanged": true,
+  "source_unchanged": true
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "engine_version": "4.4.1",
+  "expected_settings": {
+    "display/window/size/viewport_width": 320,
+    "display/window/size/viewport_height": 180,
+    "display/window/stretch/mode": "viewport",
+    "display/window/stretch/aspect": "keep",
+    "display/window/stretch/scale_mode": "integer",
+    "rendering/textures/canvas_textures/default_texture_filter": 0
+  },
+  "pixel": {
+    "native_unit_px": [16, 16],
+    "viewport": [320, 180],
+    "scale_policy": "integer; keep aspect with letterboxing",
+    "font_policy": "SystemFont permitted by user; Microsoft YaHei with system fallback; no bundled font",
+    "camera_policy": "static UI, no Camera2D"
+  },
+  "assets": [],
+  "exceptions": [],
+  "decisions": [
+    "Reward geometry is original procedural drawing at native 16x16; no commercial assets or external bitmap inputs.",
+    "Two Reward instances share read-only Resource configuration; runtime state belongs to scene nodes.",
+    "UI may use system fonts. No Autoload, persistence, export presets, installation, commit or visible application windows."
+  ]
+}

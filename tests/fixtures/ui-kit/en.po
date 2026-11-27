@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "PACK"
+msgstr "Field kit"
+
+msgid "BLADE"
+msgstr "Ember knife"
+
+msgid "PRISM"
+msgstr "Storm prism"
+
+msgid "LEVEL"
+msgstr "Requires level {level}"
+
+msgid "BURN"
+msgstr "On hit: burn for {damage} damage over {duration} seconds."
+
+msgid "FLAVOR"
+msgstr "The forge is cold. The edge remembers."
+
+msgid "EQUIP"
+msgstr "Equip"
+
+msgid "BACK"
+msgstr "Back"
+
+msgid "EQUIPPED"
+msgstr "Equipped"
+
+msgid "OPEN"
+msgstr "Pack"
+

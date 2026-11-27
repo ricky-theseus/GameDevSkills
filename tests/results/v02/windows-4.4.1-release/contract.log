@@ -1,0 +1,178 @@
+{
+  "status": "pass",
+  "scope": "explicit-contract-and-limited-static-references",
+  "findings": [],
+  "coverage": [
+    {
+      "rule": "contract-schema",
+      "target": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\windows-4.4.1-release\\projects\\reward\\game-dev-contract.json",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "schema_version=1；严格字段结构",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "engine-version",
+      "target": "engine_version",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "contract='4.4.1'; supplied='4.4.1.stable.official.49a5bc7b6'；显式版本声明，不代表引擎执行",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "pixel",
+      "target": "pixel",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "只验证设计记录结构；有效设置需 expected_settings 或引擎探针",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "decisions",
+      "target": "decisions",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "只验证设计记录结构；有效设置需 expected_settings 或引擎探针",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "runtime",
+      "target": "runtime",
+      "applicability": "declared",
+      "status": "not-run",
+      "evidence": "静态工具不执行引擎；资源解码、运行属性、UI与性能由 inspect_project 验证",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "setting-value",
+      "target": "display/window/size/viewport_width",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "project.godot 显式值 320；有效运行值仍需引擎确认",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "setting-value",
+      "target": "display/window/size/viewport_height",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "project.godot 显式值 180；有效运行值仍需引擎确认",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "setting-value",
+      "target": "display/window/stretch/mode",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "project.godot 显式值 'viewport'；有效运行值仍需引擎确认",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "setting-value",
+      "target": "display/window/stretch/scale_mode",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "project.godot 显式值 'integer'；有效运行值仍需引擎确认",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "setting-value",
+      "target": "rendering/textures/canvas_textures/default_texture_filter",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "project.godot 显式值 0；有效运行值仍需引擎确认",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-path",
+      "target": "assets/coin.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "文件存在、大小写匹配、路径在工程内且不经过链接",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-png",
+      "target": "assets/coin.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "完整块序列、CRC、受限解压和扫描行结构；像素解码仍需引擎",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-size",
+      "target": "assets/coin.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "IHDR=16x16",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-grid",
+      "target": "assets/coin.png",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "IHDR=16x16; frame=16x16",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "translations",
+      "target": "translations",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "未声明 PO 检查",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "module-dependency",
+      "target": "dependencies",
+      "applicability": "not-declared",
+      "status": "not-applicable",
+      "evidence": "未声明模块边界",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "asset-license",
+      "target": "assets",
+      "applicability": "declared",
+      "status": "not-run",
+      "evidence": "source/license 是声明，授权证据需人工复核",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "static-references",
+      "target": "project",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "仅扫描文本 ext_resource 和字面量 load/preload；动态/UID/二进制不在静态覆盖内",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "expected_settings",
+      "target": "expected_settings",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "仅验证显式契约；不会推测默认值",
+      "tool": "gdev-static/0.2"
+    },
+    {
+      "rule": "assets",
+      "target": "assets",
+      "applicability": "declared",
+      "status": "checked",
+      "evidence": "仅验证显式契约；不会推测默认值",
+      "tool": "gdev-static/0.2"
+    }
+  ],
+  "evidence": {
+    "tool": "gdev-static/0.2",
+    "python": "3.11.5",
+    "engine_version_supplied": "4.4.1.stable.official.49a5bc7b6"
+  },
+  "manual": [
+    "引擎解析/运行",
+    "视觉、运动与交互复核",
+    "来源授权证据",
+    "按风险选择目标设备与导出"
+  ]
+}

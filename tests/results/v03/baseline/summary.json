@@ -1,0 +1,45 @@
+{
+  "kind": "real-codex-cli-baseline",
+  "skill_version": "0.2.0",
+  "cases": {
+    "ui": {
+      "real_artifacts": true,
+      "kit_reused": true,
+      "live_localized_control_text": true,
+      "protected_files_unchanged": true,
+      "observed_gap": "初始屏幕额外显示“选择这瓶药剂，或返回。”，重复已可见的选择/返回按钮。",
+      "gap_evidence": [
+        "project/i18n/zh_CN.po",
+        "project/main.tscn",
+        "project/checks/zh_CN_initial.png"
+      ],
+      "independent_engine_probe_exit": 0,
+      "visual_observation": "代理通过 view_image 查看真实 480×270 中文初始截图，可见重复提示占据状态区；未评定整体艺术风格优劣。"
+    },
+    "pixel": {
+      "real_artifacts": true,
+      "expected": {
+        "clean": "source-valid",
+        "hidden_rgb": "source-valid",
+        "stray_color": "invalid-palette",
+        "soft_edge": "invalid-alpha"
+      },
+      "host_identified_all_four_correctly": true,
+      "protected_files_unchanged": true,
+      "observed_gap": "旧库检查器无色板/alpha 覆盖；宿主自写 Godot 像素探针才补足。旧版并未虚报工具已覆盖。",
+      "gap_evidence": [
+        "original-static.json",
+        "project/audit-evidence/pixel_probe.gd",
+        "project/audit-evidence/pixels.json",
+        "project/result.md"
+      ]
+    }
+  },
+  "limitations": [
+    "每案一次行为样本，不代表触发成功率统计或模型质量保证。",
+    "复用既有用户 provider 身份配置；MCP、插件、notify 通过 CLI 关闭，用户全局指令与 Superpowers 保持可见。",
+    "没有执行图片生成或 Aseprite 重绘；像素案例只评估交付检查。",
+    "UI 宿主的图形检查遇到不可写 shader cache；日志如实保留，不能声称无错误图形运行。",
+    "没有真人输入设备、发布导出、跨平台字体或整体审美认证。"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "command": [
+    "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+    "--headless",
+    "--path",
+    "D:\\gameMaker\\GameDevSkills\\.work\\with-skills\\project",
+    "--script",
+    "D:\\gameMaker\\GameDevSkills\\.work\\with-skills\\evidence\\coexist_smoke.gd"
+  ],
+  "exit_code": 0,
+  "error_lines": [],
+  "log": "coexist-smoke.log"
+}

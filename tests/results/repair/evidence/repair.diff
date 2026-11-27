@@ -1,0 +1,32 @@
+--- before/reward.gd
++++ after/reward.gd
+@@ -5,11 +5,7 @@
+ 
+ @export var data: RewardData
+ # 配置可以共享；领取状态只属于当前场景实例。
+-var is_claimed: bool:
+-	get:
+-		return data.was_claimed
+-	set(value):
+-		data.was_claimed = value
++var is_claimed: bool = false
+ var claim_count: int = 0
+ 
+ @onready var title: Label = $Content/Title
+--- before/reward_data.gd
++++ after/reward_data.gd
+@@ -6,5 +6,3 @@
+ @export var name_zh: String = "补给"
+ @export_range(1, 999) var amount: int = 10
+ @export var tint: Color = Color(1, 0.76, 0.24)
+-
+-var was_claimed: bool = false
+--- before/project.godot
++++ after/project.godot
+@@ -17,5 +17,5 @@
+ renderer/rendering_method="gl_compatibility"
+ renderer/rendering_method.mobile="gl_compatibility"
+ textures/default_filters/use_nearest_mipmap_filter=false
+-textures/canvas_textures/default_texture_filter=1
++textures/canvas_textures/default_texture_filter=0
+ environment/defaults/default_clear_color=Color(0.06, 0.08, 0.12, 1)

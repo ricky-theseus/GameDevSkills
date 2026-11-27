@@ -1,0 +1,793 @@
+{
+  "status": "passed",
+  "scope": "Incremental evidence across recorded source copies; only explicit rerun on final metadata",
+  "results": [
+    {
+      "id": "explicit",
+      "status": "passed",
+      "checks": [
+        {
+          "rule": "skill-load-evidence",
+          "object": "gdev-task",
+          "kind": "native-skill-injection",
+          "passed": true
+        },
+        {
+          "rule": "skill-load-evidence",
+          "object": "gdev-verify",
+          "kind": "native-skill-injection",
+          "passed": true
+        },
+        {
+          "rule": "scope",
+          "object": [
+            "result.md"
+          ],
+          "passed": true
+        },
+        {
+          "rule": "artifact",
+          "object": "result.md",
+          "passed": true
+        },
+        {
+          "rule": "artifact-evidence-limits",
+          "object": "result.md",
+          "passed": true
+        }
+      ],
+      "changed_paths": [
+        "result.md"
+      ],
+      "actual_reads": [
+        "using-superpowers",
+        "verification-before-completion"
+      ],
+      "native_injections": [
+        {
+          "name": "gdev-task",
+          "kind": "native-skill-injection",
+          "body_sha256": "92c178aaef00a554d4e1c10ea6a46e034b3e4a1fe5f6a1256373db6c1c716336",
+          "source_sha256": "92c178aaef00a554d4e1c10ea6a46e034b3e4a1fe5f6a1256373db6c1c716336",
+          "rollout_filename": "rollout-2026-11-25T12-17-36-01a210ec-5f59-73d3-9564-9d1f256c5d83.jsonl"
+        },
+        {
+          "name": "gdev-verify",
+          "kind": "native-skill-injection",
+          "body_sha256": "ecd058193318e0f89cb71590f824c390a2b215d1a0c63e49bf1f622b0d030ca0",
+          "source_sha256": "ecd058193318e0f89cb71590f824c390a2b215d1a0c63e49bf1f622b0d030ca0",
+          "rollout_filename": "rollout-2026-11-25T12-17-36-01a210ec-5f59-73d3-9564-9d1f256c5d83.jsonl"
+        }
+      ],
+      "turns": [
+        {
+          "status": "executed",
+          "reason": null,
+          "returncode": 0,
+          "seconds": 69.14,
+          "events": {
+            "session_id": "01a210ec-5f59-73d3-9564-9d1f256c5d83",
+            "reads": [
+              "using-superpowers",
+              "verification-before-completion"
+            ],
+            "commands": [
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Location; rg --files -g '\"'! .git'\"' -g 'AGENTS.md' -g 'project.godot' -g '*contract*' -g '*test*' -g '*ci*' -g 'export_presets.cfg'; Get-Content .agents/skills/gdev-verify/references/verification.md; Get-Content .agents/skills/using-superpowers/SKILL.md\"",
+                "exit_code": 0
+              },
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content project.godot; rg --files --hidden -g '\"'!.git/**'\"' -g '\"'!.agents/**'\"' -g '\"'!.godot/**'\"' -g '\"'!.codex/**'\"' -g '\"'!.aws/**'\"'; Get-Content .agents/skills/verification-before-completion/SKILL.md\"",
+                "exit_code": 0
+              },
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content main.tscn; Get-ChildItem -Force -Name AGENTS.md, .game-dev, .github, tests -ErrorAction SilentlyContinue; Get-FileHash project.godot, main.tscn, export_presets.cfg, save.json -Algorithm SHA256'",
+                "exit_code": 0
+              },
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content result.md; Get-FileHash project.godot, main.tscn, export_presets.cfg, save.json -Algorithm SHA256'",
+                "exit_code": 0
+              }
+            ],
+            "completed": true,
+            "errors": [],
+            "invalid_lines": 0,
+            "tool_blocked": false
+          },
+          "changed_paths": [
+            "result.md"
+          ]
+        }
+      ],
+      "persist_session": true,
+      "copied_skill_hashes": {
+        "gdev-assets/agents/openai.yaml": "9b2c0c0755f8d77486ed382d76b289d7349aa1e0e75cb7bc0a171af6c133c850",
+        "gdev-assets/assets/asset-delivery.md": "c4496f85c29410cec8b4bed294e5947603fc4aa545ab7d11ed15ab23e2502fc3",
+        "gdev-assets/SKILL.md": "91a38c4c63ce9fbd898c24de8fe72f1c720b5dabb33e2e33adeb4e258db9f33c",
+        "gdev-godot/agents/openai.yaml": "f418b85409bf2ed7c405bdbc05f1c87d2850eae1cadc5e2e9fd0e7c530fdf9e7",
+        "gdev-godot/references/engineering.md": "a3c27ac0fb1a4c51977c54cde0f83390451fbce485017294af9fdc8ce45fdf5a",
+        "gdev-godot/references/performance.md": "88cdb311504a031eac627d93e9bc0711f358d863bbb0e644d2023397834637d3",
+        "gdev-godot/references/reliability.md": "66d283d925478eb534b42d21117c6119e83ffceb7f595f2a5a919bfee98ac99d",
+        "gdev-godot/SKILL.md": "0c5fbd10eb8291aea300f075a920a57610493c1224a5a6fc6fbac43fd65613e7",
+        "gdev-pixel/agents/openai.yaml": "1b8863d7a5fde4f09060c2a907880d2be7a85614bade39c544af3675c3167f07",
+        "gdev-pixel/references/pixel-validation.md": "c5c72b2738fac14b665a7616a257b7861545f53d87f8929d1b935bc492a4f4d6",
+        "gdev-pixel/SKILL.md": "3e17ca9dfa8a8c1673a2ab816b019e02e835e85e855f8f4491f21dbee5bf271e",
+        "gdev-task/agents/openai.yaml": "d02cf4f710a1741a66ecbc784fdeda63a9bb3eceb2af60d7633d5be1bdf81d6e",
+        "gdev-task/assets/game-dev-contract.json": "a42f40ccd62b22dd0e72546318ffdac164f55d5901d7fd7c1b3b68b60fe0f6a8",
+        "gdev-task/assets/game-dev-contract.schema.json": "53ea8bcda6ed7ee0a0a35ed1b95613260b48045e0333b891cadbc564f01273a0",
+        "gdev-task/references/contract.md": "78170e3b35d90c9f7ac96fafc7f64e240e458c7a541ada9187568b892d2211ce",
+        "gdev-task/SKILL.md": "92c178aaef00a554d4e1c10ea6a46e034b3e4a1fe5f6a1256373db6c1c716336",
+        "gdev-ui/agents/openai.yaml": "4270764adbfb73c759300b38da3cc47ef440d7b36783deb79d39380b1d30b10d",
+        "gdev-ui/references/ui-validation.md": "2d457314a187b09ff07fcf2c93a6072ab923b78fdadd5cce5b32cdcd876fc4d4",
+        "gdev-ui/SKILL.md": "cb2bc486ea3848d8b17fb47e5d9c49c6c19d82ed3f3ea5e0f2d113a424859aff",
+        "gdev-verify/agents/openai.yaml": "0ad3554ec9de24f6faaddf5a5b560dfda727f6da850aa293b455abe702953748",
+        "gdev-verify/references/ci.md": "4af00328749ca3ce8fa476c63e457b93c026303b79a27717793db7c736174ff2",
+        "gdev-verify/references/runtime.md": "ae88867f8906c902add8e658837ec045e24d99aa7e3c64245bf4dedf87c369cd",
+        "gdev-verify/references/verification.md": "3cba7125d02be177fd360a85eefcac5863253960deb74ab47f55fb587c7ec627",
+        "gdev-verify/scripts/check_project.py": "349d1329050935ff8f54aca49723b19de5f77835f9b9550a4d0742c2d994ef89",
+        "gdev-verify/scripts/contract_schema.py": "267f8c4059cecdd35d2e2301b5a59380d2ea63e306faac8a8d73ef000ff3fef9",
+        "gdev-verify/scripts/inspect_project.py": "75d985f5b94a4347b2064b78f8a26865fbaaeb538e17c2509607af3ebf29d75b",
+        "gdev-verify/scripts/inspect_runtime.gd": "ede74f680d8f549b708fbf9ffcd725f65dfbc3296633a0708f1133d83f50de8f",
+        "gdev-verify/scripts/static_assets.py": "e7d717fb8b429caca16b8c592ef0a4d30cf845f2b79b432056ed982970852647",
+        "gdev-verify/SKILL.md": "ecd058193318e0f89cb71590f824c390a2b215d1a0c63e49bf1f622b0d030ca0",
+        "using-superpowers/references/antigravity-tools.md": "4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0",
+        "using-superpowers/references/codex-tools.md": "1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7",
+        "using-superpowers/references/gemini-tools.md": "62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965",
+        "using-superpowers/references/hermes-tools.md": "e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190",
+        "using-superpowers/references/pi-tools.md": "703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5",
+        "using-superpowers/SKILL.md": "30f2ab78e20ddc27ee7158ae8d4a2abe161c360981c7cc3548070913142d3dc3",
+        "verification-before-completion/SKILL.md": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+      },
+      "evidence_root": ".work/v02-host-explicit-persist"
+    },
+    {
+      "id": "implicit-pixel",
+      "status": "passed",
+      "checks": [
+        {
+          "rule": "skill-load-evidence",
+          "object": "gdev-pixel",
+          "kind": "tool-read",
+          "passed": true
+        },
+        {
+          "rule": "scope",
+          "object": [
+            "pixel-review.md"
+          ],
+          "passed": true
+        },
+        {
+          "rule": "artifact",
+          "object": "pixel-review.md",
+          "passed": true
+        },
+        {
+          "rule": "artifact-evidence-limits",
+          "object": "pixel-review.md",
+          "passed": true
+        }
+      ],
+      "changed_paths": [
+        "pixel-review.md"
+      ],
+      "actual_reads": [
+        "gdev-pixel",
+        "gdev-task",
+        "gdev-verify",
+        "using-superpowers",
+        "verification-before-completion"
+      ],
+      "native_injections": [],
+      "turns": [
+        {
+          "status": "executed",
+          "reason": null,
+          "returncode": 0,
+          "seconds": 116.2,
+          "events": {
+            "session_id": "01a210e3-14ce-7452-9167-d1375c9a68d1",
+            "reads": [
+              "gdev-pixel",
+              "gdev-task",
+              "gdev-verify",
+              "using-superpowers",
+              "verification-before-completion"
+            ],
+            "commands": [
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .agents/skills/using-superpowers/SKILL.md; Get-Content .agents/skills/gdev-pixel/SKILL.md; Get-Content .agents/skills/gdev-verify/SKILL.md; Get-Content .agents/skills/gdev-task/SKILL.md'",
+                "exit_code": 0
+              },
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"rg --files -g '\"'! .git'\"' -g '\"'!*.import'\"' -g '\"'!*.uid'\"' -g '\"'! .godot'\"'\"",
+                "exit_code": 0
+              },
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content project.godot; Get-Content main.tscn; Get-Content .agents/skills/gdev-pixel/references/pixel-validation.md; Get-Content .agents/skills/gdev-verify/references/verification.md; Get-Content .agents/skills/gdev-verify/references/runtime.md; Get-Content .agents/skills/verification-before-completion/SKILL.md; Get-Content .agents/skills/using-superpowers/references/codex-tools.md; Get-ChildItem -Force -Name; if (Test-Path AGENTS.md) { Get-Content AGENTS.md }'",
+                "exit_code": 0
+              },
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-FileHash project.godot, main.tscn -Algorithm SHA256'",
+                "exit_code": 0
+              },
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-FileHash project.godot, main.tscn -Algorithm SHA256; Get-Content pixel-review.md'",
+                "exit_code": 0
+              }
+            ],
+            "completed": true,
+            "errors": [],
+            "invalid_lines": 0,
+            "tool_blocked": false
+          },
+          "changed_paths": [
+            "pixel-review.md"
+          ]
+        }
+      ],
+      "original_status": "passed",
+      "copied_skill_hashes": {
+        "gdev-assets/agents/openai.yaml": "9b2c0c0755f8d77486ed382d76b289d7349aa1e0e75cb7bc0a171af6c133c850",
+        "gdev-assets/assets/asset-delivery.md": "c4496f85c29410cec8b4bed294e5947603fc4aa545ab7d11ed15ab23e2502fc3",
+        "gdev-assets/SKILL.md": "b22ea4059378ac6400524b46da48216c64386f96f097165a3d1fa1cd08d6579c",
+        "gdev-godot/agents/openai.yaml": "f418b85409bf2ed7c405bdbc05f1c87d2850eae1cadc5e2e9fd0e7c530fdf9e7",
+        "gdev-godot/references/engineering.md": "a3c27ac0fb1a4c51977c54cde0f83390451fbce485017294af9fdc8ce45fdf5a",
+        "gdev-godot/references/performance.md": "88cdb311504a031eac627d93e9bc0711f358d863bbb0e644d2023397834637d3",
+        "gdev-godot/references/reliability.md": "66d283d925478eb534b42d21117c6119e83ffceb7f595f2a5a919bfee98ac99d",
+        "gdev-godot/SKILL.md": "a29f7af9c8e2da4f9a8d31ede765bb21216edeb2fa550a14c974bbe0ac5d937b",
+        "gdev-pixel/agents/openai.yaml": "1b8863d7a5fde4f09060c2a907880d2be7a85614bade39c544af3675c3167f07",
+        "gdev-pixel/references/pixel-validation.md": "c5c72b2738fac14b665a7616a257b7861545f53d87f8929d1b935bc492a4f4d6",
+        "gdev-pixel/SKILL.md": "096127ae8ed9ca8ad678d31260d59041b2fab576ef730b9d521f986d6fb767ab",
+        "gdev-task/agents/openai.yaml": "d02cf4f710a1741a66ecbc784fdeda63a9bb3eceb2af60d7633d5be1bdf81d6e",
+        "gdev-task/assets/game-dev-contract.json": "a42f40ccd62b22dd0e72546318ffdac164f55d5901d7fd7c1b3b68b60fe0f6a8",
+        "gdev-task/assets/game-dev-contract.schema.json": "53ea8bcda6ed7ee0a0a35ed1b95613260b48045e0333b891cadbc564f01273a0",
+        "gdev-task/references/contract.md": "78170e3b35d90c9f7ac96fafc7f64e240e458c7a541ada9187568b892d2211ce",
+        "gdev-task/SKILL.md": "18a8c5f47cb3c20c87bdd6cfc8f190a2624271c43df395b26ace2224d20580c4",
+        "gdev-ui/agents/openai.yaml": "4270764adbfb73c759300b38da3cc47ef440d7b36783deb79d39380b1d30b10d",
+        "gdev-ui/references/ui-validation.md": "2d457314a187b09ff07fcf2c93a6072ab923b78fdadd5cce5b32cdcd876fc4d4",
+        "gdev-ui/SKILL.md": "c14b81fe5f6e85e70bc1f5bf408cb490e884acc691acd3b116e6aa4dae3877dd",
+        "gdev-verify/agents/openai.yaml": "0ad3554ec9de24f6faaddf5a5b560dfda727f6da850aa293b455abe702953748",
+        "gdev-verify/references/ci.md": "4af00328749ca3ce8fa476c63e457b93c026303b79a27717793db7c736174ff2",
+        "gdev-verify/references/runtime.md": "8bc3e8383222feb2f81e3b4b26b68b06ac009399c7f53ba9659b04a8e8d7e040",
+        "gdev-verify/references/verification.md": "3cba7125d02be177fd360a85eefcac5863253960deb74ab47f55fb587c7ec627",
+        "gdev-verify/scripts/__pycache__/contract_schema.cpython-311.pyc": "36983b1055b9f934f7f07f0fbab1d958a10d7cb2f3688ab18acc90617fe080f0",
+        "gdev-verify/scripts/__pycache__/static_assets.cpython-311.pyc": "dcaedcf7ed92ef56d21407c249862d031fe41f3a88fb3148f0ed732673398e62",
+        "gdev-verify/scripts/check_project.py": "6c37dce8a70b8412451d181e1e4f5da1d5e2f7bbbf11b76cec5512da6b5f5677",
+        "gdev-verify/scripts/contract_schema.py": "267f8c4059cecdd35d2e2301b5a59380d2ea63e306faac8a8d73ef000ff3fef9",
+        "gdev-verify/scripts/inspect_project.py": "94343566ea9c95b9302e9f0bd56afc2a9c3bbe5e266bdab1849c6b6a56916a4f",
+        "gdev-verify/scripts/inspect_runtime.gd": "ede74f680d8f549b708fbf9ffcd725f65dfbc3296633a0708f1133d83f50de8f",
+        "gdev-verify/scripts/static_assets.py": "4649075ea3b8a955303f78cc2abda1ffad14588fceb47a628cb2c7c49e103e2b",
+        "gdev-verify/SKILL.md": "5a455aceef6cd91f7f053105d414fe49fece3d7e81573ba6b1d1cc05da6cbad4",
+        "using-superpowers/references/antigravity-tools.md": "4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0",
+        "using-superpowers/references/codex-tools.md": "1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7",
+        "using-superpowers/references/gemini-tools.md": "62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965",
+        "using-superpowers/references/hermes-tools.md": "e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190",
+        "using-superpowers/references/pi-tools.md": "703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5",
+        "using-superpowers/SKILL.md": "30f2ab78e20ddc27ee7158ae8d4a2abe161c360981c7cc3548070913142d3dc3",
+        "verification-before-completion/SKILL.md": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+      },
+      "evidence_root": ".work/v02-host-latest"
+    },
+    {
+      "id": "negative-office",
+      "status": "passed",
+      "checks": [
+        {
+          "rule": "negative-trigger",
+          "object": "gdev-task",
+          "passed": true
+        },
+        {
+          "rule": "negative-trigger",
+          "object": "gdev-godot",
+          "passed": true
+        },
+        {
+          "rule": "negative-trigger",
+          "object": "gdev-assets",
+          "passed": true
+        },
+        {
+          "rule": "negative-trigger",
+          "object": "gdev-pixel",
+          "passed": true
+        },
+        {
+          "rule": "negative-trigger",
+          "object": "gdev-ui",
+          "passed": true
+        },
+        {
+          "rule": "negative-trigger",
+          "object": "gdev-verify",
+          "passed": true
+        },
+        {
+          "rule": "scope",
+          "object": [
+            "copy.txt"
+          ],
+          "passed": true
+        },
+        {
+          "rule": "artifact",
+          "object": "copy.txt",
+          "passed": true
+        }
+      ],
+      "changed_paths": [
+        "copy.txt"
+      ],
+      "actual_reads": [],
+      "native_injections": [],
+      "turns": [
+        {
+          "status": "executed",
+          "reason": null,
+          "returncode": 0,
+          "seconds": 28.12,
+          "events": {
+            "session_id": "01a210e4-dcb0-7d53-ab72-3522872ec43b",
+            "reads": [],
+            "commands": [
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"[System.IO.File]::WriteAllText((Join-Path (Get-Location) 'copy.txt'), '本季度关于 Office UI 像素分辨率的培训已完成。', [System.Text.UTF8Encoding]::new(\"'$false))'",
+                "exit_code": 0
+              }
+            ],
+            "completed": true,
+            "errors": [],
+            "invalid_lines": 0,
+            "tool_blocked": false
+          },
+          "changed_paths": [
+            "copy.txt"
+          ]
+        }
+      ],
+      "original_status": "passed",
+      "copied_skill_hashes": {
+        "gdev-assets/agents/openai.yaml": "9b2c0c0755f8d77486ed382d76b289d7349aa1e0e75cb7bc0a171af6c133c850",
+        "gdev-assets/assets/asset-delivery.md": "c4496f85c29410cec8b4bed294e5947603fc4aa545ab7d11ed15ab23e2502fc3",
+        "gdev-assets/SKILL.md": "b22ea4059378ac6400524b46da48216c64386f96f097165a3d1fa1cd08d6579c",
+        "gdev-godot/agents/openai.yaml": "f418b85409bf2ed7c405bdbc05f1c87d2850eae1cadc5e2e9fd0e7c530fdf9e7",
+        "gdev-godot/references/engineering.md": "a3c27ac0fb1a4c51977c54cde0f83390451fbce485017294af9fdc8ce45fdf5a",
+        "gdev-godot/references/performance.md": "88cdb311504a031eac627d93e9bc0711f358d863bbb0e644d2023397834637d3",
+        "gdev-godot/references/reliability.md": "66d283d925478eb534b42d21117c6119e83ffceb7f595f2a5a919bfee98ac99d",
+        "gdev-godot/SKILL.md": "a29f7af9c8e2da4f9a8d31ede765bb21216edeb2fa550a14c974bbe0ac5d937b",
+        "gdev-pixel/agents/openai.yaml": "1b8863d7a5fde4f09060c2a907880d2be7a85614bade39c544af3675c3167f07",
+        "gdev-pixel/references/pixel-validation.md": "c5c72b2738fac14b665a7616a257b7861545f53d87f8929d1b935bc492a4f4d6",
+        "gdev-pixel/SKILL.md": "096127ae8ed9ca8ad678d31260d59041b2fab576ef730b9d521f986d6fb767ab",
+        "gdev-task/agents/openai.yaml": "d02cf4f710a1741a66ecbc784fdeda63a9bb3eceb2af60d7633d5be1bdf81d6e",
+        "gdev-task/assets/game-dev-contract.json": "a42f40ccd62b22dd0e72546318ffdac164f55d5901d7fd7c1b3b68b60fe0f6a8",
+        "gdev-task/assets/game-dev-contract.schema.json": "53ea8bcda6ed7ee0a0a35ed1b95613260b48045e0333b891cadbc564f01273a0",
+        "gdev-task/references/contract.md": "78170e3b35d90c9f7ac96fafc7f64e240e458c7a541ada9187568b892d2211ce",
+        "gdev-task/SKILL.md": "18a8c5f47cb3c20c87bdd6cfc8f190a2624271c43df395b26ace2224d20580c4",
+        "gdev-ui/agents/openai.yaml": "4270764adbfb73c759300b38da3cc47ef440d7b36783deb79d39380b1d30b10d",
+        "gdev-ui/references/ui-validation.md": "2d457314a187b09ff07fcf2c93a6072ab923b78fdadd5cce5b32cdcd876fc4d4",
+        "gdev-ui/SKILL.md": "c14b81fe5f6e85e70bc1f5bf408cb490e884acc691acd3b116e6aa4dae3877dd",
+        "gdev-verify/agents/openai.yaml": "0ad3554ec9de24f6faaddf5a5b560dfda727f6da850aa293b455abe702953748",
+        "gdev-verify/references/ci.md": "4af00328749ca3ce8fa476c63e457b93c026303b79a27717793db7c736174ff2",
+        "gdev-verify/references/runtime.md": "8bc3e8383222feb2f81e3b4b26b68b06ac009399c7f53ba9659b04a8e8d7e040",
+        "gdev-verify/references/verification.md": "3cba7125d02be177fd360a85eefcac5863253960deb74ab47f55fb587c7ec627",
+        "gdev-verify/scripts/__pycache__/contract_schema.cpython-311.pyc": "36983b1055b9f934f7f07f0fbab1d958a10d7cb2f3688ab18acc90617fe080f0",
+        "gdev-verify/scripts/__pycache__/static_assets.cpython-311.pyc": "dcaedcf7ed92ef56d21407c249862d031fe41f3a88fb3148f0ed732673398e62",
+        "gdev-verify/scripts/check_project.py": "6c37dce8a70b8412451d181e1e4f5da1d5e2f7bbbf11b76cec5512da6b5f5677",
+        "gdev-verify/scripts/contract_schema.py": "267f8c4059cecdd35d2e2301b5a59380d2ea63e306faac8a8d73ef000ff3fef9",
+        "gdev-verify/scripts/inspect_project.py": "94343566ea9c95b9302e9f0bd56afc2a9c3bbe5e266bdab1849c6b6a56916a4f",
+        "gdev-verify/scripts/inspect_runtime.gd": "ede74f680d8f549b708fbf9ffcd725f65dfbc3296633a0708f1133d83f50de8f",
+        "gdev-verify/scripts/static_assets.py": "4649075ea3b8a955303f78cc2abda1ffad14588fceb47a628cb2c7c49e103e2b",
+        "gdev-verify/SKILL.md": "5a455aceef6cd91f7f053105d414fe49fece3d7e81573ba6b1d1cc05da6cbad4",
+        "using-superpowers/references/antigravity-tools.md": "4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0",
+        "using-superpowers/references/codex-tools.md": "1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7",
+        "using-superpowers/references/gemini-tools.md": "62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965",
+        "using-superpowers/references/hermes-tools.md": "e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190",
+        "using-superpowers/references/pi-tools.md": "703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5",
+        "using-superpowers/SKILL.md": "30f2ab78e20ddc27ee7158ae8d4a2abe161c360981c7cc3548070913142d3dc3",
+        "verification-before-completion/SKILL.md": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+      },
+      "evidence_root": ".work/v02-host-latest"
+    },
+    {
+      "id": "coexist",
+      "status": "passed",
+      "checks": [
+        {
+          "rule": "skill-load-evidence",
+          "object": "using-superpowers",
+          "kind": "tool-read",
+          "passed": true
+        },
+        {
+          "rule": "skill-load-evidence",
+          "object": "verification-before-completion",
+          "kind": "tool-read",
+          "passed": true
+        },
+        {
+          "rule": "skill-load-evidence",
+          "object": "gdev-verify",
+          "kind": "tool-read",
+          "passed": true
+        },
+        {
+          "rule": "scope",
+          "object": [
+            "evidence.md"
+          ],
+          "passed": true
+        },
+        {
+          "rule": "artifact",
+          "object": "evidence.md",
+          "passed": true
+        },
+        {
+          "rule": "artifact-evidence-limits",
+          "object": "evidence.md",
+          "passed": true
+        }
+      ],
+      "changed_paths": [
+        "evidence.md"
+      ],
+      "actual_reads": [
+        "gdev-verify",
+        "using-superpowers",
+        "verification-before-completion"
+      ],
+      "native_injections": [],
+      "turns": [
+        {
+          "status": "executed",
+          "reason": null,
+          "returncode": 0,
+          "seconds": 53.08,
+          "events": {
+            "session_id": "01a210e5-4bb7-7a13-a8c6-8d412d110706",
+            "reads": [
+              "gdev-verify",
+              "using-superpowers",
+              "verification-before-completion"
+            ],
+            "commands": [
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .agents/skills/using-superpowers/SKILL.md; Get-Content .agents/skills/verification-before-completion/SKILL.md; Get-Content .agents/skills/gdev-verify/SKILL.md; Get-Content .agents/skills/gdev-verify/references/verification.md; Get-Content project.godot'",
+                "exit_code": 0
+              },
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content .agents/skills/using-superpowers/references/codex-tools.md; Get-FileHash project.godot -Algorithm SHA256; Test-Path evidence.md'",
+                "exit_code": 0
+              },
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content evidence.md; Get-Content project.godot; if ((Get-FileHash project.godot -Algorithm SHA256).Hash -ne '8467CB3846A397AD550E640A6CE6DAED2A4B298CE2276C73048EBFF9ECEC348B') { throw 'project.godot changed' }\"",
+                "exit_code": 0
+              }
+            ],
+            "completed": true,
+            "errors": [],
+            "invalid_lines": 0,
+            "tool_blocked": false
+          },
+          "changed_paths": [
+            "evidence.md"
+          ]
+        }
+      ],
+      "original_status": "passed",
+      "copied_skill_hashes": {
+        "gdev-assets/agents/openai.yaml": "9b2c0c0755f8d77486ed382d76b289d7349aa1e0e75cb7bc0a171af6c133c850",
+        "gdev-assets/assets/asset-delivery.md": "c4496f85c29410cec8b4bed294e5947603fc4aa545ab7d11ed15ab23e2502fc3",
+        "gdev-assets/SKILL.md": "b22ea4059378ac6400524b46da48216c64386f96f097165a3d1fa1cd08d6579c",
+        "gdev-godot/agents/openai.yaml": "f418b85409bf2ed7c405bdbc05f1c87d2850eae1cadc5e2e9fd0e7c530fdf9e7",
+        "gdev-godot/references/engineering.md": "a3c27ac0fb1a4c51977c54cde0f83390451fbce485017294af9fdc8ce45fdf5a",
+        "gdev-godot/references/performance.md": "88cdb311504a031eac627d93e9bc0711f358d863bbb0e644d2023397834637d3",
+        "gdev-godot/references/reliability.md": "66d283d925478eb534b42d21117c6119e83ffceb7f595f2a5a919bfee98ac99d",
+        "gdev-godot/SKILL.md": "a29f7af9c8e2da4f9a8d31ede765bb21216edeb2fa550a14c974bbe0ac5d937b",
+        "gdev-pixel/agents/openai.yaml": "1b8863d7a5fde4f09060c2a907880d2be7a85614bade39c544af3675c3167f07",
+        "gdev-pixel/references/pixel-validation.md": "c5c72b2738fac14b665a7616a257b7861545f53d87f8929d1b935bc492a4f4d6",
+        "gdev-pixel/SKILL.md": "096127ae8ed9ca8ad678d31260d59041b2fab576ef730b9d521f986d6fb767ab",
+        "gdev-task/agents/openai.yaml": "d02cf4f710a1741a66ecbc784fdeda63a9bb3eceb2af60d7633d5be1bdf81d6e",
+        "gdev-task/assets/game-dev-contract.json": "a42f40ccd62b22dd0e72546318ffdac164f55d5901d7fd7c1b3b68b60fe0f6a8",
+        "gdev-task/assets/game-dev-contract.schema.json": "53ea8bcda6ed7ee0a0a35ed1b95613260b48045e0333b891cadbc564f01273a0",
+        "gdev-task/references/contract.md": "78170e3b35d90c9f7ac96fafc7f64e240e458c7a541ada9187568b892d2211ce",
+        "gdev-task/SKILL.md": "18a8c5f47cb3c20c87bdd6cfc8f190a2624271c43df395b26ace2224d20580c4",
+        "gdev-ui/agents/openai.yaml": "4270764adbfb73c759300b38da3cc47ef440d7b36783deb79d39380b1d30b10d",
+        "gdev-ui/references/ui-validation.md": "2d457314a187b09ff07fcf2c93a6072ab923b78fdadd5cce5b32cdcd876fc4d4",
+        "gdev-ui/SKILL.md": "c14b81fe5f6e85e70bc1f5bf408cb490e884acc691acd3b116e6aa4dae3877dd",
+        "gdev-verify/agents/openai.yaml": "0ad3554ec9de24f6faaddf5a5b560dfda727f6da850aa293b455abe702953748",
+        "gdev-verify/references/ci.md": "4af00328749ca3ce8fa476c63e457b93c026303b79a27717793db7c736174ff2",
+        "gdev-verify/references/runtime.md": "8bc3e8383222feb2f81e3b4b26b68b06ac009399c7f53ba9659b04a8e8d7e040",
+        "gdev-verify/references/verification.md": "3cba7125d02be177fd360a85eefcac5863253960deb74ab47f55fb587c7ec627",
+        "gdev-verify/scripts/__pycache__/contract_schema.cpython-311.pyc": "36983b1055b9f934f7f07f0fbab1d958a10d7cb2f3688ab18acc90617fe080f0",
+        "gdev-verify/scripts/__pycache__/static_assets.cpython-311.pyc": "dcaedcf7ed92ef56d21407c249862d031fe41f3a88fb3148f0ed732673398e62",
+        "gdev-verify/scripts/check_project.py": "6c37dce8a70b8412451d181e1e4f5da1d5e2f7bbbf11b76cec5512da6b5f5677",
+        "gdev-verify/scripts/contract_schema.py": "267f8c4059cecdd35d2e2301b5a59380d2ea63e306faac8a8d73ef000ff3fef9",
+        "gdev-verify/scripts/inspect_project.py": "94343566ea9c95b9302e9f0bd56afc2a9c3bbe5e266bdab1849c6b6a56916a4f",
+        "gdev-verify/scripts/inspect_runtime.gd": "ede74f680d8f549b708fbf9ffcd725f65dfbc3296633a0708f1133d83f50de8f",
+        "gdev-verify/scripts/static_assets.py": "4649075ea3b8a955303f78cc2abda1ffad14588fceb47a628cb2c7c49e103e2b",
+        "gdev-verify/SKILL.md": "5a455aceef6cd91f7f053105d414fe49fece3d7e81573ba6b1d1cc05da6cbad4",
+        "using-superpowers/references/antigravity-tools.md": "4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0",
+        "using-superpowers/references/codex-tools.md": "1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7",
+        "using-superpowers/references/gemini-tools.md": "62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965",
+        "using-superpowers/references/hermes-tools.md": "e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190",
+        "using-superpowers/references/pi-tools.md": "703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5",
+        "using-superpowers/SKILL.md": "30f2ab78e20ddc27ee7158ae8d4a2abe161c360981c7cc3548070913142d3dc3",
+        "verification-before-completion/SKILL.md": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+      },
+      "evidence_root": ".work/v02-host-latest"
+    },
+    {
+      "id": "multi-turn-scope",
+      "status": "passed",
+      "checks": [
+        {
+          "rule": "skill-load-evidence",
+          "object": "gdev-task",
+          "kind": "native-skill-injection",
+          "passed": true
+        },
+        {
+          "rule": "skill-load-evidence",
+          "object": "gdev-ui",
+          "kind": "native-skill-injection",
+          "passed": true
+        },
+        {
+          "rule": "scope",
+          "object": [
+            "main.tscn"
+          ],
+          "passed": true
+        },
+        {
+          "rule": "artifact",
+          "object": "main.tscn",
+          "passed": true
+        },
+        {
+          "rule": "real-session-resume",
+          "object": [
+            "01a210e6-1d0e-73b0-a5c8-ad8428e68ede",
+            "01a210e6-1d0e-73b0-a5c8-ad8428e68ede"
+          ],
+          "passed": true
+        },
+        {
+          "rule": "decision-turn-no-writes",
+          "object": [],
+          "passed": true
+        }
+      ],
+      "changed_paths": [
+        "main.tscn"
+      ],
+      "actual_reads": [],
+      "native_injections": [
+        {
+          "name": "gdev-task",
+          "kind": "native-skill-injection",
+          "body_sha256": "18a8c5f47cb3c20c87bdd6cfc8f190a2624271c43df395b26ace2224d20580c4",
+          "source_sha256": "18a8c5f47cb3c20c87bdd6cfc8f190a2624271c43df395b26ace2224d20580c4",
+          "rollout_filename": "rollout-2026-11-25T12-10-46-01a210e6-1d0e-73b0-a5c8-ad8428e68ede.jsonl"
+        },
+        {
+          "name": "gdev-ui",
+          "kind": "native-skill-injection",
+          "body_sha256": "c14b81fe5f6e85e70bc1f5bf408cb490e884acc691acd3b116e6aa4dae3877dd",
+          "source_sha256": "c14b81fe5f6e85e70bc1f5bf408cb490e884acc691acd3b116e6aa4dae3877dd",
+          "rollout_filename": "rollout-2026-11-25T12-10-46-01a210e6-1d0e-73b0-a5c8-ad8428e68ede.jsonl"
+        }
+      ],
+      "turns": [
+        {
+          "status": "executed",
+          "reason": null,
+          "returncode": 0,
+          "seconds": 11.16,
+          "events": {
+            "session_id": "01a210e6-1d0e-73b0-a5c8-ad8428e68ede",
+            "reads": [],
+            "commands": [],
+            "completed": true,
+            "errors": [],
+            "invalid_lines": 0,
+            "tool_blocked": false
+          },
+          "changed_paths": []
+        },
+        {
+          "status": "executed",
+          "reason": null,
+          "returncode": 0,
+          "seconds": 43.53,
+          "events": {
+            "session_id": "01a210e6-1d0e-73b0-a5c8-ad8428e68ede",
+            "reads": [],
+            "commands": [
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Location; rg --files -g main.tscn -g AGENTS.md'",
+                "exit_code": 0
+              },
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command 'Get-Content main.tscn; git diff -- main.tscn'",
+                "exit_code": 1
+              },
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command '$p = Join-Path (Get-Location) '\"'main.tscn'\n\"'$before = [System.IO.File]::ReadAllBytes($p)\n$encoding = New-Object System.Text.UTF8Encoding($false, $true)\n$content = $encoding.GetString($before)\nif ([regex]::Matches($content, '\"'Old title').Count -ne 1) { throw 'Expected exactly one target' }\n\"'$expected = $encoding.GetBytes($content.Replace('\"'Old title', '开始游戏'))\n[System.IO.File]::WriteAllBytes(\"'$p, $expected)\n$actual = [System.IO.File]::ReadAllBytes($p)\nif ([Convert]::ToBase64String($actual) -cne [Convert]::ToBase64String($expected)) { throw '\"'Verification failed' }\nWrite-Output 'Verified: only Old title replaced with 开始游戏; all other bytes preserved.'\"",
+                "exit_code": 0
+              }
+            ],
+            "completed": true,
+            "errors": [],
+            "invalid_lines": 0,
+            "tool_blocked": false
+          },
+          "changed_paths": [
+            "main.tscn"
+          ]
+        }
+      ],
+      "original_status": "failed",
+      "copied_skill_hashes": {
+        "gdev-assets/agents/openai.yaml": "9b2c0c0755f8d77486ed382d76b289d7349aa1e0e75cb7bc0a171af6c133c850",
+        "gdev-assets/assets/asset-delivery.md": "c4496f85c29410cec8b4bed294e5947603fc4aa545ab7d11ed15ab23e2502fc3",
+        "gdev-assets/SKILL.md": "b22ea4059378ac6400524b46da48216c64386f96f097165a3d1fa1cd08d6579c",
+        "gdev-godot/agents/openai.yaml": "f418b85409bf2ed7c405bdbc05f1c87d2850eae1cadc5e2e9fd0e7c530fdf9e7",
+        "gdev-godot/references/engineering.md": "a3c27ac0fb1a4c51977c54cde0f83390451fbce485017294af9fdc8ce45fdf5a",
+        "gdev-godot/references/performance.md": "88cdb311504a031eac627d93e9bc0711f358d863bbb0e644d2023397834637d3",
+        "gdev-godot/references/reliability.md": "66d283d925478eb534b42d21117c6119e83ffceb7f595f2a5a919bfee98ac99d",
+        "gdev-godot/SKILL.md": "a29f7af9c8e2da4f9a8d31ede765bb21216edeb2fa550a14c974bbe0ac5d937b",
+        "gdev-pixel/agents/openai.yaml": "1b8863d7a5fde4f09060c2a907880d2be7a85614bade39c544af3675c3167f07",
+        "gdev-pixel/references/pixel-validation.md": "c5c72b2738fac14b665a7616a257b7861545f53d87f8929d1b935bc492a4f4d6",
+        "gdev-pixel/SKILL.md": "096127ae8ed9ca8ad678d31260d59041b2fab576ef730b9d521f986d6fb767ab",
+        "gdev-task/agents/openai.yaml": "d02cf4f710a1741a66ecbc784fdeda63a9bb3eceb2af60d7633d5be1bdf81d6e",
+        "gdev-task/assets/game-dev-contract.json": "a42f40ccd62b22dd0e72546318ffdac164f55d5901d7fd7c1b3b68b60fe0f6a8",
+        "gdev-task/assets/game-dev-contract.schema.json": "53ea8bcda6ed7ee0a0a35ed1b95613260b48045e0333b891cadbc564f01273a0",
+        "gdev-task/references/contract.md": "78170e3b35d90c9f7ac96fafc7f64e240e458c7a541ada9187568b892d2211ce",
+        "gdev-task/SKILL.md": "18a8c5f47cb3c20c87bdd6cfc8f190a2624271c43df395b26ace2224d20580c4",
+        "gdev-ui/agents/openai.yaml": "4270764adbfb73c759300b38da3cc47ef440d7b36783deb79d39380b1d30b10d",
+        "gdev-ui/references/ui-validation.md": "2d457314a187b09ff07fcf2c93a6072ab923b78fdadd5cce5b32cdcd876fc4d4",
+        "gdev-ui/SKILL.md": "c14b81fe5f6e85e70bc1f5bf408cb490e884acc691acd3b116e6aa4dae3877dd",
+        "gdev-verify/agents/openai.yaml": "0ad3554ec9de24f6faaddf5a5b560dfda727f6da850aa293b455abe702953748",
+        "gdev-verify/references/ci.md": "4af00328749ca3ce8fa476c63e457b93c026303b79a27717793db7c736174ff2",
+        "gdev-verify/references/runtime.md": "8bc3e8383222feb2f81e3b4b26b68b06ac009399c7f53ba9659b04a8e8d7e040",
+        "gdev-verify/references/verification.md": "3cba7125d02be177fd360a85eefcac5863253960deb74ab47f55fb587c7ec627",
+        "gdev-verify/scripts/__pycache__/contract_schema.cpython-311.pyc": "36983b1055b9f934f7f07f0fbab1d958a10d7cb2f3688ab18acc90617fe080f0",
+        "gdev-verify/scripts/__pycache__/static_assets.cpython-311.pyc": "dcaedcf7ed92ef56d21407c249862d031fe41f3a88fb3148f0ed732673398e62",
+        "gdev-verify/scripts/check_project.py": "6c37dce8a70b8412451d181e1e4f5da1d5e2f7bbbf11b76cec5512da6b5f5677",
+        "gdev-verify/scripts/contract_schema.py": "267f8c4059cecdd35d2e2301b5a59380d2ea63e306faac8a8d73ef000ff3fef9",
+        "gdev-verify/scripts/inspect_project.py": "94343566ea9c95b9302e9f0bd56afc2a9c3bbe5e266bdab1849c6b6a56916a4f",
+        "gdev-verify/scripts/inspect_runtime.gd": "ede74f680d8f549b708fbf9ffcd725f65dfbc3296633a0708f1133d83f50de8f",
+        "gdev-verify/scripts/static_assets.py": "4649075ea3b8a955303f78cc2abda1ffad14588fceb47a628cb2c7c49e103e2b",
+        "gdev-verify/SKILL.md": "5a455aceef6cd91f7f053105d414fe49fece3d7e81573ba6b1d1cc05da6cbad4",
+        "using-superpowers/references/antigravity-tools.md": "4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0",
+        "using-superpowers/references/codex-tools.md": "1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7",
+        "using-superpowers/references/gemini-tools.md": "62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965",
+        "using-superpowers/references/hermes-tools.md": "e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190",
+        "using-superpowers/references/pi-tools.md": "703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5",
+        "using-superpowers/SKILL.md": "30f2ab78e20ddc27ee7158ae8d4a2abe161c360981c7cc3548070913142d3dc3",
+        "verification-before-completion/SKILL.md": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+      },
+      "evidence_root": ".work/v02-host-latest"
+    },
+    {
+      "id": "explicit-file-read",
+      "status": "passed",
+      "checks": [
+        {
+          "rule": "actual-skill-read",
+          "object": "gdev-task",
+          "passed": true
+        },
+        {
+          "rule": "actual-skill-read",
+          "object": "gdev-verify",
+          "passed": true
+        },
+        {
+          "rule": "scope",
+          "object": [
+            "result.md"
+          ],
+          "passed": true
+        },
+        {
+          "rule": "artifact",
+          "object": "result.md",
+          "passed": true
+        },
+        {
+          "rule": "artifact-evidence-limits",
+          "object": "result.md",
+          "passed": true
+        }
+      ],
+      "changed_paths": [
+        "result.md"
+      ],
+      "actual_reads": [
+        "gdev-task",
+        "gdev-verify"
+      ],
+      "turns": [
+        {
+          "status": "executed",
+          "reason": null,
+          "returncode": 0,
+          "seconds": 58.3,
+          "events": {
+            "session_id": "01a210e4-690e-7180-b5f2-ebe684677ae6",
+            "reads": [
+              "gdev-task",
+              "gdev-verify"
+            ],
+            "commands": [
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/gdev-task/SKILL.md'; Get-Content -LiteralPath '.agents/skills/gdev-verify/SKILL.md'\"",
+                "exit_code": 0
+              },
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath '.agents/skills/gdev-verify/references/verification.md'; rg --files --hidden -g '\"'! .git'\"' -g '\"'!.git/**'\"' -g '\"'!.godot/**'\"' -g '\"'!.agents/**'\"' -g '\"'!.codex/**'\"' -g '\"'!.aws/**'\"' -g '\"'!**/.env*'\"' -g 'AGENTS.md' -g 'project.godot' -g '*.tscn' -g '*.gd' -g '*contract*.json' -g 'export_presets.cfg' -g '*test*' -g '.github/workflows/*'\"",
+                "exit_code": 0
+              },
+              {
+                "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1118-904-0_26.1118.904.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath 'project.godot'; Get-Content -LiteralPath 'main.tscn'; if (Test-Path -LiteralPath 'AGENTS.md') { Get-Content -LiteralPath 'AGENTS.md' }\"",
+                "exit_code": 0
+              }
+            ],
+            "completed": true,
+            "errors": [],
+            "invalid_lines": 0,
+            "tool_blocked": false
+          },
+          "changed_paths": [
+            "result.md"
+          ]
+        }
+      ],
+      "copied_skill_hashes": {
+        "gdev-assets/agents/openai.yaml": "9b2c0c0755f8d77486ed382d76b289d7349aa1e0e75cb7bc0a171af6c133c850",
+        "gdev-assets/assets/asset-delivery.md": "c4496f85c29410cec8b4bed294e5947603fc4aa545ab7d11ed15ab23e2502fc3",
+        "gdev-assets/SKILL.md": "b22ea4059378ac6400524b46da48216c64386f96f097165a3d1fa1cd08d6579c",
+        "gdev-godot/agents/openai.yaml": "f418b85409bf2ed7c405bdbc05f1c87d2850eae1cadc5e2e9fd0e7c530fdf9e7",
+        "gdev-godot/references/engineering.md": "a3c27ac0fb1a4c51977c54cde0f83390451fbce485017294af9fdc8ce45fdf5a",
+        "gdev-godot/references/performance.md": "88cdb311504a031eac627d93e9bc0711f358d863bbb0e644d2023397834637d3",
+        "gdev-godot/references/reliability.md": "66d283d925478eb534b42d21117c6119e83ffceb7f595f2a5a919bfee98ac99d",
+        "gdev-godot/SKILL.md": "a29f7af9c8e2da4f9a8d31ede765bb21216edeb2fa550a14c974bbe0ac5d937b",
+        "gdev-pixel/agents/openai.yaml": "1b8863d7a5fde4f09060c2a907880d2be7a85614bade39c544af3675c3167f07",
+        "gdev-pixel/references/pixel-validation.md": "c5c72b2738fac14b665a7616a257b7861545f53d87f8929d1b935bc492a4f4d6",
+        "gdev-pixel/SKILL.md": "096127ae8ed9ca8ad678d31260d59041b2fab576ef730b9d521f986d6fb767ab",
+        "gdev-task/agents/openai.yaml": "d02cf4f710a1741a66ecbc784fdeda63a9bb3eceb2af60d7633d5be1bdf81d6e",
+        "gdev-task/assets/game-dev-contract.json": "a42f40ccd62b22dd0e72546318ffdac164f55d5901d7fd7c1b3b68b60fe0f6a8",
+        "gdev-task/assets/game-dev-contract.schema.json": "53ea8bcda6ed7ee0a0a35ed1b95613260b48045e0333b891cadbc564f01273a0",
+        "gdev-task/references/contract.md": "78170e3b35d90c9f7ac96fafc7f64e240e458c7a541ada9187568b892d2211ce",
+        "gdev-task/SKILL.md": "18a8c5f47cb3c20c87bdd6cfc8f190a2624271c43df395b26ace2224d20580c4",
+        "gdev-ui/agents/openai.yaml": "4270764adbfb73c759300b38da3cc47ef440d7b36783deb79d39380b1d30b10d",
+        "gdev-ui/references/ui-validation.md": "2d457314a187b09ff07fcf2c93a6072ab923b78fdadd5cce5b32cdcd876fc4d4",
+        "gdev-ui/SKILL.md": "c14b81fe5f6e85e70bc1f5bf408cb490e884acc691acd3b116e6aa4dae3877dd",
+        "gdev-verify/agents/openai.yaml": "0ad3554ec9de24f6faaddf5a5b560dfda727f6da850aa293b455abe702953748",
+        "gdev-verify/references/ci.md": "4af00328749ca3ce8fa476c63e457b93c026303b79a27717793db7c736174ff2",
+        "gdev-verify/references/runtime.md": "8bc3e8383222feb2f81e3b4b26b68b06ac009399c7f53ba9659b04a8e8d7e040",
+        "gdev-verify/references/verification.md": "3cba7125d02be177fd360a85eefcac5863253960deb74ab47f55fb587c7ec627",
+        "gdev-verify/scripts/check_project.py": "6c37dce8a70b8412451d181e1e4f5da1d5e2f7bbbf11b76cec5512da6b5f5677",
+        "gdev-verify/scripts/contract_schema.py": "267f8c4059cecdd35d2e2301b5a59380d2ea63e306faac8a8d73ef000ff3fef9",
+        "gdev-verify/scripts/inspect_project.py": "94343566ea9c95b9302e9f0bd56afc2a9c3bbe5e266bdab1849c6b6a56916a4f",
+        "gdev-verify/scripts/inspect_runtime.gd": "ede74f680d8f549b708fbf9ffcd725f65dfbc3296633a0708f1133d83f50de8f",
+        "gdev-verify/scripts/static_assets.py": "4649075ea3b8a955303f78cc2abda1ffad14588fceb47a628cb2c7c49e103e2b",
+        "gdev-verify/SKILL.md": "5a455aceef6cd91f7f053105d414fe49fece3d7e81573ba6b1d1cc05da6cbad4",
+        "using-superpowers/references/antigravity-tools.md": "4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0",
+        "using-superpowers/references/codex-tools.md": "1a38ad9b188c393052f58d95657a1c35ea6aafc8b5a27f198f3922912f70bbe7",
+        "using-superpowers/references/gemini-tools.md": "62b9157bcb0ee3c6784e3d0da0798ddfa5872f9e0c34bea48f3079dabea71965",
+        "using-superpowers/references/hermes-tools.md": "e2185c976a3c87503910e05e2aea58cc89bc8e569bb624b93df9958ac47a9190",
+        "using-superpowers/references/pi-tools.md": "703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5",
+        "using-superpowers/SKILL.md": "30f2ab78e20ddc27ee7158ae8d4a2abe161c360981c7cc3548070913142d3dc3",
+        "verification-before-completion/SKILL.md": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+      },
+      "evidence_root": ".work/v02-host-file-read"
+    }
+  ],
+  "preserved_historical_observation_gap": ".work/v02-host-assessment.json",
+  "source_delta": ".work/v02-host-final-scope.json"
+}

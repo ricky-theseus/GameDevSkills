@@ -1,0 +1,10 @@
+.work/
+__pycache__/
+*.pyc
+.godot/
+logs/
+/debug.log
+
+# 原始宿主会话和包含缓存的工作区差异仅保留在本机。
+/tests/results/**/*.jsonl
+/tests/results/**/project.diff

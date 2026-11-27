@@ -1,0 +1,266 @@
+{
+  "results": [
+    {
+      "rule": "runtime-import",
+      "target": "res://",
+      "applicability": "required",
+      "status": "pass",
+      "evidence": "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\filter\\import.log"
+    },
+    {
+      "applicability": "required",
+      "evidence": "引擎加载资源",
+      "rule": "runtime-resource",
+      "status": "pass",
+      "target": "res://data.tres"
+    },
+    {
+      "applicability": "required",
+      "evidence": "引擎加载资源",
+      "rule": "runtime-resource",
+      "status": "pass",
+      "target": "res://pixel.svg"
+    },
+    {
+      "applicability": "required",
+      "evidence": "实例化并进入场景树；未覆盖所有游戏状态",
+      "rule": "runtime-scene",
+      "status": "pass",
+      "target": "res://main.tscn"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "actual": true,
+        "expected": true
+      },
+      "rule": "runtime-property",
+      "status": "pass",
+      "target": "res://main.tscn:.:nested_isolated"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "actual": true,
+        "expected": true
+      },
+      "rule": "runtime-property",
+      "status": "pass",
+      "target": "res://main.tscn:.:cancelled_safe"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "actual": true,
+        "expected": true
+      },
+      "rule": "runtime-property",
+      "status": "pass",
+      "target": "res://main.tscn:.:corrupt_save_safe"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "actual": true,
+        "expected": true
+      },
+      "rule": "runtime-property",
+      "status": "pass",
+      "target": "res://main.tscn:.:migration_safe"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "actual": true,
+        "expected": true
+      },
+      "rule": "runtime-property",
+      "status": "pass",
+      "target": "res://main.tscn:.:camera_sample_safe"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "actual": true,
+        "expected": true
+      },
+      "rule": "runtime-property",
+      "status": "pass",
+      "target": "res://main.tscn:.:modal_focus_safe"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "actual": 2,
+        "expected": 1.0
+      },
+      "rule": "runtime-property",
+      "status": "fail",
+      "target": "res://main.tscn:Pixel:texture_filter"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "actual": "(2.0, 2.0)",
+        "expected": "(2.0, 2.0)"
+      },
+      "rule": "runtime-property",
+      "status": "pass",
+      "target": "res://main.tscn:Pixel:scale"
+    },
+    {
+      "applicability": "required",
+      "evidence": "程序焦点获取；物理键盘/手柄路径需人工验证",
+      "rule": "runtime-ui-focus",
+      "status": "pass",
+      "target": "res://main.tscn:Menu/Modal/Button:en"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "minimum": "(8.0, 31.0)",
+        "scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+        "size": "(590.0, 50.0)"
+      },
+      "rule": "runtime-ui-fit",
+      "status": "pass",
+      "target": "res://main.tscn:Menu/Modal/Button:en"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "missing": []
+      },
+      "rule": "runtime-ui-glyph",
+      "status": "pass",
+      "target": "res://main.tscn:Menu/Modal/Button:en"
+    },
+    {
+      "applicability": "required",
+      "evidence": "程序焦点获取；物理键盘/手柄路径需人工验证",
+      "rule": "runtime-ui-focus",
+      "status": "pass",
+      "target": "res://main.tscn:Menu/Modal/Button:zh"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "minimum": "(8.0, 31.0)",
+        "scope": "控件最小尺寸、父矩形、Button单行文本；其他文本排版需人工",
+        "size": "(590.0, 50.0)"
+      },
+      "rule": "runtime-ui-fit",
+      "status": "pass",
+      "target": "res://main.tscn:Menu/Modal/Button:zh"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "missing": []
+      },
+      "rule": "runtime-ui-glyph",
+      "status": "pass",
+      "target": "res://main.tscn:Menu/Modal/Button:zh"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "budget_ms": 100.0,
+        "p95_ms": 6.933,
+        "scope": "主循环墙钟间隔，包括限帧/调度；headless无GPU结论"
+      },
+      "rule": "runtime-performance-frame",
+      "status": "pass",
+      "target": "res://main.tscn"
+    },
+    {
+      "applicability": "required",
+      "evidence": {
+        "budget_mb": 256.0,
+        "scope": "Godot静态内存计数，非进程RSS或显存",
+        "static_memory_mb": 18.3356533050537
+      },
+      "rule": "runtime-performance-memory",
+      "status": "pass",
+      "target": "res://main.tscn"
+    },
+    {
+      "rule": "runtime-user-isolation",
+      "target": "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\filter\\user\\APPDATA\\Godot\\app_userdata\\EngineeringIsolationFixture",
+      "applicability": "required",
+      "status": "pass",
+      "evidence": "引擎报告实际 user:// 路径"
+    },
+    {
+      "rule": "runtime-process",
+      "target": "Godot",
+      "applicability": "required",
+      "status": "fail",
+      "evidence": "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\filter\\runtime.log"
+    },
+    {
+      "rule": "source-unchanged",
+      "target": "C:\\Users\\rick\\AppData\\Local\\Temp\\tmpi6f0819o\\project",
+      "applicability": "required",
+      "status": "pass",
+      "evidence": "sha256 before/after"
+    }
+  ],
+  "not_checked": [
+    "GPU rendering/performance: headless logic timing only"
+  ],
+  "manual": [
+    "target-device",
+    "visual-pixel-sampling",
+    "physical-input-and-accessibility",
+    "platform-certification"
+  ],
+  "commands": [
+    [
+      "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+      "--version"
+    ],
+    [
+      "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\filter\\project",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\filter\\import.engine.log",
+      "--editor",
+      "--import"
+    ],
+    [
+      "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+      "--headless",
+      "--path",
+      "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\filter\\project",
+      "--log-file",
+      "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\filter\\runtime.engine.log",
+      "--script",
+      "res://_gdev_inspect_runtime.gd",
+      "--",
+      "D:\\gameMaker\\GameDevSkills\\.work\\v02-runtime\\4.4.1-final\\filter\\probe.json"
+    ]
+  ],
+  "source_sha256": {
+    "data.gd": "f3182aaa45ca7ee8a881bbf88a861ea3141caaf6e8bbe750aed1ff1ac9ffc68e",
+    "data.tres": "c255ed3ce05facacd737099ae995df0e1bf10eead2fb7d2a76fc8880bb1f94df",
+    "en.po": "eb0a917bef46712a5cbe754bbbde1f4537b0ba5ecc5b23f64b6f05f8b7142982",
+    "game-dev-contract.json": "3fae90ebc5f5b573a6ce57ce8e3399e0f62ce8d55616cb04f494eaed72b159fb",
+    "main.gd": "5a6ed6b85298519bdf91c5c47efcd3155d1231eda19314d485a68b71b360d858",
+    "main.tscn": "e0433f999b0b5761b7f8a2fc7f0afc50367b2497902e109c481524d96f053007",
+    "nested.gd": "90a71db1b4d940f8e449180ec3305acf33d989d8993c2daac4d26f75b621ec6f",
+    "pixel.svg": "efa8d9221817ebe0e8fbc007747467550a80e377576befdc7d26da188a621bee",
+    "project.godot": "1b80427792716cdd18ce8b67beb787297a0bf20c74a561a2f959a5ef2cca6286",
+    "zh.po": "d1b82dbea0417cd3b5ec80ffd6292ed353a7a3159cf2d2ff2c735d58197f7be6"
+  },
+  "contract_sha256": "3fae90ebc5f5b573a6ce57ce8e3399e0f62ce8d55616cb04f494eaed72b159fb",
+  "engine": {
+    "version": "4.4.1.stable.mono.official.49a5bc7b6",
+    "sha256": "559deb6130e1af67493f154a6e0fdc4a6dcba7ceada4487397e88514aa926c4c",
+    "path": "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe"
+  },
+  "mode": "headless-logic-only",
+  "exit_code": 1
+}

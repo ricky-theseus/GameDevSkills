@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\tools\\anaconda\\python.exe",
+    "-X",
+    "utf8",
+    "D:\\gameMaker\\GameDevSkills\\skills\\gdev-verify\\scripts\\check_project.py",
+    "snapshot",
+    "--project",
+    "D:\\gameMaker\\GameDevSkills\\.work\\with-skills\\project",
+    "--output",
+    "D:\\gameMaker\\GameDevSkills\\.work\\with-skills\\evidence\\after-coexist.json"
+  ],
+  "exit_code": 0,
+  "result": {
+    "status": "captured",
+    "files": 18
+  }
+}

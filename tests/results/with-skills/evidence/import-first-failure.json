@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\tools3\\Godot_v4.4.1-stable_mono_win64\\Godot_v4.4.1-stable_mono_win64_console.exe",
+    "--headless",
+    "--path",
+    "D:\\gameMaker\\GameDevSkills\\.work\\with-skills\\project",
+    "--editor",
+    "--import"
+  ],
+  "exit_code": 0,
+  "error_lines": [
+    "ERROR: No loader found for resource: res://i18n/en.tres (expected type: )",
+    "ERROR: No loader found for resource: res://i18n/zh.tres (expected type: )"
+  ],
+  "log": "import.log"
+}

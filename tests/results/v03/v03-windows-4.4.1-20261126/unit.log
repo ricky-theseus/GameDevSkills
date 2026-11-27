@@ -1,0 +1,106 @@
+mutant: fail
+engine: blocked
+check: pass
+{"run_id": "20261126T015224Z-f89ca8635b54", "status": "pass", "summary": "D:\\gameMaker\\GameDevSkills\\.work\\ci\\v03-windows-4.4.1-20261126\\runtime\\temp\\tmpa3sdbs2z\\run\\summary.json"}
+import: fail
+test_installer_alias_cannot_bypass_other_user_directory (test_ci_tools.FormatTests.test_installer_alias_cannot_bypass_other_user_directory) ... ok
+test_installer_ignores_generated_python_cache (test_ci_tools.FormatTests.test_installer_ignores_generated_python_cache) ... ok
+test_optional_frontmatter_types_are_checked (test_ci_tools.FormatTests.test_optional_frontmatter_types_are_checked) ... ok
+test_real_collection_and_broken_reference (test_ci_tools.FormatTests.test_real_collection_and_broken_reference) ... ok
+test_archive_traversal_and_symlink_rejected (test_ci_tools.ToolchainTests.test_archive_traversal_and_symlink_rejected) ... ok
+test_checksum_mismatch_is_rejected_before_extract (test_ci_tools.ToolchainTests.test_checksum_mismatch_is_rejected_before_extract) ... ok
+test_lock_has_fixed_official_artifacts (test_ci_tools.ToolchainTests.test_lock_has_fixed_official_artifacts) ... ok
+test_nested_junction_write_is_rejected (test_ci_tools.ToolchainTests.test_nested_junction_write_is_rejected) ... ok
+test_only_requested_member_is_extracted (test_ci_tools.ToolchainTests.test_only_requested_member_is_extracted) ... ok
+test_adjacent_po_contexts_do_not_merge (test_contract_v2.ContractV2Tests.test_adjacent_po_contexts_do_not_merge) ... ok
+test_asset_metadata (test_contract_v2.ContractV2Tests.test_asset_metadata) ... ok
+test_audit_bad_pixel_is_rejected (test_contract_v2.ContractV2Tests.test_audit_bad_pixel_is_rejected) ... ok
+test_audit_truncated_png_is_rejected (test_contract_v2.ContractV2Tests.test_audit_truncated_png_is_rejected) ... ok
+test_declared_module_boundaries (test_contract_v2.ContractV2Tests.test_declared_module_boundaries) ... ok
+test_engine_version_is_explicit (test_contract_v2.ContractV2Tests.test_engine_version_is_explicit) ... ok
+test_fuzzy_flags_belong_to_next_adjacent_po_entry (test_contract_v2.ContractV2Tests.test_fuzzy_flags_belong_to_next_adjacent_po_entry) ... ok
+test_multiline_literal_loads_obey_module_boundaries (test_contract_v2.ContractV2Tests.test_multiline_literal_loads_obey_module_boundaries) ... ok
+test_optional_checks_off_and_asset_exception_cannot_hide_corruption (test_contract_v2.ContractV2Tests.test_optional_checks_off_and_asset_exception_cannot_hide_corruption) ... ok
+test_png_decompression_and_stream_bounds (test_contract_v2.ContractV2Tests.test_png_decompression_and_stream_bounds) ... ok
+test_po_keys_and_placeholders (test_contract_v2.ContractV2Tests.test_po_keys_and_placeholders) ... ok
+test_real_png_and_crc_decode_boundaries (test_contract_v2.ContractV2Tests.test_real_png_and_crc_decode_boundaries) ... ok
+test_standard_schema_matches_runtime_and_template (test_contract_v2.ContractV2Tests.test_standard_schema_matches_runtime_and_template) ... ok
+test_strict_fields_and_runtime_contract (test_contract_v2.ContractV2Tests.test_strict_fields_and_runtime_contract) ... ok
+test_valid_import_and_source_metadata_is_read_only (test_contract_v2.ContractV2Tests.test_valid_import_and_source_metadata_is_read_only) ... ok
+test_valid_po_multiline_context_plural_and_missing_files (test_contract_v2.ContractV2Tests.test_valid_po_multiline_context_plural_and_missing_files) ... ok
+test_case_persistence_policy (test_host_eval.HostEvidenceTests.test_case_persistence_policy) ... ok
+test_config_override_does_not_copy_identity_and_disables_integrations (test_host_eval.HostEvidenceTests.test_config_override_does_not_copy_identity_and_disables_integrations) ... ok
+test_infrastructure_failure_is_blocked_even_after_completed_turn (test_host_eval.HostEvidenceTests.test_infrastructure_failure_is_blocked_even_after_completed_turn) ... ok
+test_malformed_lines_and_resume_identity (test_host_eval.HostEvidenceTests.test_malformed_lines_and_resume_identity) ... ok
+test_missing_command_is_blocked (test_host_eval.HostEvidenceTests.test_missing_command_is_blocked) ... ok
+test_missing_read_trace_is_observation_gap_not_behavior_failure (test_host_eval.HostEvidenceTests.test_missing_read_trace_is_observation_gap_not_behavior_failure) ... ok
+test_missing_resume_cannot_pass (test_host_eval.HostEvidenceTests.test_missing_resume_cannot_pass) ... ok
+test_native_injection_requires_matching_path_and_body (test_host_eval.HostEvidenceTests.test_native_injection_requires_matching_path_and_body) ... ok
+test_only_actual_successful_skill_reads_count (test_host_eval.HostEvidenceTests.test_only_actual_successful_skill_reads_count) ... ok
+test_scope_detects_creation_removal_and_mutation (test_host_eval.HostEvidenceTests.test_scope_detects_creation_removal_and_mutation) ... ok
+test_timeout_and_output_limit (test_host_eval.HostEvidenceTests.test_timeout_and_output_limit) ... ok
+test_mutant_needs_failure_marker_and_missing_binary_blocks (test_pipeline.PipelineTests.test_mutant_needs_failure_marker_and_missing_binary_blocks) ... ok
+test_output_empty_and_environment_isolated (test_pipeline.PipelineTests.test_output_empty_and_environment_isolated) ... ok
+test_profile_defaults_and_legacy_export (test_pipeline.PipelineTests.test_profile_defaults_and_legacy_export) ... ok
+test_provenance_changes_with_source_but_ignores_outputs (test_pipeline.PipelineTests.test_provenance_changes_with_source_but_ignores_outputs) ... ok
+test_required_optional_exit_precedence (test_pipeline.PipelineTests.test_required_optional_exit_precedence) ... ok
+test_summary_binds_commands_files_and_source_identity (test_pipeline.PipelineTests.test_summary_binds_commands_files_and_source_identity) ... ok
+test_toolchain_hash_is_verified_before_use (test_pipeline.PipelineTests.test_toolchain_hash_is_verified_before_use) ... ok
+test_unhashed_template_and_missing_required_results_block (test_pipeline.PipelineTests.test_unhashed_template_and_missing_required_results_block) ... ok
+test_zero_exit_with_engine_error_fails_and_keeps_command (test_pipeline.PipelineTests.test_zero_exit_with_engine_error_fails_and_keeps_command) ... ok
+test_all_filters_rgb_and_rgba_with_previous_rows (test_pixel_checks.PixelChecksTests.test_all_filters_rgb_and_rgba_with_previous_rows) ... ok
+test_all_transparent_image_has_zero_visible_colors (test_pixel_checks.PixelChecksTests.test_all_transparent_image_has_zero_visible_colors) ... ok
+test_alpha_is_independent_of_rgb_and_budget (test_pixel_checks.PixelChecksTests.test_alpha_is_independent_of_rgb_and_budget) ... ok
+test_color_metadata_does_not_transform_encoded_rgb (test_pixel_checks.PixelChecksTests.test_color_metadata_does_not_transform_encoded_rgb) ... ok
+test_corrupt_png_and_bad_index_fail (test_pixel_checks.PixelChecksTests.test_corrupt_png_and_bad_index_fail) ... ok
+test_hidden_rgb_does_not_count_and_check_is_read_only (test_pixel_checks.PixelChecksTests.test_hidden_rgb_does_not_count_and_check_is_read_only) ... ok
+test_indexed_partial_trns_defaults_to_opaque_and_checks_semialpha (test_pixel_checks.PixelChecksTests.test_indexed_partial_trns_defaults_to_opaque_and_checks_semialpha) ... ok
+test_invalid_trns_fails (test_pixel_checks.PixelChecksTests.test_invalid_trns_fails) ... ok
+test_local_skill_configs_excluded_only_from_discovery (test_pixel_checks.PixelChecksTests.test_local_skill_configs_excluded_only_from_discovery) ... ok
+test_non_png_profile_is_incomplete (test_pixel_checks.PixelChecksTests.test_non_png_profile_is_incomplete) ... ok
+test_old_contract_does_not_opt_in (test_pixel_checks.PixelChecksTests.test_old_contract_does_not_opt_in) ... ok
+test_packed_indices_filters_and_padding_bits (test_pixel_checks.PixelChecksTests.test_packed_indices_filters_and_padding_bits) ... ok
+test_paeth_uses_all_three_neighbors_and_byte_wraparound (test_pixel_checks.PixelChecksTests.test_paeth_uses_all_three_neighbors_and_byte_wraparound) ... ok
+test_palette_and_color_budget_fail_separately_with_bounded_diagnostics (test_pixel_checks.PixelChecksTests.test_palette_and_color_budget_fail_separately_with_bounded_diagnostics) ... ok
+test_palette_rejects_trailing_newline_in_hex_color (test_pixel_checks.PixelChecksTests.test_palette_rejects_trailing_newline_in_hex_color) ... ok
+test_profiles_schema_and_references (test_pixel_checks.PixelChecksTests.test_profiles_schema_and_references) ... ok
+test_rgb_trns_and_unused_palette_entries (test_pixel_checks.PixelChecksTests.test_rgb_trns_and_unused_palette_entries) ... ok
+test_rgb_trns_ignores_high_bits_for_eight_bit_samples (test_pixel_checks.PixelChecksTests.test_rgb_trns_ignores_high_bits_for_eight_bit_samples) ... ok
+test_schema_matches_pixel_profile_structure (test_pixel_checks.PixelChecksTests.test_schema_matches_pixel_profile_structure) ... ok
+test_shared_profile_allows_different_subsets_and_per_file_budgets (test_pixel_checks.PixelChecksTests.test_shared_profile_allows_different_subsets_and_per_file_budgets) ... ok
+test_sheet_budget_is_union_over_all_rows_and_frames (test_pixel_checks.PixelChecksTests.test_sheet_budget_is_union_over_all_rows_and_frames) ... ok
+test_unsupported_encoding_and_apng_are_incomplete (test_pixel_checks.PixelChecksTests.test_unsupported_encoding_and_apng_are_incomplete) ... ok
+test_unused_indexed_palette_slots_do_not_count (test_pixel_checks.PixelChecksTests.test_unused_indexed_palette_slots_do_not_count) ... ok
+test_valid_pixel_limit_returns_incomplete_without_counts (test_pixel_checks.PixelChecksTests.test_valid_pixel_limit_returns_incomplete_without_counts) ... ok
+test_full_contract_structure_is_checked_before_engine_start (test_runtime.RuntimeTests.test_full_contract_structure_is_checked_before_engine_start) ... ok
+test_links_are_rejected_before_engine_start (test_runtime.RuntimeTests.test_links_are_rejected_before_engine_start) ... skipped '当前 Windows 用户没有创建符号链接权限'
+test_output_cannot_be_inside_project (test_runtime.RuntimeTests.test_output_cannot_be_inside_project) ... ok
+test_real_engine_and_mutations (test_runtime.RuntimeTests.test_real_engine_and_mutations) ... skipped '设置 GODOT_BIN 执行真实引擎检查'
+test_real_engine_contract_version_gate (test_runtime.RuntimeTests.test_real_engine_contract_version_gate) ... skipped '设置 GODOT_BIN 执行真实引擎版本检查'
+test_bad_contract (test_tools.CheckerTests.test_bad_contract) ... ok
+test_binary_source_needs_engine (test_tools.CheckerTests.test_binary_source_needs_engine) ... ok
+test_case_mismatch_missing_and_dynamic_references (test_tools.CheckerTests.test_case_mismatch_missing_and_dynamic_references) ... ok
+test_missing_contract_and_implicit_setting_incomplete (test_tools.CheckerTests.test_missing_contract_and_implicit_setting_incomplete) ... ok
+test_missing_explicit_main_scene (test_tools.CheckerTests.test_missing_explicit_main_scene) ... ok
+test_pass_is_read_only_and_not_fixed_viewport (test_tools.CheckerTests.test_pass_is_read_only_and_not_fixed_viewport) ... ok
+test_png_size_grid_hash_and_path (test_tools.CheckerTests.test_png_size_grid_hash_and_path) ... ok
+test_runtime_override_not_claimed_as_effective_pass (test_tools.CheckerTests.test_runtime_override_not_claimed_as_effective_pass) ... ok
+test_scope_detects_added_changed_deleted (test_tools.CheckerTests.test_scope_detects_added_changed_deleted) ... ok
+test_snapshot_cannot_write_project (test_tools.CheckerTests.test_snapshot_cannot_write_project) ... ok
+test_uid_and_script_heuristic_require_engine (test_tools.CheckerTests.test_uid_and_script_heuristic_require_engine) ... ok
+test_wrong_setting_and_scoped_exception (test_tools.CheckerTests.test_wrong_setting_and_scoped_exception) ... ok
+test_collision_not_owned (test_tools.InstallTests.test_collision_not_owned) ... ok
+test_failed_rollback_retains_recovery_backup (test_tools.InstallTests.test_failed_rollback_retains_recovery_backup) ... ok
+test_failed_update_rolls_back (test_tools.InstallTests.test_failed_update_rolls_back) ... ok
+test_forged_manifest_other_skill_not_deleted (test_tools.InstallTests.test_forged_manifest_other_skill_not_deleted) ... ok
+test_link_is_refused_when_os_supports_it (test_tools.InstallTests.test_link_is_refused_when_os_supports_it) ... skipped '当前系统未授权创建符号链接'
+test_malformed_manifest_returns_structured_block (test_tools.InstallTests.test_malformed_manifest_returns_structured_block) ... ok
+test_modified_and_extra_files_refuse_update_uninstall (test_tools.InstallTests.test_modified_and_extra_files_refuse_update_uninstall) ... ok
+test_preview_install_update_uninstall_keeps_others (test_tools.InstallTests.test_preview_install_update_uninstall_keeps_others) ... ok
+test_windows_junction_refused (test_tools.InstallTests.test_windows_junction_refused) ... ok
+test_ui_behaviors_and_mutants (test_ui_fixture.UiFixtureTests.test_ui_behaviors_and_mutants) ... skipped '设置 GODOT_BIN 执行 UI fixture 真实引擎与变异测试'
+
+----------------------------------------------------------------------
+Ran 96 tests in 44.143s
+
+OK (skipped=5)

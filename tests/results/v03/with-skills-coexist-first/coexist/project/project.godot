@@ -1,0 +1,11 @@
+[application]
+config/name="StyleBaseline"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=480
+window/size/viewport_height=270
+[rendering]
+renderer/rendering_method="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+[internationalization]
+locale/translations=PackedStringArray("res://i18n/zh_CN.po", "res://i18n/en.po")

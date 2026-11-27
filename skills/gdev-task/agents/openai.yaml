@@ -1,0 +1,6 @@
+interface:
+  display_name: "游戏任务与规则选择"
+  short_description: "选择游戏任务需要的工程约束，保留项目决定并控制修改范围"
+  default_prompt: "请用 $gdev-task 分析当前游戏任务，选择必要规则与验证范围。"
+policy:
+  allow_implicit_invocation: true

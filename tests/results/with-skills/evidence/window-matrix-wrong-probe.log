@@ -1,0 +1,11 @@
+Godot Engine v4.4.1.stable.mono.official.49a5bc7b6 - https://godotengine.org
+
+MATRIX: size=(320, 180); stretch=[X: (1.0, 0.0), Y: (0.0, 1.0), O: (0.0, 0.0)]; logical=[P: (0.0, 0.0), S: (320.0, 180.0)]
+MATRIX: size=(640, 360); stretch=[X: (1.0, 0.0), Y: (0.0, 1.0), O: (0.0, 0.0)]; logical=[P: (0.0, 0.0), S: (320.0, 180.0)]
+FAIL: expected integer scale 2
+MATRIX: size=(900, 600); stretch=[X: (1.0, 0.0), Y: (0.0, 1.0), O: (0.0, 0.0)]; logical=[P: (0.0, 0.0), S: (320.0, 180.0)]
+FAIL: expected integer scale 2
+MATRIX: size=(1280, 720); stretch=[X: (1.0, 0.0), Y: (0.0, 1.0), O: (0.0, 0.0)]; logical=[P: (0.0, 0.0), S: (320.0, 180.0)]
+FAIL: expected integer scale 4
+MATRIX: size=(300, 160); stretch=[X: (1.0, 0.0), Y: (0.0, 1.0), O: (0.0, 0.0)]; logical=[P: (0.0, 0.0), S: (320.0, 180.0)]
+RESULT: scale matrix FAIL; no rendered image or physical display evidence

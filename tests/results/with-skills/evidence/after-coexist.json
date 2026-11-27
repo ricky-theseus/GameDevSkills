@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "root": "D:\\gameMaker\\GameDevSkills\\.work\\with-skills\\project",
+  "files": {
+    "game-dev-contract.json": "1098ddb5001fe0d7c318ed4cf95a24a23e1c982cf6b362fe2e1b467de6df623e",
+    "i18n/en.po": "8250deb1d48cabab0492ab482f7d20a41ac0d8cc19a3d31b1ee7db15d263f239",
+    "i18n/zh.po": "56e9cf03b89648442aed6c5c013decd018829fa431218b8a7a22d384ec9a57cd",
+    "main.gd": "3c199e159ad8ded0bef66e5b03d28882e8e75ec798549c1ba1edae23243d07b6",
+    "main.gd.uid": "d9d26ad90e926fcee4a1c81b93e8bec7782cd6467706da53064bfcccf34e41ef",
+    "main.tscn": "7ae2a0c56f227b0dd8e838a01852c8232f74b5855005953a7d1fbc093f2c692e",
+    "project.godot": "88176de778adfd9f30f7e219f7b2596e93bde13a037055790a305f6e23822772",
+    "rewards/reward.gd": "53cf46649d0a6919539da99c6fea47a5dd6f2db465efe8ae5c0ecb55ca2c7476",
+    "rewards/reward.gd.uid": "10cf491937041e8ae15b5761a787351256b630cb6584895e71e4940583123b94",
+    "rewards/reward.tscn": "2fcba19b63d2f655d03764ea1c97f49e5fd8f5ef8f8f5bf0229e09fc0c9fb750",
+    "rewards/reward_config.gd": "a61bb0237f1f59eff48b22e6a9bdffa80ed50767001da18a435876ee6a0b8c63",
+    "rewards/reward_config.gd.uid": "527eb0a2330166c4b4e204a9e5bf219c83713e77b56542fa79789f31538a0f8a",
+    "rewards/reward_icon.gd": "6e2567c781f74f5c2ca0a2a82df248968f8e56c54188752b18e5c2a130747b19",
+    "rewards/reward_icon.gd.uid": "411c43f21997d6c8c739c6819a3f6141553e5e286af6af4ce973d22e4855207d",
+    "rewards/spark.tres": "6d22988af9a1cfa4c1920ff3e60fb33b34cc80dd064c0d5a3acdcfef8e09f8c8",
+    "tests/smoke.gd": "a1e7e5195ec0df21778fdb3643520e4f3ee41e7fef6b8a0a668e8764da34d0b5",
+    "tests/smoke.gd.uid": "d9c01575f54a03efd99b40a133dd50bfe3eb468f00b798b76b751cb1ccb6a6f5",
+    "ui/menu_theme.tres": "3b208609491554488d615acabeb4e55d7f79567d5602dfe60aec6bea94b8a906"
+  }
+}
